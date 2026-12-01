@@ -114,6 +114,18 @@ methods:
   returns:
     description: "the inner object."
     type: "<xref href=\"com.azure.resourcemanager.consumption.fluent.models.LotSummaryInner?alt=com.azure.resourcemanager.consumption.fluent.models.LotSummaryInner&text=LotSummaryInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.consumption.models.LotSummary.isEstimatedBalance()"
+  fullName: "com.azure.resourcemanager.consumption.models.LotSummary.isEstimatedBalance()"
+  name: "isEstimatedBalance()"
+  nameWithType: "LotSummary.isEstimatedBalance()"
+  summary: "Gets the is<wbr>Estimated<wbr>Balance property: If true, the listed details are based on an estimation and it will be subjected to change."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Boolean isEstimatedBalance()"
+  desc: "Gets the isEstimatedBalance property: If true, the listed details are based on an estimation and it will be subjected to change."
+  returns:
+    description: "the isEstimatedBalance value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
 - uid: "com.azure.resourcemanager.consumption.models.LotSummary.name()"
   fullName: "com.azure.resourcemanager.consumption.models.LotSummary.name()"
   name: "name()"
@@ -126,15 +138,27 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.consumption.models.LotSummary.organizationType()"
+  fullName: "com.azure.resourcemanager.consumption.models.LotSummary.organizationType()"
+  name: "organizationType()"
+  nameWithType: "LotSummary.organizationType()"
+  summary: "Gets the organization<wbr>Type property: The organization type of the lot."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract OrganizationType organizationType()"
+  desc: "Gets the organizationType property: The organization type of the lot."
+  returns:
+    description: "the organizationType value."
+    type: "<xref href=\"com.azure.resourcemanager.consumption.models.OrganizationType?alt=com.azure.resourcemanager.consumption.models.OrganizationType&text=OrganizationType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.consumption.models.LotSummary.originalAmount()"
   fullName: "com.azure.resourcemanager.consumption.models.LotSummary.originalAmount()"
   name: "originalAmount()"
   nameWithType: "LotSummary.originalAmount()"
-  summary: "Gets the original<wbr>Amount property: The original amount of a lot."
+  summary: "Gets the original<wbr>Amount property: The original amount of a lot, Note: This will not be returned for Contributor Organization Type in Multi-Entity consumption commitment."
   modifiers:
   - "abstract"
   syntax: "public abstract Amount originalAmount()"
-  desc: "Gets the originalAmount property: The original amount of a lot."
+  desc: "Gets the originalAmount property: The original amount of a lot, Note: This will not be returned for Contributor Organization Type in Multi-Entity consumption commitment."
   returns:
     description: "the originalAmount value."
     type: "<xref href=\"com.azure.resourcemanager.consumption.models.Amount?alt=com.azure.resourcemanager.consumption.models.Amount&text=Amount\" data-throw-if-not-resolved=\"False\" />"
@@ -142,11 +166,11 @@ methods:
   fullName: "com.azure.resourcemanager.consumption.models.LotSummary.originalAmountInBillingCurrency()"
   name: "originalAmountInBillingCurrency()"
   nameWithType: "LotSummary.originalAmountInBillingCurrency()"
-  summary: "Gets the original<wbr>Amount<wbr>InBilling<wbr>Currency property: The original amount of a lot in billing currency."
+  summary: "Gets the original<wbr>Amount<wbr>InBilling<wbr>Currency property: The original amount of a lot in billing currency, Note: This will not be returned for Contributor Organization Type in Multi-Entity consumption commitment."
   modifiers:
   - "abstract"
   syntax: "public abstract AmountWithExchangeRate originalAmountInBillingCurrency()"
-  desc: "Gets the originalAmountInBillingCurrency property: The original amount of a lot in billing currency."
+  desc: "Gets the originalAmountInBillingCurrency property: The original amount of a lot in billing currency, Note: This will not be returned for Contributor Organization Type in Multi-Entity consumption commitment."
   returns:
     description: "the originalAmountInBillingCurrency value."
     type: "<xref href=\"com.azure.resourcemanager.consumption.models.AmountWithExchangeRate?alt=com.azure.resourcemanager.consumption.models.AmountWithExchangeRate&text=AmountWithExchangeRate\" data-throw-if-not-resolved=\"False\" />"
@@ -222,6 +246,18 @@ methods:
   returns:
     description: "the status value."
     type: "<xref href=\"com.azure.resourcemanager.consumption.models.Status?alt=com.azure.resourcemanager.consumption.models.Status&text=Status\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.consumption.models.LotSummary.systemData()"
+  fullName: "com.azure.resourcemanager.consumption.models.LotSummary.systemData()"
+  name: "systemData()"
+  nameWithType: "LotSummary.systemData()"
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SystemData systemData()"
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.consumption.models.LotSummary.type()"
   fullName: "com.azure.resourcemanager.consumption.models.LotSummary.type()"
   name: "type()"
@@ -234,8 +270,20 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.consumption.models.LotSummary.usedAmount()"
+  fullName: "com.azure.resourcemanager.consumption.models.LotSummary.usedAmount()"
+  name: "usedAmount()"
+  nameWithType: "LotSummary.usedAmount()"
+  summary: "Gets the used<wbr>Amount property: Amount consumed from the commitment."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Amount usedAmount()"
+  desc: "Gets the usedAmount property: Amount consumed from the commitment."
+  returns:
+    description: "the usedAmount value."
+    type: "<xref href=\"com.azure.resourcemanager.consumption.models.Amount?alt=com.azure.resourcemanager.consumption.models.Amount&text=Amount\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "An immutable client-side representation of LotSummary."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

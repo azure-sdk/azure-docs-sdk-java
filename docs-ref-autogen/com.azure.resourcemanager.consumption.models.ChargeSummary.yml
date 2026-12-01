@@ -35,7 +35,9 @@ constructors:
   name: "ChargeSummary()"
   nameWithType: "ChargeSummary.ChargeSummary()"
   summary: "Creates an instance of Charge<wbr>Summary class."
-  syntax: "public ChargeSummary()"
+  modifiers:
+  - "protected"
+  syntax: "protected ChargeSummary()"
   desc: "Creates an instance of ChargeSummary class."
 methods:
 - uid: "com.azure.resourcemanager.consumption.models.ChargeSummary.etag()"
@@ -99,6 +101,16 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.consumption.models.ChargeSummary.systemData()"
+  fullName: "com.azure.resourcemanager.consumption.models.ChargeSummary.systemData()"
+  name: "systemData()"
+  nameWithType: "ChargeSummary.systemData()"
+  summary: "Get the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  syntax: "public SystemData systemData()"
+  desc: "Get the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.consumption.models.ChargeSummary.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.consumption.models.ChargeSummary.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -123,29 +135,8 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.consumption.models.ChargeSummary.validate()"
-  fullName: "com.azure.resourcemanager.consumption.models.ChargeSummary.validate()"
-  name: "validate()"
-  nameWithType: "ChargeSummary.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.consumption.models.ChargeSummary.withEtag(java.lang.String)"
-  fullName: "com.azure.resourcemanager.consumption.models.ChargeSummary.withEtag(String etag)"
-  name: "withEtag(String etag)"
-  nameWithType: "ChargeSummary.withEtag(String etag)"
-  summary: "Set the etag property: e<wbr>Tag of the resource."
-  parameters:
-  - description: "the etag value to set."
-    name: "etag"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public ChargeSummary withEtag(String etag)"
-  desc: "Set the etag property: eTag of the resource. To handle concurrent update scenario, this field will be used to determine whether the user is updating the latest version or not."
-  returns:
-    description: "the ChargeSummary object itself."
-    type: "<xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary?alt=com.azure.resourcemanager.consumption.models.ChargeSummary&text=ChargeSummary\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "A charge summary resource."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

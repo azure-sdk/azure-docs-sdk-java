@@ -21,14 +21,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **ReservationRecommendationDetailsResourceProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties?alt=com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties&text=ReservationRecommendationDetailsResourceProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
-constructors:
-- uid: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.ReservationRecommendationDetailsResourceProperties()"
-  fullName: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.ReservationRecommendationDetailsResourceProperties()"
-  name: "ReservationRecommendationDetailsResourceProperties()"
-  nameWithType: "ReservationRecommendationDetailsResourceProperties.ReservationRecommendationDetailsResourceProperties()"
-  summary: "Creates an instance of Reservation<wbr>Recommendation<wbr>Details<wbr>Resource<wbr>Properties class."
-  syntax: "public ReservationRecommendationDetailsResourceProperties()"
-  desc: "Creates an instance of ReservationRecommendationDetailsResourceProperties class."
 methods:
 - uid: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.appliedScopes()"
   fullName: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.appliedScopes()"
@@ -63,12 +55,12 @@ methods:
   fullName: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.onDemandRate()"
   name: "onDemandRate()"
   nameWithType: "ReservationRecommendationDetailsResourceProperties.onDemandRate()"
-  summary: "Get the on<wbr>Demand<wbr>Rate property: Hourly on-demand rate of the resource."
-  syntax: "public Float onDemandRate()"
-  desc: "Get the onDemandRate property: Hourly on-demand rate of the resource. Includes only hardware rate i.e, software rate is not included."
+  summary: "Get the on<wbr>Demand<wbr>Rate property: On-demand rate of the resource."
+  syntax: "public Double onDemandRate()"
+  desc: "Get the onDemandRate property: On-demand rate of the resource. Most resources use hourly rates, except for BlockBlob, ManagedDisk, Backup, and Azure Files, which use monthly rates. Only hardware rates are included; software rates are excluded. Note: there could be new resources that use hourly rates in the future."
   returns:
     description: "the onDemandRate value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Float.html\">Float</a>"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
 - uid: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.product()"
   fullName: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.product()"
   name: "product()"
@@ -94,11 +86,11 @@ methods:
   name: "reservationRate()"
   nameWithType: "ReservationRecommendationDetailsResourceProperties.reservationRate()"
   summary: "Get the reservation<wbr>Rate property: Hourly reservation rate of the resource."
-  syntax: "public Float reservationRate()"
+  syntax: "public Double reservationRate()"
   desc: "Get the reservationRate property: Hourly reservation rate of the resource. Varies based on the term."
   returns:
     description: "the reservationRate value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Float.html\">Float</a>"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Double.html\">Double</a>"
 - uid: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.resourceType()"
   fullName: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.resourceType()"
   name: "resourceType()"
@@ -121,17 +113,10 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.validate()"
-  fullName: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties.validate()"
-  name: "validate()"
-  nameWithType: "ReservationRecommendationDetailsResourceProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "Details of the resource."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties?alt=com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsResourceProperties&text=ReservationRecommendationDetailsResourceProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

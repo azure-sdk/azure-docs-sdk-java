@@ -16,10 +16,10 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.id()?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.id&text=id\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.kind()?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.kind&text=kind\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.name()?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.name&text=name\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.systemData()?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.systemData&text=systemData\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.tags()?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.tags&text=tags\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.toJson(com.azure.json.JsonWriter)?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.type()?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.type&text=type\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.validate()?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.validate&text=validate\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
   methodsRef:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
@@ -34,14 +34,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **LegacyUsageDetail**</br> extends <xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner&text=UsageDetailInner\" data-throw-if-not-resolved=\"False\" />"
-constructors:
-- uid: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.LegacyUsageDetail()"
-  fullName: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.LegacyUsageDetail()"
-  name: "LegacyUsageDetail()"
-  nameWithType: "LegacyUsageDetail.LegacyUsageDetail()"
-  summary: "Creates an instance of Legacy<wbr>Usage<wbr>Detail class."
-  syntax: "public LegacyUsageDetail()"
-  desc: "Creates an instance of LegacyUsageDetail class."
 methods:
 - uid: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.accountName()"
   fullName: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.accountName()"
@@ -320,11 +312,11 @@ methods:
   name: "meterId()"
   nameWithType: "LegacyUsageDetail.meterId()"
   summary: "Get the meter<wbr>Id property: The meter id (GUID)."
-  syntax: "public UUID meterId()"
+  syntax: "public String meterId()"
   desc: "Get the meterId property: The meter id (GUID). Not available for marketplace. For reserved instance this represents the primary meter for which the reservation was purchased. For the actual VM Size for which the reservation is purchased see productOrderName."
   returns:
     description: "the meterId value."
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/UUID.html\">UUID</a>"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.name()"
   fullName: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.name()"
   name: "name()"
@@ -546,6 +538,17 @@ methods:
   returns:
     description: "the subscriptionName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.systemData()"
+  fullName: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.systemData()"
+  name: "systemData()"
+  nameWithType: "LegacyUsageDetail.systemData()"
+  summary: "Get the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  overridden: "com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.systemData()"
+  syntax: "public SystemData systemData()"
+  desc: "Get the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.tags()"
   fullName: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.tags()"
   name: "tags()"
@@ -601,16 +604,8 @@ methods:
   returns:
     description: "the unitPrice value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html\">BigDecimal</a>"
-- uid: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.validate()"
-  fullName: "com.azure.resourcemanager.consumption.models.LegacyUsageDetail.validate()"
-  name: "validate()"
-  nameWithType: "LegacyUsageDetail.validate()"
-  summary: "Validates the instance."
-  overridden: "com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner.validate()"
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "Legacy usage detail."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

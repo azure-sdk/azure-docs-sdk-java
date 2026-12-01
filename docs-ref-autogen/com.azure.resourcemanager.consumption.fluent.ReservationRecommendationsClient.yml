@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with reservation recommendations operations. This includes\n '/subscriptions/{subscriptionId}/' for subscription scope,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resource group scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for BillingAccount scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}' for\n billingProfile scope."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "resourceScope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<ReservationRecommendationInner> list(String resourceScope)"
@@ -30,7 +30,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with reservation recommendations operations. This includes\n '/subscriptions/{subscriptionId}/' for subscription scope,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resource group scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for BillingAccount scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}' for\n billingProfile scope."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "resourceScope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "May be used to filter reservationRecommendations by: properties/scope with allowed values\n ['Single', 'Shared'] and default value 'Single'; properties/resourceType with allowed values ['VirtualMachines',\n 'SQLDatabases', 'PostgreSQL', 'ManagedDisk', 'MySQL', 'RedHat', 'MariaDB', 'RedisCache', 'CosmosDB',\n 'SqlDataWarehouse', 'SUSELinux', 'AppService', 'BlockBlob', 'AzureDataExplorer', 'VMwareCloudSimple'] and default\n value 'VirtualMachines'; and properties/lookBackPeriod with allowed values ['Last7Days', 'Last30Days',\n 'Last60Days'] and default value 'Last7Days'."
@@ -48,4 +48,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in ReservationRecommendationsClient."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

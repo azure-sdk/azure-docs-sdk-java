@@ -10,15 +10,15 @@ methods:
   fullName: "com.azure.resourcemanager.consumption.models.ReservationsDetails.list(String resourceScope)"
   name: "list(String resourceScope)"
   nameWithType: "ReservationsDetails.list(String resourceScope)"
-  summary: "Lists the reservations details for the defined scope and provided date range."
+  summary: "Lists the reservations details for provided date range."
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with reservations details operations. This includes\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for BillingAccount scope (legacy), and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}' for\n BillingProfile scope (modern)."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "resourceScope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<ReservationDetail> list(String resourceScope)"
-  desc: "Lists the reservations details for the defined scope and provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
+  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. If the data size is too large, customers may also get 504 as the API timed out preparing the data. In such cases, API call should be made with smaller date ranges or a call to Generate Reservation Details Report API should be made as it is asynchronous and will not run into response size time outs."
   returns:
     description: "result of listing reservation details as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationDetail?alt=com.azure.resourcemanager.consumption.models.ReservationDetail&text=ReservationDetail\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -26,11 +26,11 @@ methods:
   fullName: "com.azure.resourcemanager.consumption.models.ReservationsDetails.list(String resourceScope, String startDate, String endDate, String filter, String reservationId, String reservationOrderId, Context context)"
   name: "list(String resourceScope, String startDate, String endDate, String filter, String reservationId, String reservationOrderId, Context context)"
   nameWithType: "ReservationsDetails.list(String resourceScope, String startDate, String endDate, String filter, String reservationId, String reservationOrderId, Context context)"
-  summary: "Lists the reservations details for the defined scope and provided date range."
+  summary: "Lists the reservations details for provided date range."
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with reservations details operations. This includes\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for BillingAccount scope (legacy), and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}' for\n BillingProfile scope (modern)."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "resourceScope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Start date. Only applicable when querying with billing profile."
@@ -52,7 +52,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ReservationDetail> list(String resourceScope, String startDate, String endDate, String filter, String reservationId, String reservationOrderId, Context context)"
-  desc: "Lists the reservations details for the defined scope and provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
+  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. If the data size is too large, customers may also get 504 as the API timed out preparing the data. In such cases, API call should be made with smaller date ranges or a call to Generate Reservation Details Report API should be made as it is asynchronous and will not run into response size time outs."
   returns:
     description: "result of listing reservation details as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationDetail?alt=com.azure.resourcemanager.consumption.models.ReservationDetail&text=ReservationDetail\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -71,7 +71,7 @@ methods:
     name: "filter"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<ReservationDetail> listByReservationOrder(String reservationOrderId, String filter)"
-  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
+  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. If the data size is too large, customers may also get 504 as the API timed out preparing the data. In such cases, API call should be made with smaller date ranges or a call to Generate Reservation Details Report API should be made as it is asynchronous and will not run into response size time outs."
   returns:
     description: "result of listing reservation details as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationDetail?alt=com.azure.resourcemanager.consumption.models.ReservationDetail&text=ReservationDetail\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -93,7 +93,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ReservationDetail> listByReservationOrder(String reservationOrderId, String filter, Context context)"
-  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
+  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. If the data size is too large, customers may also get 504 as the API timed out preparing the data. In such cases, API call should be made with smaller date ranges or a call to Generate Reservation Details Report API should be made as it is asynchronous and will not run into response size time outs."
   returns:
     description: "result of listing reservation details as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationDetail?alt=com.azure.resourcemanager.consumption.models.ReservationDetail&text=ReservationDetail\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -115,7 +115,7 @@ methods:
     name: "filter"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<ReservationDetail> listByReservationOrderAndReservation(String reservationOrderId, String reservationId, String filter)"
-  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
+  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. If the data size is too large, customers may also get 504 as the API timed out preparing the data. In such cases, API call should be made with smaller date ranges or a call to Generate Reservation Details Report API should be made as it is asynchronous and will not run into response size time outs."
   returns:
     description: "result of listing reservation details as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationDetail?alt=com.azure.resourcemanager.consumption.models.ReservationDetail&text=ReservationDetail\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -140,7 +140,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ReservationDetail> listByReservationOrderAndReservation(String reservationOrderId, String reservationId, String filter, Context context)"
-  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
+  desc: "Lists the reservations details for provided date range. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. If the data size is too large, customers may also get 504 as the API timed out preparing the data. In such cases, API call should be made with smaller date ranges or a call to Generate Reservation Details Report API should be made as it is asynchronous and will not run into response size time outs."
   returns:
     description: "result of listing reservation details as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationDetail?alt=com.azure.resourcemanager.consumption.models.ReservationDetail&text=ReservationDetail\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -148,4 +148,4 @@ type: "interface"
 desc: "Resource collection API of ReservationsDetails."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Azure Management Group ID."
+  - description: "Order Id of the reservation."
     name: "managementGroupId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract ManagementGroupAggregatedCostResultInner getByManagementGroup(String managementGroupId)"
@@ -30,10 +30,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Azure Management Group ID."
+  - description: "Order Id of the reservation."
     name: "managementGroupId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "May be used to filter aggregated cost by properties/usageStart (Utc time), properties/usageEnd (Utc\n time). The filter supports 'eq', 'lt', 'gt', 'le', 'ge', and 'and'. It does not currently support 'ne', 'or', or\n 'not'. Tag filter is a key value pair string where key and value is separated by a colon (:)."
+  - description: "Required only for daily grain. The properties/UsageDate for start date and end date. The filter\n supports 'le' and 'ge'."
     name: "filter"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -52,7 +52,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Azure Management Group ID."
+  - description: "Order Id of the reservation."
     name: "managementGroupId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Billing Period Name."
@@ -71,7 +71,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Azure Management Group ID."
+  - description: "Order Id of the reservation."
     name: "managementGroupId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Billing Period Name."
@@ -89,4 +89,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in AggregatedCostsClient."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

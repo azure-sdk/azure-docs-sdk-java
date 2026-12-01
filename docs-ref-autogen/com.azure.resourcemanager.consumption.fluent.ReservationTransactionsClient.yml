@@ -18,14 +18,14 @@ methods:
     name: "billingAccountId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<ReservationTransactionInner> list(String billingAccountId)"
-  desc: "List of transactions for reserved instances on billing account scope. Note: The refund transactions are posted along with its purchase transaction (i.e. in the purchase billing month). For example, The refund is requested in May 2021. This refund transaction will have event date as May 2021 but the billing month as April 2020 when the reservation purchase was made."
+  desc: "List of transactions for reserved instances on billing account scope. Note: The refund transactions are posted along with its purchase transaction (i.e. in the purchase billing month). For example, The refund is requested in May 2021. This refund transaction will have event date as May 2021 but the billing month as April 2020 when the reservation purchase was made. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation recommendations as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.fluent.models.ReservationTransactionInner?alt=com.azure.resourcemanager.consumption.fluent.models.ReservationTransactionInner&text=ReservationTransactionInner\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.consumption.fluent.ReservationTransactionsClient.list(java.lang.String,java.lang.String,com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.consumption.fluent.ReservationTransactionsClient.list(String billingAccountId, String filter, Context context)"
-  name: "list(String billingAccountId, String filter, Context context)"
-  nameWithType: "ReservationTransactionsClient.list(String billingAccountId, String filter, Context context)"
+- uid: "com.azure.resourcemanager.consumption.fluent.ReservationTransactionsClient.list(java.lang.String,java.lang.String,java.lang.Boolean,java.math.BigDecimal,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.consumption.fluent.ReservationTransactionsClient.list(String billingAccountId, String filter, Boolean useMarkupIfPartner, BigDecimal previewMarkupPercentage, Context context)"
+  name: "list(String billingAccountId, String filter, Boolean useMarkupIfPartner, BigDecimal previewMarkupPercentage, Context context)"
+  nameWithType: "ReservationTransactionsClient.list(String billingAccountId, String filter, Boolean useMarkupIfPartner, BigDecimal previewMarkupPercentage, Context context)"
   summary: "List of transactions for reserved instances on billing account scope."
   modifiers:
   - "abstract"
@@ -36,11 +36,17 @@ methods:
   - description: "Filter reservation transactions by date range. The properties/EventDate for start date and end\n date. The filter supports 'le' and 'ge'. Note: API returns data for the entire start date's and end date's\n billing month. For example, filter properties/eventDate+ge+2020-01-01+AND+properties/eventDate+le+2020-12-29 will\n include data for the entire December 2020 month (i.e. will contain records for dates December 30 and 31)."
     name: "filter"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "Applies mark up to the transactions if the caller is a partner."
+    name: "useMarkupIfPartner"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+  - description: "Preview markup percentage to be applied."
+    name: "previewMarkupPercentage"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html\">BigDecimal</a>"
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract PagedIterable<ReservationTransactionInner> list(String billingAccountId, String filter, Context context)"
-  desc: "List of transactions for reserved instances on billing account scope. Note: The refund transactions are posted along with its purchase transaction (i.e. in the purchase billing month). For example, The refund is requested in May 2021. This refund transaction will have event date as May 2021 but the billing month as April 2020 when the reservation purchase was made."
+  syntax: "public abstract PagedIterable<ReservationTransactionInner> list(String billingAccountId, String filter, Boolean useMarkupIfPartner, BigDecimal previewMarkupPercentage, Context context)"
+  desc: "List of transactions for reserved instances on billing account scope. Note: The refund transactions are posted along with its purchase transaction (i.e. in the purchase billing month). For example, The refund is requested in May 2021. This refund transaction will have event date as May 2021 but the billing month as April 2020 when the reservation purchase was made. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation recommendations as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.fluent.models.ReservationTransactionInner?alt=com.azure.resourcemanager.consumption.fluent.models.ReservationTransactionInner&text=ReservationTransactionInner\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -59,7 +65,7 @@ methods:
     name: "billingProfileId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<ModernReservationTransactionInner> listByBillingProfile(String billingAccountId, String billingProfileId)"
-  desc: "List of transactions for reserved instances on billing profile scope. The refund transactions are posted along with its purchase transaction (i.e. in the purchase billing month). For example, The refund is requested in May 2021. This refund transaction will have event date as May 2021 but the billing month as April 2020 when the reservation purchase was made."
+  desc: "List of transactions for reserved instances on billing profile scope. The refund transactions are posted along with its purchase transaction (i.e. in the purchase billing month). For example, The refund is requested in May 2021. This refund transaction will have event date as May 2021 but the billing month as April 2020 when the reservation purchase was made. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation recommendations as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.fluent.models.ModernReservationTransactionInner?alt=com.azure.resourcemanager.consumption.fluent.models.ModernReservationTransactionInner&text=ModernReservationTransactionInner\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -84,7 +90,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ModernReservationTransactionInner> listByBillingProfile(String billingAccountId, String billingProfileId, String filter, Context context)"
-  desc: "List of transactions for reserved instances on billing profile scope. The refund transactions are posted along with its purchase transaction (i.e. in the purchase billing month). For example, The refund is requested in May 2021. This refund transaction will have event date as May 2021 but the billing month as April 2020 when the reservation purchase was made."
+  desc: "List of transactions for reserved instances on billing profile scope. The refund transactions are posted along with its purchase transaction (i.e. in the purchase billing month). For example, The refund is requested in May 2021. This refund transaction will have event date as May 2021 but the billing month as April 2020 when the reservation purchase was made. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation recommendations as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.fluent.models.ModernReservationTransactionInner?alt=com.azure.resourcemanager.consumption.fluent.models.ModernReservationTransactionInner&text=ModernReservationTransactionInner\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -92,4 +98,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in ReservationTransactionsClient."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

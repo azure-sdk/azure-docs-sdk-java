@@ -37,10 +37,10 @@ methods:
   returns:
     description: "reservation recommendation details."
     type: "<xref href=\"com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsModel?alt=com.azure.resourcemanager.consumption.models.ReservationRecommendationDetailsModel&text=ReservationRecommendationDetailsModel\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetails.getWithResponse(java.lang.String,com.azure.resourcemanager.consumption.models.Scope,java.lang.String,com.azure.resourcemanager.consumption.models.Term,com.azure.resourcemanager.consumption.models.LookBackPeriod,java.lang.String,com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetails.getWithResponse(String resourceScope, Scope scope, String region, Term term, LookBackPeriod lookBackPeriod, String product, Context context)"
-  name: "getWithResponse(String resourceScope, Scope scope, String region, Term term, LookBackPeriod lookBackPeriod, String product, Context context)"
-  nameWithType: "ReservationRecommendationDetails.getWithResponse(String resourceScope, Scope scope, String region, Term term, LookBackPeriod lookBackPeriod, String product, Context context)"
+- uid: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetails.getWithResponse(java.lang.String,com.azure.resourcemanager.consumption.models.Scope,java.lang.String,com.azure.resourcemanager.consumption.models.Term,com.azure.resourcemanager.consumption.models.LookBackPeriod,java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.consumption.models.ReservationRecommendationDetails.getWithResponse(String resourceScope, Scope scope, String region, Term term, LookBackPeriod lookBackPeriod, String product, String filter, String managementGroupId, Context context)"
+  name: "getWithResponse(String resourceScope, Scope scope, String region, Term term, LookBackPeriod lookBackPeriod, String product, String filter, String managementGroupId, Context context)"
+  nameWithType: "ReservationRecommendationDetails.getWithResponse(String resourceScope, Scope scope, String region, Term term, LookBackPeriod lookBackPeriod, String product, String filter, String managementGroupId, Context context)"
   summary: "Details of a reservation recommendation for what-if analysis of reserved instances."
   modifiers:
   - "abstract"
@@ -63,10 +63,16 @@ methods:
   - description: "Filter the products for which reservation recommendation results are generated. Examples:\n Standard_DS1_v2 (for VM), Premium_SSD_Managed_Disks_P30 (for Managed Disks)."
     name: "product"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "Used to filter reservation recommendation details by: properties/subscriptionId can be specified\n for billing account and billing profile paths."
+    name: "filter"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "Specify the management group ID. Required when recommendation scope is\n 'ManagementGroup'."
+    name: "managementGroupId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract Response<ReservationRecommendationDetailsModel> getWithResponse(String resourceScope, Scope scope, String region, Term term, LookBackPeriod lookBackPeriod, String product, Context context)"
+  syntax: "public abstract Response<ReservationRecommendationDetailsModel> getWithResponse(String resourceScope, Scope scope, String region, Term term, LookBackPeriod lookBackPeriod, String product, String filter, String managementGroupId, Context context)"
   desc: "Details of a reservation recommendation for what-if analysis of reserved instances."
   returns:
     description: "reservation recommendation details along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
@@ -75,4 +81,4 @@ type: "interface"
 desc: "Resource collection API of ReservationRecommendationDetails."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

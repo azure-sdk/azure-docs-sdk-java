@@ -14,11 +14,11 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with usage details operations. This includes '/subscriptions/{subscriptionId}/'\n for subscription scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account\n scope, '/providers/Microsoft.Billing/departments/{departmentId}' for Department scope,\n '/providers/Microsoft.Billing/enrollmentAccounts/{enrollmentAccountId}' for EnrollmentAccount scope and\n '/providers/Microsoft.Management/managementGroups/{managementGroupId}' for Management Group scope. For\n subscription, billing account, department, enrollment account and management group, you can also add billing\n period to the scope using '/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}'. For e.g. to specify\n billing period at department scope use\n '/providers/Microsoft.Billing/departments/{departmentId}/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}'.\n Also, Modern Commerce Account scopes are '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for\n billingAccount scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}' for\n billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<UsageDetailInner> list(String scope)"
-  desc: "Lists the usage details for the defined scope. Usage details are available via this API only for May 1, 2014 or later."
+  desc: "Lists the usage details for the defined scope. Usage details are available via this API only for May 1, 2014 or later. \\*\\*Note:Microsoft will be retiring the Consumption Usage Details API at some point in the future. We do not recommend that you take a new dependency on this API. Please use the Cost Details API instead. We will notify customers once a date for retirement has been determined.For Learn more,see \\[Generate Cost Details Report - Create Operation\\](https://learn.microsoft.com/en-us/rest/api/cost-management/generate-cost-details-report/create-operation?tabs=HTTP)\\*\\*."
   returns:
     description: "result of listing usage details as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner&text=UsageDetailInner\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -30,7 +30,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with usage details operations. This includes '/subscriptions/{subscriptionId}/'\n for subscription scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account\n scope, '/providers/Microsoft.Billing/departments/{departmentId}' for Department scope,\n '/providers/Microsoft.Billing/enrollmentAccounts/{enrollmentAccountId}' for EnrollmentAccount scope and\n '/providers/Microsoft.Management/managementGroups/{managementGroupId}' for Management Group scope. For\n subscription, billing account, department, enrollment account and management group, you can also add billing\n period to the scope using '/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}'. For e.g. to specify\n billing period at department scope use\n '/providers/Microsoft.Billing/departments/{departmentId}/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}'.\n Also, Modern Commerce Account scopes are '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for\n billingAccount scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}' for\n billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "May be used to expand the properties/additionalInfo or properties/meterDetails within a list of\n usage details. By default, these fields are not included when listing usage details."
@@ -52,7 +52,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<UsageDetailInner> list(String scope, String expand, String filter, String skiptoken, Integer top, Metrictype metric, Context context)"
-  desc: "Lists the usage details for the defined scope. Usage details are available via this API only for May 1, 2014 or later."
+  desc: "Lists the usage details for the defined scope. Usage details are available via this API only for May 1, 2014 or later. \\*\\*Note:Microsoft will be retiring the Consumption Usage Details API at some point in the future. We do not recommend that you take a new dependency on this API. Please use the Cost Details API instead. We will notify customers once a date for retirement has been determined.For Learn more,see \\[Generate Cost Details Report - Create Operation\\](https://learn.microsoft.com/en-us/rest/api/cost-management/generate-cost-details-report/create-operation?tabs=HTTP)\\*\\*."
   returns:
     description: "result of listing usage details as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner?alt=com.azure.resourcemanager.consumption.fluent.models.UsageDetailInner&text=UsageDetailInner\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -60,4 +60,4 @@ type: "interface"
 desc: "An instance of this class provides access to all the operations defined in UsageDetailsClient."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

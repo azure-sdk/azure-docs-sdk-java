@@ -16,10 +16,9 @@ inheritedClassMethods:
   - "<xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary.id()?alt=com.azure.resourcemanager.consumption.models.ChargeSummary.id&text=id\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary.kind()?alt=com.azure.resourcemanager.consumption.models.ChargeSummary.kind&text=kind\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary.name()?alt=com.azure.resourcemanager.consumption.models.ChargeSummary.name&text=name\" data-throw-if-not-resolved=\"False\" />"
+  - "<xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary.systemData()?alt=com.azure.resourcemanager.consumption.models.ChargeSummary.systemData&text=systemData\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary.toJson(com.azure.json.JsonWriter)?alt=com.azure.resourcemanager.consumption.models.ChargeSummary.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary.type()?alt=com.azure.resourcemanager.consumption.models.ChargeSummary.type&text=type\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary.validate()?alt=com.azure.resourcemanager.consumption.models.ChargeSummary.validate&text=validate\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary.withEtag(java.lang.String)?alt=com.azure.resourcemanager.consumption.models.ChargeSummary.withEtag&text=withEtag\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
   methodsRef:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
@@ -34,14 +33,6 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
 syntax: "public final class **LegacyChargeSummary**</br> extends <xref href=\"com.azure.resourcemanager.consumption.models.ChargeSummary?alt=com.azure.resourcemanager.consumption.models.ChargeSummary&text=ChargeSummary\" data-throw-if-not-resolved=\"False\" />"
-constructors:
-- uid: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.LegacyChargeSummary()"
-  fullName: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.LegacyChargeSummary()"
-  name: "LegacyChargeSummary()"
-  nameWithType: "LegacyChargeSummary.LegacyChargeSummary()"
-  summary: "Creates an instance of Legacy<wbr>Charge<wbr>Summary class."
-  syntax: "public LegacyChargeSummary()"
-  desc: "Creates an instance of LegacyChargeSummary class."
 methods:
 - uid: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.azureCharges()"
   fullName: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.azureCharges()"
@@ -92,6 +83,17 @@ methods:
   desc: "Get the currency property: Currency Code."
   returns:
     description: "the currency value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.etag()"
+  fullName: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.etag()"
+  name: "etag()"
+  nameWithType: "LegacyChargeSummary.etag()"
+  summary: "Get the etag property: e<wbr>Tag of the resource."
+  overridden: "com.azure.resourcemanager.consumption.models.ChargeSummary.etag()"
+  syntax: "public String etag()"
+  desc: "Get the etag property: eTag of the resource. To handle concurrent update scenario, this field will be used to determine whether the user is updating the latest version or not."
+  returns:
+    description: "the etag value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.fromJson(JsonReader jsonReader)"
@@ -145,6 +147,17 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.systemData()"
+  fullName: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.systemData()"
+  name: "systemData()"
+  nameWithType: "LegacyChargeSummary.systemData()"
+  summary: "Get the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  overridden: "com.azure.resourcemanager.consumption.models.ChargeSummary.systemData()"
+  syntax: "public SystemData systemData()"
+  desc: "Get the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -189,29 +202,8 @@ methods:
   returns:
     description: "the usageStart value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.validate()"
-  fullName: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.validate()"
-  name: "validate()"
-  nameWithType: "LegacyChargeSummary.validate()"
-  summary: "Validates the instance."
-  overridden: "com.azure.resourcemanager.consumption.models.ChargeSummary.validate()"
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.withEtag(java.lang.String)"
-  fullName: "com.azure.resourcemanager.consumption.models.LegacyChargeSummary.withEtag(String etag)"
-  name: "withEtag(String etag)"
-  nameWithType: "LegacyChargeSummary.withEtag(String etag)"
-  summary: "Set the etag property: e<wbr>Tag of the resource."
-  overridden: "com.azure.resourcemanager.consumption.models.ChargeSummary.withEtag(java.lang.String)"
-  parameters:
-  - name: "etag"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public LegacyChargeSummary withEtag(String etag)"
-  desc: "Set the etag property: eTag of the resource. To handle concurrent update scenario, this field will be used to determine whether the user is updating the latest version or not."
-  returns:
-    type: "<xref href=\"com.azure.resourcemanager.consumption.models.LegacyChargeSummary?alt=com.azure.resourcemanager.consumption.models.LegacyChargeSummary&text=LegacyChargeSummary\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Legacy charge summary."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

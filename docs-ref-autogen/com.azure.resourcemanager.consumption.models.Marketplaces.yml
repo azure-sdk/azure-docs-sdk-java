@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with marketplace operations. This includes '/subscriptions/{subscriptionId}/'\n for subscription scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account\n scope, '/providers/Microsoft.Billing/departments/{departmentId}' for Department scope,\n '/providers/Microsoft.Billing/enrollmentAccounts/{enrollmentAccountId}' for EnrollmentAccount scope and\n '/providers/Microsoft.Management/managementGroups/{managementGroupId}' for Management Group scope. For\n subscription, billing account, department, enrollment account and ManagementGroup, you can also add billing\n period to the scope using '/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}'. For e.g. to specify\n billing period at department scope use\n '/providers/Microsoft.Billing/departments/{departmentId}/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}'."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<Marketplace> list(String scope)"
@@ -30,7 +30,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with marketplace operations. This includes '/subscriptions/{subscriptionId}/'\n for subscription scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account\n scope, '/providers/Microsoft.Billing/departments/{departmentId}' for Department scope,\n '/providers/Microsoft.Billing/enrollmentAccounts/{enrollmentAccountId}' for EnrollmentAccount scope and\n '/providers/Microsoft.Management/managementGroups/{managementGroupId}' for Management Group scope. For\n subscription, billing account, department, enrollment account and ManagementGroup, you can also add billing\n period to the scope using '/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}'. For e.g. to specify\n billing period at department scope use\n '/providers/Microsoft.Billing/departments/{departmentId}/providers/Microsoft.Billing/billingPeriods/{billingPeriodName}'."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "May be used to filter marketplaces by properties/usageEnd (Utc time), properties/usageStart (Utc\n time), properties/resourceGroup, properties/instanceName or properties/instanceId. The filter supports 'eq',\n 'lt', 'gt', 'le', 'ge', and 'and'. It does not currently support 'ne', 'or', or 'not'."
@@ -54,4 +54,4 @@ type: "interface"
 desc: "Resource collection API of Marketplaces."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

@@ -6,15 +6,7 @@ nameWithType: "ReservationRecommendationInner"
 summary: "A reservation recommendation resource."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
-- "<xref href=\"com.azure.core.management.ProxyResource?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
-- classRef: "<xref href=\"com.azure.core.management.ProxyResource?alt=com.azure.core.management.ProxyResource&text=ProxyResource\" data-throw-if-not-resolved=\"False\" />"
-  methodsRef:
-  - "<xref href=\"com.azure.core.management.ProxyResource.fromJson(com.azure.json.JsonReader)?alt=com.azure.core.management.ProxyResource.fromJson&text=fromJson\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.core.management.ProxyResource.id()?alt=com.azure.core.management.ProxyResource.id&text=id\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.core.management.ProxyResource.name()?alt=com.azure.core.management.ProxyResource.name&text=name\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.core.management.ProxyResource.toJson(com.azure.json.JsonWriter)?alt=com.azure.core.management.ProxyResource.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.core.management.ProxyResource.type()?alt=com.azure.core.management.ProxyResource.type&text=type\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
   methodsRef:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
@@ -28,14 +20,16 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public class **ReservationRecommendationInner**</br> extends <xref href=\"com.azure.core.management.ProxyResource?alt=com.azure.core.management.ProxyResource&text=ProxyResource\" data-throw-if-not-resolved=\"False\" />"
+syntax: "public class **ReservationRecommendationInner**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner?alt=com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner&text=ReservationRecommendationInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.ReservationRecommendationInner()"
   fullName: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.ReservationRecommendationInner()"
   name: "ReservationRecommendationInner()"
   nameWithType: "ReservationRecommendationInner.ReservationRecommendationInner()"
   summary: "Creates an instance of Reservation<wbr>Recommendation<wbr>Inner class."
-  syntax: "public ReservationRecommendationInner()"
+  modifiers:
+  - "protected"
+  syntax: "protected ReservationRecommendationInner()"
   desc: "Creates an instance of ReservationRecommendationInner class."
 methods:
 - uid: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.etag()"
@@ -61,7 +55,7 @@ methods:
     type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static ReservationRecommendationInner fromJson(JsonReader jsonReader)"
   exceptions:
-  - description: "If the deserialized JSON object was missing any required properties."
+  - description: "If an error occurs while reading the ReservationRecommendationInner."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   desc: "Reads an instance of ReservationRecommendationInner from the JsonReader."
   returns:
@@ -71,10 +65,9 @@ methods:
   fullName: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.id()"
   name: "id()"
   nameWithType: "ReservationRecommendationInner.id()"
-  summary: "Get the id property: Fully qualified resource Id for the resource."
-  overridden: "com.azure.core.management.ProxyResource.id()"
+  summary: "Get the id property: Fully qualified resource ID for the resource."
   syntax: "public String id()"
-  desc: "Get the id property: Fully qualified resource Id for the resource."
+  desc: "Get the id property: Fully qualified resource ID for the resource. Ex - /subscriptions/\\{subscriptionId\\}/resourceGroups/\\{resourceGroupName\\}/providers/\\{resourceProviderNamespace\\}/\\{resourceType\\}/\\{resourceName\\}."
   returns:
     description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -103,7 +96,6 @@ methods:
   name: "name()"
   nameWithType: "ReservationRecommendationInner.name()"
   summary: "Get the name property: The name of the resource."
-  overridden: "com.azure.core.management.ProxyResource.name()"
   syntax: "public String name()"
   desc: "Get the name property: The name of the resource."
   returns:
@@ -119,6 +111,16 @@ methods:
   returns:
     description: "the sku value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.systemData()"
+  fullName: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.systemData()"
+  name: "systemData()"
+  nameWithType: "ReservationRecommendationInner.systemData()"
+  summary: "Get the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  syntax: "public SystemData systemData()"
+  desc: "Get the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.tags()"
   fullName: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.tags()"
   name: "tags()"
@@ -133,7 +135,6 @@ methods:
   fullName: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
   nameWithType: "ReservationRecommendationInner.toJson(JsonWriter jsonWriter)"
-  overridden: "com.azure.core.management.ProxyResource.toJson(com.azure.json.JsonWriter)"
   parameters:
   - name: "jsonWriter"
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
@@ -147,21 +148,15 @@ methods:
   name: "type()"
   nameWithType: "ReservationRecommendationInner.type()"
   summary: "Get the type property: The type of the resource."
-  overridden: "com.azure.core.management.ProxyResource.type()"
   syntax: "public String type()"
-  desc: "Get the type property: The type of the resource."
+  desc: "Get the type property: The type of the resource. E.g. \"Microsoft.Compute/virtualMachines\" or \"Microsoft.Storage/storageAccounts\"."
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.validate()"
-  fullName: "com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner.validate()"
-  name: "validate()"
-  nameWithType: "ReservationRecommendationInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 type: "class"
 desc: "A reservation recommendation resource."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner?alt=com.azure.resourcemanager.consumption.fluent.models.ReservationRecommendationInner&text=ReservationRecommendationInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.consumption.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0

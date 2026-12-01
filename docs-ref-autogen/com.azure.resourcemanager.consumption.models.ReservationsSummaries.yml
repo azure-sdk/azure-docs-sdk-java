@@ -14,14 +14,14 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with reservations summaries operations. This includes\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for BillingAccount scope (legacy), and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}' for\n BillingProfile scope (modern)."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "resourceScope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Can be daily or monthly."
     name: "grain"
     type: "<xref href=\"com.azure.resourcemanager.consumption.models.Datagrain?alt=com.azure.resourcemanager.consumption.models.Datagrain&text=Datagrain\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ReservationSummary> list(String resourceScope, Datagrain grain)"
-  desc: "Lists the reservations summaries for the defined scope daily or monthly grain."
+  desc: "Lists the reservations summaries for the defined scope daily or monthly grain. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation summaries as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationSummary?alt=com.azure.resourcemanager.consumption.models.ReservationSummary&text=ReservationSummary\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -33,7 +33,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with reservations summaries operations. This includes\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for BillingAccount scope (legacy), and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}' for\n BillingProfile scope (modern)."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "resourceScope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Can be daily or monthly."
@@ -58,7 +58,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ReservationSummary> list(String resourceScope, Datagrain grain, String startDate, String endDate, String filter, String reservationId, String reservationOrderId, Context context)"
-  desc: "Lists the reservations summaries for the defined scope daily or monthly grain."
+  desc: "Lists the reservations summaries for the defined scope daily or monthly grain. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation summaries as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationSummary?alt=com.azure.resourcemanager.consumption.models.ReservationSummary&text=ReservationSummary\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -77,7 +77,7 @@ methods:
     name: "grain"
     type: "<xref href=\"com.azure.resourcemanager.consumption.models.Datagrain?alt=com.azure.resourcemanager.consumption.models.Datagrain&text=Datagrain\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ReservationSummary> listByReservationOrder(String reservationOrderId, Datagrain grain)"
-  desc: "Lists the reservations summaries for daily or monthly grain."
+  desc: "Lists the reservations summaries for daily or monthly grain. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation summaries as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationSummary?alt=com.azure.resourcemanager.consumption.models.ReservationSummary&text=ReservationSummary\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -102,7 +102,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ReservationSummary> listByReservationOrder(String reservationOrderId, Datagrain grain, String filter, Context context)"
-  desc: "Lists the reservations summaries for daily or monthly grain."
+  desc: "Lists the reservations summaries for daily or monthly grain. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation summaries as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationSummary?alt=com.azure.resourcemanager.consumption.models.ReservationSummary&text=ReservationSummary\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -124,7 +124,7 @@ methods:
     name: "grain"
     type: "<xref href=\"com.azure.resourcemanager.consumption.models.Datagrain?alt=com.azure.resourcemanager.consumption.models.Datagrain&text=Datagrain\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ReservationSummary> listByReservationOrderAndReservation(String reservationOrderId, String reservationId, Datagrain grain)"
-  desc: "Lists the reservations summaries for daily or monthly grain."
+  desc: "Lists the reservations summaries for daily or monthly grain. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation summaries as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationSummary?alt=com.azure.resourcemanager.consumption.models.ReservationSummary&text=ReservationSummary\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -152,7 +152,7 @@ methods:
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract PagedIterable<ReservationSummary> listByReservationOrderAndReservation(String reservationOrderId, String reservationId, Datagrain grain, String filter, Context context)"
-  desc: "Lists the reservations summaries for daily or monthly grain."
+  desc: "Lists the reservations summaries for daily or monthly grain. Note: ARM has a payload size limit of 12MB, so currently callers get 400 when the response size exceeds the ARM limit. In such cases, API call should be made with smaller date ranges."
   returns:
     description: "result of listing reservation summaries as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.consumption.models.ReservationSummary?alt=com.azure.resourcemanager.consumption.models.ReservationSummary&text=ReservationSummary\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -160,4 +160,4 @@ type: "interface"
 desc: "Resource collection API of ReservationsSummaries."
 metadata: {}
 package: "com.azure.resourcemanager.consumption.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0
