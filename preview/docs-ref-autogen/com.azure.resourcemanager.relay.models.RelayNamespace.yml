@@ -66,6 +66,18 @@ methods:
   returns:
     description: "the metricId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.relay.models.RelayNamespace.minimumTlsVersion()"
+  fullName: "com.azure.resourcemanager.relay.models.RelayNamespace.minimumTlsVersion()"
+  name: "minimumTlsVersion()"
+  nameWithType: "RelayNamespace.minimumTlsVersion()"
+  summary: "Gets the minimum<wbr>Tls<wbr>Version property: The minimum TLS version for the namespace."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract TlsVersion minimumTlsVersion()"
+  desc: "Gets the minimumTlsVersion property: The minimum TLS version for the namespace. Supported values are 1.2 and 1.3. The service defaults to 1.2 when the property is omitted. Existing namespaces configured with TLS 1.0 or 1.1 are reported as TLS 1.2."
+  returns:
+    description: "the minimumTlsVersion value."
+    type: "<xref href=\"com.azure.resourcemanager.relay.models.TlsVersion?alt=com.azure.resourcemanager.relay.models.TlsVersion&text=TlsVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.relay.models.RelayNamespace.name()"
   fullName: "com.azure.resourcemanager.relay.models.RelayNamespace.name()"
   name: "name()"
@@ -78,18 +90,42 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.relay.models.RelayNamespace.privateEndpointConnections()"
+  fullName: "com.azure.resourcemanager.relay.models.RelayNamespace.privateEndpointConnections()"
+  name: "privateEndpointConnections()"
+  nameWithType: "RelayNamespace.privateEndpointConnections()"
+  summary: "Gets the private<wbr>Endpoint<wbr>Connections property: List of private endpoint connections."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract List<PrivateEndpointConnection> privateEndpointConnections()"
+  desc: "Gets the privateEndpointConnections property: List of private endpoint connections."
+  returns:
+    description: "the privateEndpointConnections value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.relay.models.PrivateEndpointConnection?alt=com.azure.resourcemanager.relay.models.PrivateEndpointConnection&text=PrivateEndpointConnection\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.RelayNamespace.provisioningState()"
   fullName: "com.azure.resourcemanager.relay.models.RelayNamespace.provisioningState()"
   name: "provisioningState()"
   nameWithType: "RelayNamespace.provisioningState()"
-  summary: "Gets the provisioning<wbr>State property: The provisioning<wbr>State property."
+  summary: "Gets the provisioning<wbr>State property: Provisioning state of the Namespace."
   modifiers:
   - "abstract"
-  syntax: "public abstract ProvisioningStateEnum provisioningState()"
-  desc: "Gets the provisioningState property: The provisioningState property."
+  syntax: "public abstract String provisioningState()"
+  desc: "Gets the provisioningState property: Provisioning state of the Namespace."
   returns:
     description: "the provisioningState value."
-    type: "<xref href=\"com.azure.resourcemanager.relay.models.ProvisioningStateEnum?alt=com.azure.resourcemanager.relay.models.ProvisioningStateEnum&text=ProvisioningStateEnum\" data-throw-if-not-resolved=\"False\" />"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.relay.models.RelayNamespace.publicNetworkAccess()"
+  fullName: "com.azure.resourcemanager.relay.models.RelayNamespace.publicNetworkAccess()"
+  name: "publicNetworkAccess()"
+  nameWithType: "RelayNamespace.publicNetworkAccess()"
+  summary: "Gets the public<wbr>Network<wbr>Access property: This determines if traffic is allowed over public network."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract PublicNetworkAccess publicNetworkAccess()"
+  desc: "Gets the publicNetworkAccess property: This determines if traffic is allowed over public network. By default it is enabled."
+  returns:
+    description: "the publicNetworkAccess value."
+    type: "<xref href=\"com.azure.resourcemanager.relay.models.PublicNetworkAccess?alt=com.azure.resourcemanager.relay.models.PublicNetworkAccess&text=PublicNetworkAccess\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.relay.models.RelayNamespace.refresh()"
   fullName: "com.azure.resourcemanager.relay.models.RelayNamespace.refresh()"
   name: "refresh()"
@@ -178,6 +214,30 @@ methods:
   returns:
     description: "the sku value."
     type: "<xref href=\"com.azure.resourcemanager.relay.models.Sku?alt=com.azure.resourcemanager.relay.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.relay.models.RelayNamespace.status()"
+  fullName: "com.azure.resourcemanager.relay.models.RelayNamespace.status()"
+  name: "status()"
+  nameWithType: "RelayNamespace.status()"
+  summary: "Gets the status property: Status of the Namespace."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String status()"
+  desc: "Gets the status property: Status of the Namespace."
+  returns:
+    description: "the status value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.relay.models.RelayNamespace.systemData()"
+  fullName: "com.azure.resourcemanager.relay.models.RelayNamespace.systemData()"
+  name: "systemData()"
+  nameWithType: "RelayNamespace.systemData()"
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SystemData systemData()"
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.relay.models.RelayNamespace.tags()"
   fullName: "com.azure.resourcemanager.relay.models.RelayNamespace.tags()"
   name: "tags()"
@@ -230,4 +290,4 @@ type: "interface"
 desc: "An immutable client-side representation of RelayNamespace."
 metadata: {}
 package: "com.azure.resourcemanager.relay.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.2.0-beta.1

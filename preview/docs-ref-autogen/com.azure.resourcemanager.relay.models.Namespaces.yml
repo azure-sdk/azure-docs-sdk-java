@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Parameters to check availability of the specified namespace name."
+  - description: "The request body."
     name: "parameters"
     type: "<xref href=\"com.azure.resourcemanager.relay.models.CheckNameAvailability?alt=com.azure.resourcemanager.relay.models.CheckNameAvailability&text=CheckNameAvailability\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract CheckNameAvailabilityResult checkNameAvailability(CheckNameAvailability parameters)"
@@ -30,7 +30,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Parameters to check availability of the specified namespace name."
+  - description: "The request body."
     name: "parameters"
     type: "<xref href=\"com.azure.resourcemanager.relay.models.CheckNameAvailability?alt=com.azure.resourcemanager.relay.models.CheckNameAvailability&text=CheckNameAvailability\" data-throw-if-not-resolved=\"False\" />"
   - description: "The context to associate with this operation."
@@ -41,6 +41,53 @@ methods:
   returns:
     description: "description of the check name availability request properties along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.CheckNameAvailabilityResult?alt=com.azure.resourcemanager.relay.models.CheckNameAvailabilityResult&text=CheckNameAvailabilityResult\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.relay.models.Namespaces.createOrUpdateNetworkRuleSet(java.lang.String,java.lang.String,com.azure.resourcemanager.relay.fluent.models.NetworkRuleSetInner)"
+  fullName: "com.azure.resourcemanager.relay.models.Namespaces.createOrUpdateNetworkRuleSet(String resourceGroupName, String namespaceName, NetworkRuleSetInner parameters)"
+  name: "createOrUpdateNetworkRuleSet(String resourceGroupName, String namespaceName, NetworkRuleSetInner parameters)"
+  nameWithType: "Namespaces.createOrUpdateNetworkRuleSet(String resourceGroupName, String namespaceName, NetworkRuleSetInner parameters)"
+  summary: "Create or update Network<wbr>Rule<wbr>Set for a Namespace."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The namespace name."
+    name: "namespaceName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The Namespace IpFilterRule."
+    name: "parameters"
+    type: "<xref href=\"com.azure.resourcemanager.relay.fluent.models.NetworkRuleSetInner?alt=com.azure.resourcemanager.relay.fluent.models.NetworkRuleSetInner&text=NetworkRuleSetInner\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract NetworkRuleSet createOrUpdateNetworkRuleSet(String resourceGroupName, String namespaceName, NetworkRuleSetInner parameters)"
+  desc: "Create or update NetworkRuleSet for a Namespace."
+  returns:
+    description: "description of topic resource."
+    type: "<xref href=\"com.azure.resourcemanager.relay.models.NetworkRuleSet?alt=com.azure.resourcemanager.relay.models.NetworkRuleSet&text=NetworkRuleSet\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.relay.models.Namespaces.createOrUpdateNetworkRuleSetWithResponse(java.lang.String,java.lang.String,com.azure.resourcemanager.relay.fluent.models.NetworkRuleSetInner,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.relay.models.Namespaces.createOrUpdateNetworkRuleSetWithResponse(String resourceGroupName, String namespaceName, NetworkRuleSetInner parameters, Context context)"
+  name: "createOrUpdateNetworkRuleSetWithResponse(String resourceGroupName, String namespaceName, NetworkRuleSetInner parameters, Context context)"
+  nameWithType: "Namespaces.createOrUpdateNetworkRuleSetWithResponse(String resourceGroupName, String namespaceName, NetworkRuleSetInner parameters, Context context)"
+  summary: "Create or update Network<wbr>Rule<wbr>Set for a Namespace."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The namespace name."
+    name: "namespaceName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The Namespace IpFilterRule."
+    name: "parameters"
+    type: "<xref href=\"com.azure.resourcemanager.relay.fluent.models.NetworkRuleSetInner?alt=com.azure.resourcemanager.relay.fluent.models.NetworkRuleSetInner&text=NetworkRuleSetInner\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Response<NetworkRuleSet> createOrUpdateNetworkRuleSetWithResponse(String resourceGroupName, String namespaceName, NetworkRuleSetInner parameters, Context context)"
+  desc: "Create or update NetworkRuleSet for a Namespace."
+  returns:
+    description: "description of topic resource along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.NetworkRuleSet?alt=com.azure.resourcemanager.relay.models.NetworkRuleSet&text=NetworkRuleSet\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.define(java.lang.String)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.define(String name)"
   name: "define(String name)"
@@ -81,7 +128,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -100,7 +147,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -151,7 +198,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -205,7 +252,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -221,7 +268,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -233,7 +280,7 @@ methods:
   syntax: "public abstract AuthorizationRule getAuthorizationRule(String resourceGroupName, String namespaceName, String authorizationRuleName)"
   desc: "Authorization rule for a namespace by name."
   returns:
-    description: "description of a namespace authorization rule."
+    description: "single item in a List or Get AuthorizationRule operation."
     type: "<xref href=\"com.azure.resourcemanager.relay.models.AuthorizationRule?alt=com.azure.resourcemanager.relay.models.AuthorizationRule&text=AuthorizationRule\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.getAuthorizationRuleById(java.lang.String)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.getAuthorizationRuleById(String id)"
@@ -249,7 +296,7 @@ methods:
   syntax: "public abstract AuthorizationRule getAuthorizationRuleById(String id)"
   desc: "Authorization rule for a namespace by name."
   returns:
-    description: "description of a namespace authorization rule along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "single item in a List or Get AuthorizationRule operation along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.resourcemanager.relay.models.AuthorizationRule?alt=com.azure.resourcemanager.relay.models.AuthorizationRule&text=AuthorizationRule\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.getAuthorizationRuleByIdWithResponse(java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.getAuthorizationRuleByIdWithResponse(String id, Context context)"
@@ -268,7 +315,7 @@ methods:
   syntax: "public abstract Response<AuthorizationRule> getAuthorizationRuleByIdWithResponse(String id, Context context)"
   desc: "Authorization rule for a namespace by name."
   returns:
-    description: "description of a namespace authorization rule along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "single item in a List or Get AuthorizationRule operation along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.AuthorizationRule?alt=com.azure.resourcemanager.relay.models.AuthorizationRule&text=AuthorizationRule\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.getAuthorizationRuleWithResponse(java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.getAuthorizationRuleWithResponse(String resourceGroupName, String namespaceName, String authorizationRuleName, Context context)"
@@ -278,7 +325,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -293,7 +340,7 @@ methods:
   syntax: "public abstract Response<AuthorizationRule> getAuthorizationRuleWithResponse(String resourceGroupName, String namespaceName, String authorizationRuleName, Context context)"
   desc: "Authorization rule for a namespace by name."
   returns:
-    description: "description of a namespace authorization rule along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "single item in a List or Get AuthorizationRule operation along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.AuthorizationRule?alt=com.azure.resourcemanager.relay.models.AuthorizationRule&text=AuthorizationRule\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.getById(java.lang.String)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.getById(String id)"
@@ -338,7 +385,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -357,7 +404,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -371,6 +418,47 @@ methods:
   returns:
     description: "description of a namespace resource along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.RelayNamespace?alt=com.azure.resourcemanager.relay.models.RelayNamespace&text=RelayNamespace\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.relay.models.Namespaces.getNetworkRuleSet(java.lang.String,java.lang.String)"
+  fullName: "com.azure.resourcemanager.relay.models.Namespaces.getNetworkRuleSet(String resourceGroupName, String namespaceName)"
+  name: "getNetworkRuleSet(String resourceGroupName, String namespaceName)"
+  nameWithType: "Namespaces.getNetworkRuleSet(String resourceGroupName, String namespaceName)"
+  summary: "Gets Network<wbr>Rule<wbr>Set for a Namespace."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The namespace name."
+    name: "namespaceName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public abstract NetworkRuleSet getNetworkRuleSet(String resourceGroupName, String namespaceName)"
+  desc: "Gets NetworkRuleSet for a Namespace."
+  returns:
+    description: "networkRuleSet for a Namespace."
+    type: "<xref href=\"com.azure.resourcemanager.relay.models.NetworkRuleSet?alt=com.azure.resourcemanager.relay.models.NetworkRuleSet&text=NetworkRuleSet\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.relay.models.Namespaces.getNetworkRuleSetWithResponse(java.lang.String,java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.relay.models.Namespaces.getNetworkRuleSetWithResponse(String resourceGroupName, String namespaceName, Context context)"
+  name: "getNetworkRuleSetWithResponse(String resourceGroupName, String namespaceName, Context context)"
+  nameWithType: "Namespaces.getNetworkRuleSetWithResponse(String resourceGroupName, String namespaceName, Context context)"
+  summary: "Gets Network<wbr>Rule<wbr>Set for a Namespace."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The namespace name."
+    name: "namespaceName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract Response<NetworkRuleSet> getNetworkRuleSetWithResponse(String resourceGroupName, String namespaceName, Context context)"
+  desc: "Gets NetworkRuleSet for a Namespace."
+  returns:
+    description: "networkRuleSet for a Namespace along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.NetworkRuleSet?alt=com.azure.resourcemanager.relay.models.NetworkRuleSet&text=NetworkRuleSet\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.list()"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.list()"
   name: "list()"
@@ -381,7 +469,7 @@ methods:
   syntax: "public abstract PagedIterable<RelayNamespace> list()"
   desc: "Lists all the available namespaces within the subscription regardless of the resourceGroups."
   returns:
-    description: "the response from the list namespace operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a RelayNamespace list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.RelayNamespace?alt=com.azure.resourcemanager.relay.models.RelayNamespace&text=RelayNamespace\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.list(com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.list(Context context)"
@@ -397,7 +485,7 @@ methods:
   syntax: "public abstract PagedIterable<RelayNamespace> list(Context context)"
   desc: "Lists all the available namespaces within the subscription regardless of the resourceGroups."
   returns:
-    description: "the response from the list namespace operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a RelayNamespace list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.RelayNamespace?alt=com.azure.resourcemanager.relay.models.RelayNamespace&text=RelayNamespace\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.listAuthorizationRules(java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.listAuthorizationRules(String resourceGroupName, String namespaceName)"
@@ -407,7 +495,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -416,7 +504,7 @@ methods:
   syntax: "public abstract PagedIterable<AuthorizationRule> listAuthorizationRules(String resourceGroupName, String namespaceName)"
   desc: "Authorization rules for a namespace."
   returns:
-    description: "the response from the list namespace operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a AuthorizationRule list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.AuthorizationRule?alt=com.azure.resourcemanager.relay.models.AuthorizationRule&text=AuthorizationRule\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.listAuthorizationRules(java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.listAuthorizationRules(String resourceGroupName, String namespaceName, Context context)"
@@ -426,7 +514,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -438,7 +526,7 @@ methods:
   syntax: "public abstract PagedIterable<AuthorizationRule> listAuthorizationRules(String resourceGroupName, String namespaceName, Context context)"
   desc: "Authorization rules for a namespace."
   returns:
-    description: "the response from the list namespace operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a AuthorizationRule list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.AuthorizationRule?alt=com.azure.resourcemanager.relay.models.AuthorizationRule&text=AuthorizationRule\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.listByResourceGroup(java.lang.String)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.listByResourceGroup(String resourceGroupName)"
@@ -448,13 +536,13 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<RelayNamespace> listByResourceGroup(String resourceGroupName)"
   desc: "Lists all the available namespaces within the ResourceGroup."
   returns:
-    description: "the response from the list namespace operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a RelayNamespace list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.RelayNamespace?alt=com.azure.resourcemanager.relay.models.RelayNamespace&text=RelayNamespace\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.listByResourceGroup(java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.listByResourceGroup(String resourceGroupName, Context context)"
@@ -464,7 +552,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -473,7 +561,7 @@ methods:
   syntax: "public abstract PagedIterable<RelayNamespace> listByResourceGroup(String resourceGroupName, Context context)"
   desc: "Lists all the available namespaces within the ResourceGroup."
   returns:
-    description: "the response from the list namespace operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "the response of a RelayNamespace list operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.relay.models.RelayNamespace?alt=com.azure.resourcemanager.relay.models.RelayNamespace&text=RelayNamespace\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.relay.models.Namespaces.listKeys(java.lang.String,java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.relay.models.Namespaces.listKeys(String resourceGroupName, String namespaceName, String authorizationRuleName)"
@@ -483,7 +571,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -505,7 +593,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -530,7 +618,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -555,7 +643,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the Resource group within the Azure subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The namespace name."
@@ -579,4 +667,4 @@ type: "interface"
 desc: "Resource collection API of Namespaces."
 metadata: {}
 package: "com.azure.resourcemanager.relay.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-relay:1.2.0-beta.1
