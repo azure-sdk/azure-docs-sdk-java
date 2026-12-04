@@ -122,7 +122,7 @@ methods:
   nameWithType: "CapacityReservationGroupInner.sharingProfile()"
   summary: "Get the sharing<wbr>Profile property: Specifies the settings to enable sharing across subscriptions for the capacity reservation group resource."
   syntax: "public ResourceSharingProfile sharingProfile()"
-  desc: "Get the sharingProfile property: Specifies the settings to enable sharing across subscriptions for the capacity reservation group resource. The capacity reservation group resource can generally be shared across subscriptions belonging to a single Azure AAD tenant or across AAD tenants if there is a trust relationship established between the tenants. Block capacity reservation does not support sharing across subscriptions. \\*\\*Note:\\*\\* Minimum api-version: 2023-09-01. Please refer to https://aka.ms/computereservationsharing for more details."
+  desc: "Get the sharingProfile property: Specifies the settings to enable sharing across subscriptions for the capacity reservation group resource. The capacity reservation group resource can be shared only across subscriptions belonging to the same Microsoft Entra ID tenant. Sharing across tenants is not supported. Block capacity reservation does not support sharing across subscriptions. \\*\\*Note:\\*\\* Minimum api-version: 2023-09-01. Please refer to https://aka.ms/computereservationsharing for more details."
   returns:
     description: "the sharingProfile value."
     type: "<xref href=\"com.azure.resourcemanager.compute.models.ResourceSharingProfile?alt=com.azure.resourcemanager.compute.models.ResourceSharingProfile&text=ResourceSharingProfile\" data-throw-if-not-resolved=\"False\" />"
@@ -212,7 +212,7 @@ methods:
     name: "sharingProfile"
     type: "<xref href=\"com.azure.resourcemanager.compute.models.ResourceSharingProfile?alt=com.azure.resourcemanager.compute.models.ResourceSharingProfile&text=ResourceSharingProfile\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public CapacityReservationGroupInner withSharingProfile(ResourceSharingProfile sharingProfile)"
-  desc: "Set the sharingProfile property: Specifies the settings to enable sharing across subscriptions for the capacity reservation group resource. The capacity reservation group resource can generally be shared across subscriptions belonging to a single Azure AAD tenant or across AAD tenants if there is a trust relationship established between the tenants. Block capacity reservation does not support sharing across subscriptions. \\*\\*Note:\\*\\* Minimum api-version: 2023-09-01. Please refer to https://aka.ms/computereservationsharing for more details."
+  desc: "Set the sharingProfile property: Specifies the settings to enable sharing across subscriptions for the capacity reservation group resource. The capacity reservation group resource can be shared only across subscriptions belonging to the same Microsoft Entra ID tenant. Sharing across tenants is not supported. Block capacity reservation does not support sharing across subscriptions. \\*\\*Note:\\*\\* Minimum api-version: 2023-09-01. Please refer to https://aka.ms/computereservationsharing for more details."
   returns:
     description: "the CapacityReservationGroupInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.compute.fluent.models.CapacityReservationGroupInner?alt=com.azure.resourcemanager.compute.fluent.models.CapacityReservationGroupInner&text=CapacityReservationGroupInner\" data-throw-if-not-resolved=\"False\" />"
@@ -255,4 +255,4 @@ type: "class"
 desc: "Specifies information about the capacity reservation group that the capacity reservations should be assigned to. Currently, a capacity reservation can only be added to a capacity reservation group at creation time. An existing capacity reservation cannot be added or moved to another capacity reservation group."
 metadata: {}
 package: "com.azure.resourcemanager.compute.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-compute:2.62.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-compute:2.63.2
