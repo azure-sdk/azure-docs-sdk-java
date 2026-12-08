@@ -1,12 +1,12 @@
 ---
 title: Azure Key Vault JCA client library for Java
 keywords: Azure, java, SDK, API, azure-security-keyvault-jca, keyvault
-ms.date: 10/15/2026
+ms.date: 12/08/2026
 ms.topic: reference
 ms.devlang: java
 ms.service: keyvault
 ---
-# Azure Key Vault JCA client library for Java - version 2.13.0 
+# Azure Key Vault JCA client library for Java - version 2.14.0 
 
 The JCA Provider for Azure Key Vault is a Java Cryptography Architecture provider for certificates in
 Azure Key Vault. It is built on four principles:
@@ -38,7 +38,7 @@ Azure Key Vault. It is built on four principles:
 #### Include the BOM file
 
 Please include the azure-sdk-bom to your project to take dependency on the General Availability (GA) version of the library. In the following snippet, replace the {bom_version_to_target} placeholder with the version number.
-To learn more about the BOM, see the [AZURE SDK BOM README](https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.13.0/sdk/boms/azure-sdk-bom/README.md).
+To learn more about the BOM, see the [AZURE SDK BOM README](https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.14.0/sdk/boms/azure-sdk-bom/README.md).
 
 ```xml
 <dependencyManagement>
@@ -73,7 +73,7 @@ add the direct dependency to your project as follows.
 <dependency>
     <groupId>com.azure</groupId>
     <artifactId>azure-security-keyvault-jca</artifactId>
-    <version>2.13.0</version>
+    <version>2.14.0</version>
 </dependency>
 ```
 [//]: # ({x-version-update-end})
@@ -565,10 +565,19 @@ You can load the certificate in the file system as a trusted certificate by conf
 
 | Certificate Type       | Description                                 | Usage                                                                                     |
 |------------------------|---------------------------------------------|-------------------------------------------------------------------------------------------|
-| Well-Known Certificate | The file path to the well-known certificate | `System.setProperty("azure.cert-path.well-known", "<well-known-certificate-file-path>")]` |
-| Custom Certificate     | The file path to the custom certificate     | `System.setProperty("azure.cert-path.custom", "<custom-certificate-file-path>")`          |
+| Well-Known Certificate | The directory containing well-known certificates | `System.setProperty("azure.cert-path.well-known", "<well-known-certificate-directory>")` |
+| Custom Certificate     | The directory containing custom certificates     | `System.setProperty("azure.cert-path.custom", "<custom-certificate-directory>")`         |
 
 Note: These properties support certificate files only (e.g., `.cer`, `.pem`, `.der`, `.crt`). Private keys are not supported.
+
+Each keystore loads its own snapshot of these directories when it is constructed and whenever either `KeyStore.load(...)`
+overload is called. Added, replaced, and removed certificate files are reflected after the next load. Calling
+`load(null, null)` or `load((KeyStore.LoadStoreParameter) null)` retains the keystore's configured paths, including paths
+previously supplied through `KeyVaultLoadStoreParameter`; it does not reread system properties.
+
+After changing certificate files, reload the keystore and rebuild the trust managers and `SSLContext` that use it.
+Existing trust managers, TLS connections, and TLS sessions are not automatically refreshed. Directory changes are not
+watched, and the Key Vault certificate refresh interval does not reload these filesystem sources.
 
 ### Key-Less certificates
 You can set the private key as [non-exportable] to ensure the security of the key.
@@ -899,7 +908,7 @@ For Spring Boot applications see our [Spring Boot starter][spring_boot_starter].
 
 ### References
 1. [Java Cryptography Architecture (JCA) Reference Guide][jca_reference_guide]
-2. [Creating a Shaded Jar Wiki](https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.13.0/docs/faq.md#creating-shaded-jars-to-avoid-dependency-conflicts)
+2. [Creating a Shaded Jar Wiki](https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.14.0/docs/faq.md#creating-shaded-jars-to-avoid-dependency-conflicts)
 
 ### Additional documentation
 For more extensive documentation on Azure Key Vault, see the [API reference documentation].
@@ -912,17 +921,16 @@ When you submit a pull request, a CLA-bot will automatically determine whether y
 This project has adopted the [Microsoft Open Source Code of Conduct][microsoft_code_of_conduct]. For more information see the Code of Conduct FAQ or contact <opencode@microsoft.com> with any additional questions or comments.
 
 <!-- LINKS -->
-[Source code]: https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.13.0/sdk/keyvault/azure-security-keyvault-jca/src
+[Source code]: https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.14.0/sdk/keyvault/azure-security-keyvault-jca/src
 [API reference documentation]: https://azure.github.io/azure-sdk-for-java/keyvault.html#azure-security-keyvault-jca
 [Product documentation]: https://learn.microsoft.com/azure/key-vault/
-[Samples]: https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.13.0/sdk/keyvault/azure-security-keyvault-jca/src/samples/java/com/azure/security/keyvault/jca
+[Samples]: https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.14.0/sdk/keyvault/azure-security-keyvault-jca/src/samples/java/com/azure/security/keyvault/jca
 [azure_subscription]: https://azure.microsoft.com/
 [azure_keyvault]: https://learn.microsoft.com/azure/key-vault/keys/quick-create-portal
 [jdk_link]: https://learn.microsoft.com/java/azure/jdk/?view=azure-java-stable
 [azure_cloud_shell]: https://shell.azure.com/bash
-[spring_boot_starter]: https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.13.0/sdk/spring/spring-cloud-azure-starter-keyvault-certificates
+[spring_boot_starter]: https://github.com/Azure/azure-sdk-for-java/blob/com.azure+azure-security-keyvault-jca_2.14.0/sdk/spring/spring-cloud-azure-starter-keyvault-certificates
 [jca_reference_guide]: https://docs.oracle.com/javase/8/docs/technotes/guides/security/crypto/CryptoSpec.html
 [microsoft_code_of_conduct]: https://opensource.microsoft.com/codeofconduct/
 [non-exportable]: https://learn.microsoft.com/azure/key-vault/certificates/about-certificates#exportable-or-non-exportable-key
-
 
