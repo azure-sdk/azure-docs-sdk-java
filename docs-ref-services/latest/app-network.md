@@ -1,0 +1,11 @@
+---
+title: Azure App Network SDK for Java
+description: Reference for Azure App Network SDK for Java
+ms.date: 12/08/2026
+ms.topic: reference
+ms.devlang: java
+ms.service: appnetwork
+---
+# Azure App Network SDK for Java - latest
+## Packages - latest
+[!INCLUDE [packages](app-network-index.md)]
