@@ -161,7 +161,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract String storageUrl()"
-  desc: "Gets the storageUrl property: The URL for the application package in Azure Storage."
+  desc: "Gets the storageUrl property: The URL for the application package in Azure Storage. This property is only returned for the PUT application package (create or update) operation. For the GET application package and POST activate application package operations, this property is not populated."
   returns:
     description: "the storageUrl value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -173,7 +173,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract OffsetDateTime storageUrlExpiry()"
-  desc: "Gets the storageUrlExpiry property: The UTC time at which the Azure Storage URL will expire."
+  desc: "Gets the storageUrlExpiry property: The UTC time at which the Azure Storage URL will expire. This property is only returned for the PUT application package (create or update) operation. For the GET application package and POST activate application package operations, this property is not populated."
   returns:
     description: "the storageUrlExpiry value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
@@ -217,4 +217,4 @@ type: "interface"
 desc: "An immutable client-side representation of ApplicationPackage."
 metadata: {}
 package: "com.azure.resourcemanager.batch.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-batch:3.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-batch:4.0.0

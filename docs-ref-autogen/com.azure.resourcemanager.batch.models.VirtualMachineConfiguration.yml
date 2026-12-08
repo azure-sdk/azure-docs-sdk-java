@@ -89,6 +89,16 @@ methods:
   returns:
     description: "An instance of VirtualMachineConfiguration if the JsonReader was pointing to an instance of it, or null\n if it was pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.batch.models.VirtualMachineConfiguration?alt=com.azure.resourcemanager.batch.models.VirtualMachineConfiguration&text=VirtualMachineConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.hardwareProfile()"
+  fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.hardwareProfile()"
+  name: "hardwareProfile()"
+  nameWithType: "VirtualMachineConfiguration.hardwareProfile()"
+  summary: "Get the hardware<wbr>Profile property: Specifies the hardware settings for the compute nodes."
+  syntax: "public HardwareProfile hardwareProfile()"
+  desc: "Get the hardwareProfile property: Specifies the hardware settings for the compute nodes."
+  returns:
+    description: "the hardwareProfile value."
+    type: "<xref href=\"com.azure.resourcemanager.batch.models.HardwareProfile?alt=com.azure.resourcemanager.batch.models.HardwareProfile&text=HardwareProfile\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.imageReference()"
   fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.imageReference()"
   name: "imageReference()"
@@ -139,6 +149,26 @@ methods:
   returns:
     description: "the osDisk value."
     type: "<xref href=\"com.azure.resourcemanager.batch.models.OSDisk?alt=com.azure.resourcemanager.batch.models.OSDisk&text=OSDisk\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.placement()"
+  fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.placement()"
+  name: "placement()"
+  nameWithType: "VirtualMachineConfiguration.placement()"
+  summary: "Get the placement property: The availability zone placement policy for compute nodes in the pool."
+  syntax: "public Placement placement()"
+  desc: "Get the placement property: The availability zone placement policy for compute nodes in the pool. The availability zone placement policy for compute nodes in the pool. Set zonePlacementPolicy to Auto to delegate availability zone selection and balancing to the virtual machine scale set. On pool creation, if placement is omitted, Batch uses nodePlacementConfiguration when it is specified; otherwise, the pool uses Regional placement, which provides no availability zone distribution guarantee. This property cannot be combined with nodePlacementConfiguration. On PATCH, omitting placement preserves the existing placement policy, including when virtualMachineConfiguration is supplied. On PUT, the supplied virtual machine configuration replaces the existing policies; omitting placement clears the placement policy."
+  returns:
+    description: "the placement value."
+    type: "<xref href=\"com.azure.resourcemanager.batch.models.Placement?alt=com.azure.resourcemanager.batch.models.Placement&text=Placement\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.resiliencyPolicy()"
+  fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.resiliencyPolicy()"
+  name: "resiliencyPolicy()"
+  nameWithType: "VirtualMachineConfiguration.resiliencyPolicy()"
+  summary: "Get the resiliency<wbr>Policy property: The resiliency policy for compute nodes in the pool."
+  syntax: "public ResiliencyPolicy resiliencyPolicy()"
+  desc: "Get the resiliencyPolicy property: The resiliency policy for compute nodes in the pool. The resiliency policy for compute nodes in the pool. This property requires placement.zonePlacementPolicy to be Auto. On PATCH, omitting resiliencyPolicy preserves the existing resiliency policy independently of whether placement is supplied. On PUT, the supplied virtual machine configuration replaces the existing policies; omitting resiliencyPolicy clears the resiliency policy."
+  returns:
+    description: "the resiliencyPolicy value."
+    type: "<xref href=\"com.azure.resourcemanager.batch.models.ResiliencyPolicy?alt=com.azure.resourcemanager.batch.models.ResiliencyPolicy&text=ResiliencyPolicy\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.securityProfile()"
   fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.securityProfile()"
   name: "securityProfile()"
@@ -244,6 +274,20 @@ methods:
   returns:
     description: "the VirtualMachineConfiguration object itself."
     type: "<xref href=\"com.azure.resourcemanager.batch.models.VirtualMachineConfiguration?alt=com.azure.resourcemanager.batch.models.VirtualMachineConfiguration&text=VirtualMachineConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withHardwareProfile(com.azure.resourcemanager.batch.models.HardwareProfile)"
+  fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withHardwareProfile(HardwareProfile hardwareProfile)"
+  name: "withHardwareProfile(HardwareProfile hardwareProfile)"
+  nameWithType: "VirtualMachineConfiguration.withHardwareProfile(HardwareProfile hardwareProfile)"
+  summary: "Set the hardware<wbr>Profile property: Specifies the hardware settings for the compute nodes."
+  parameters:
+  - description: "the hardwareProfile value to set."
+    name: "hardwareProfile"
+    type: "<xref href=\"com.azure.resourcemanager.batch.models.HardwareProfile?alt=com.azure.resourcemanager.batch.models.HardwareProfile&text=HardwareProfile\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public VirtualMachineConfiguration withHardwareProfile(HardwareProfile hardwareProfile)"
+  desc: "Set the hardwareProfile property: Specifies the hardware settings for the compute nodes."
+  returns:
+    description: "the VirtualMachineConfiguration object itself."
+    type: "<xref href=\"com.azure.resourcemanager.batch.models.VirtualMachineConfiguration?alt=com.azure.resourcemanager.batch.models.VirtualMachineConfiguration&text=VirtualMachineConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withImageReference(com.azure.resourcemanager.batch.models.ImageReference)"
   fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withImageReference(ImageReference imageReference)"
   name: "withImageReference(ImageReference imageReference)"
@@ -314,6 +358,34 @@ methods:
   returns:
     description: "the VirtualMachineConfiguration object itself."
     type: "<xref href=\"com.azure.resourcemanager.batch.models.VirtualMachineConfiguration?alt=com.azure.resourcemanager.batch.models.VirtualMachineConfiguration&text=VirtualMachineConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withPlacement(com.azure.resourcemanager.batch.models.Placement)"
+  fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withPlacement(Placement placement)"
+  name: "withPlacement(Placement placement)"
+  nameWithType: "VirtualMachineConfiguration.withPlacement(Placement placement)"
+  summary: "Set the placement property: The availability zone placement policy for compute nodes in the pool."
+  parameters:
+  - description: "the placement value to set."
+    name: "placement"
+    type: "<xref href=\"com.azure.resourcemanager.batch.models.Placement?alt=com.azure.resourcemanager.batch.models.Placement&text=Placement\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public VirtualMachineConfiguration withPlacement(Placement placement)"
+  desc: "Set the placement property: The availability zone placement policy for compute nodes in the pool. The availability zone placement policy for compute nodes in the pool. Set zonePlacementPolicy to Auto to delegate availability zone selection and balancing to the virtual machine scale set. On pool creation, if placement is omitted, Batch uses nodePlacementConfiguration when it is specified; otherwise, the pool uses Regional placement, which provides no availability zone distribution guarantee. This property cannot be combined with nodePlacementConfiguration. On PATCH, omitting placement preserves the existing placement policy, including when virtualMachineConfiguration is supplied. On PUT, the supplied virtual machine configuration replaces the existing policies; omitting placement clears the placement policy."
+  returns:
+    description: "the VirtualMachineConfiguration object itself."
+    type: "<xref href=\"com.azure.resourcemanager.batch.models.VirtualMachineConfiguration?alt=com.azure.resourcemanager.batch.models.VirtualMachineConfiguration&text=VirtualMachineConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withResiliencyPolicy(com.azure.resourcemanager.batch.models.ResiliencyPolicy)"
+  fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withResiliencyPolicy(ResiliencyPolicy resiliencyPolicy)"
+  name: "withResiliencyPolicy(ResiliencyPolicy resiliencyPolicy)"
+  nameWithType: "VirtualMachineConfiguration.withResiliencyPolicy(ResiliencyPolicy resiliencyPolicy)"
+  summary: "Set the resiliency<wbr>Policy property: The resiliency policy for compute nodes in the pool."
+  parameters:
+  - description: "the resiliencyPolicy value to set."
+    name: "resiliencyPolicy"
+    type: "<xref href=\"com.azure.resourcemanager.batch.models.ResiliencyPolicy?alt=com.azure.resourcemanager.batch.models.ResiliencyPolicy&text=ResiliencyPolicy\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public VirtualMachineConfiguration withResiliencyPolicy(ResiliencyPolicy resiliencyPolicy)"
+  desc: "Set the resiliencyPolicy property: The resiliency policy for compute nodes in the pool. The resiliency policy for compute nodes in the pool. This property requires placement.zonePlacementPolicy to be Auto. On PATCH, omitting resiliencyPolicy preserves the existing resiliency policy independently of whether placement is supplied. On PUT, the supplied virtual machine configuration replaces the existing policies; omitting resiliencyPolicy clears the resiliency policy."
+  returns:
+    description: "the VirtualMachineConfiguration object itself."
+    type: "<xref href=\"com.azure.resourcemanager.batch.models.VirtualMachineConfiguration?alt=com.azure.resourcemanager.batch.models.VirtualMachineConfiguration&text=VirtualMachineConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withSecurityProfile(com.azure.resourcemanager.batch.models.SecurityProfile)"
   fullName: "com.azure.resourcemanager.batch.models.VirtualMachineConfiguration.withSecurityProfile(SecurityProfile securityProfile)"
   name: "withSecurityProfile(SecurityProfile securityProfile)"
@@ -362,4 +434,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.batch.models.VirtualMachineConfiguration?alt=com.azure.resourcemanager.batch.models.VirtualMachineConfiguration&text=VirtualMachineConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.batch.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-batch:3.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-batch:4.0.0
