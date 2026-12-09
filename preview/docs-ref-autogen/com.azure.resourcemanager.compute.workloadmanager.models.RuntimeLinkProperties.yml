@@ -34,9 +34,9 @@ methods:
   fullName: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.capacityProfile()"
   name: "capacityProfile()"
   nameWithType: "RuntimeLinkProperties.capacityProfile()"
-  summary: "Get the capacity<wbr>Profile property: The mutable capacity policy for the runtime composition."
+  summary: "Get the capacity<wbr>Profile property: Accepted capacity intent only."
   syntax: "public CapacityProfile capacityProfile()"
-  desc: "Get the capacityProfile property: The mutable capacity policy for the runtime composition."
+  desc: "Get the capacityProfile property: Accepted capacity intent only."
   returns:
     description: "the capacityProfile value."
     type: "<xref href=\"com.azure.resourcemanager.compute.workloadmanager.models.CapacityProfile?alt=com.azure.resourcemanager.compute.workloadmanager.models.CapacityProfile&text=CapacityProfile\" data-throw-if-not-resolved=\"False\" />"
@@ -79,6 +79,16 @@ methods:
   returns:
     description: "the integrationProfile value."
     type: "<xref href=\"com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkIntegrationProfile?alt=com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkIntegrationProfile&text=RuntimeLinkIntegrationProfile\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.message()"
+  fullName: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.message()"
+  name: "message()"
+  nameWithType: "RuntimeLinkProperties.message()"
+  summary: "Get the message property: Actionable detail when the link is not ready."
+  syntax: "public String message()"
+  desc: "Get the message property: Actionable detail when the link is not ready."
+  returns:
+    description: "the message value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.orchestratorBindingResourceId()"
   fullName: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.orchestratorBindingResourceId()"
   name: "orchestratorBindingResourceId()"
@@ -109,6 +119,26 @@ methods:
   returns:
     description: "the provisioningState value."
     type: "<xref href=\"com.azure.resourcemanager.compute.workloadmanager.models.ProvisioningState?alt=com.azure.resourcemanager.compute.workloadmanager.models.ProvisioningState&text=ProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.state()"
+  fullName: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.state()"
+  name: "state()"
+  nameWithType: "RuntimeLinkProperties.state()"
+  summary: "Get the state property: Runtime-link readiness, independent of provisioning success."
+  syntax: "public RuntimeState state()"
+  desc: "Get the state property: Runtime-link readiness, independent of provisioning success."
+  returns:
+    description: "the state value."
+    type: "<xref href=\"com.azure.resourcemanager.compute.workloadmanager.models.RuntimeState?alt=com.azure.resourcemanager.compute.workloadmanager.models.RuntimeState&text=RuntimeState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.subnetResourceId()"
+  fullName: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.subnetResourceId()"
+  name: "subnetResourceId()"
+  nameWithType: "RuntimeLinkProperties.subnetResourceId()"
+  summary: "Get the subnet<wbr>Resource<wbr>Id property: The dedicated managed virtual node pool subnet in the bindings' shared virtual network."
+  syntax: "public String subnetResourceId()"
+  desc: "Get the subnetResourceId property: The dedicated managed virtual node pool subnet in the bindings' shared virtual network. Required for customer networks; otherwise uses the space-owned subnet. Immutable after creation."
+  returns:
+    description: "the subnetResourceId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -125,13 +155,13 @@ methods:
   fullName: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.withCapacityProfile(CapacityProfile capacityProfile)"
   name: "withCapacityProfile(CapacityProfile capacityProfile)"
   nameWithType: "RuntimeLinkProperties.withCapacityProfile(CapacityProfile capacityProfile)"
-  summary: "Set the capacity<wbr>Profile property: The mutable capacity policy for the runtime composition."
+  summary: "Set the capacity<wbr>Profile property: Accepted capacity intent only."
   parameters:
   - description: "the capacityProfile value to set."
     name: "capacityProfile"
     type: "<xref href=\"com.azure.resourcemanager.compute.workloadmanager.models.CapacityProfile?alt=com.azure.resourcemanager.compute.workloadmanager.models.CapacityProfile&text=CapacityProfile\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public RuntimeLinkProperties withCapacityProfile(CapacityProfile capacityProfile)"
-  desc: "Set the capacityProfile property: The mutable capacity policy for the runtime composition."
+  desc: "Set the capacityProfile property: Accepted capacity intent only."
   returns:
     description: "the RuntimeLinkProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties?alt=com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties&text=RuntimeLinkProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -177,10 +207,24 @@ methods:
   returns:
     description: "the RuntimeLinkProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties?alt=com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties&text=RuntimeLinkProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.withSubnetResourceId(java.lang.String)"
+  fullName: "com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties.withSubnetResourceId(String subnetResourceId)"
+  name: "withSubnetResourceId(String subnetResourceId)"
+  nameWithType: "RuntimeLinkProperties.withSubnetResourceId(String subnetResourceId)"
+  summary: "Set the subnet<wbr>Resource<wbr>Id property: The dedicated managed virtual node pool subnet in the bindings' shared virtual network."
+  parameters:
+  - description: "the subnetResourceId value to set."
+    name: "subnetResourceId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public RuntimeLinkProperties withSubnetResourceId(String subnetResourceId)"
+  desc: "Set the subnetResourceId property: The dedicated managed virtual node pool subnet in the bindings' shared virtual network. Required for customer networks; otherwise uses the space-owned subnet. Immutable after creation."
+  returns:
+    description: "the RuntimeLinkProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties?alt=com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties&text=RuntimeLinkProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Properties of a relationship between runtime bindings."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties?alt=com.azure.resourcemanager.compute.workloadmanager.models.RuntimeLinkProperties&text=RuntimeLinkProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.compute.workloadmanager.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-compute-workloadmanager:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-compute-workloadmanager:1.0.0-beta.2
