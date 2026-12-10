@@ -1,6 +1,6 @@
 | Reference | Package | Source |
 |---|---|---|
-|Event Hubs|[azure-eventhubs](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/microsoft/azure/azure-eventhubs)|[GitHub](https://github.com/Azure/azure-sdk-for-java/tree/main/sdk/eventhubs/microsoft-azure-eventhubs)|
+|Event Hubs|[azure-eventhubs](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/microsoft/azure/azure-eventhubs)|[GitHub](https://github.com/Azure/azure-sdk-for-java/blob/main/)|
 |Event Hubs - Extensions|[azure-eventhubs-extensions](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/microsoft/azure/azure-eventhubs-extensions)|[GitHub](https://github.com/Azure/azure-sdk-for-java/blob/main/)|
 |[Event Hubs](messaging-eventhubs-readme.md)|[azure-messaging-eventhubs](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/azure/azure-messaging-eventhubs)|[GitHub](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/eventhubs/azure-messaging-eventhubs)|
 |[Azure Blob Storage Checkpoint Store](messaging-eventhubs-checkpointstore-blob-readme.md)|[azure-messaging-eventhubs-checkpointstore-blob](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/azure/azure-messaging-eventhubs-checkpointstore-blob)|[GitHub](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/eventhubs/azure-messaging-eventhubs-checkpointstore-blob)|

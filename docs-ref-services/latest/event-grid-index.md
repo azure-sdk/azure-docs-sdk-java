@@ -1,6 +1,6 @@
 | Reference | Package | Source |
 |---|---|---|
-|Event Grid|[azure-eventgrid](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/microsoft/azure/azure-eventgrid)|[GitHub](https://github.com/Azure/azure-sdk-for-java/tree/a8f507f9aec14d3fa625c34ad7bf6e2576b70ecc/sdk/eventgrid/microsoft-azure-eventgrid)|
+|Event Grid|[azure-eventgrid](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/microsoft/azure/azure-eventgrid)|[GitHub](https://github.com/Azure/azure-sdk-for-java/blob/main/)|
 |[Event Grid](messaging-eventgrid-readme.md)|[azure-messaging-eventgrid](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/azure/azure-messaging-eventgrid)|[GitHub](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/eventgrid/azure-messaging-eventgrid)|
 |[Event Grid Namespaces](messaging-eventgrid-namespaces-readme.md)|[azure-messaging-eventgrid-namespaces](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/azure/azure-messaging-eventgrid-namespaces)|[GitHub](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/eventgrid/azure-messaging-eventgrid-namespaces)|
 |[System Events](messaging-eventgrid-systemevents-readme.md)|[azure-messaging-eventgrid-systemevents](https://pkgs.dev.azure.com/azure-sdk/public/_packaging/azure-sdk-for-java/maven/v1/com/azure/azure-messaging-eventgrid-systemevents)|[GitHub](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/eventgrid/azure-messaging-eventgrid-systemevents)|

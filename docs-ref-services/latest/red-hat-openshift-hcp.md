@@ -1,7 +1,7 @@
 ---
 title: Azure Red Hat OpenShift HCP SDK for Java
 description: Reference for Azure Red Hat OpenShift HCP SDK for Java
-ms.date: 12/09/2026
+ms.date: 12/10/2026
 ms.topic: reference
 ms.devlang: java
 ms.service: redhatopenshifthcp
