@@ -4,7 +4,7 @@ description: Reference for Azure Resources SDK for Java
 ms.date: 12/10/2026
 ms.topic: reference
 ms.devlang: java
-ms.service: resources
+ms.service: azure-resource-manager
 ---
 # Azure Resource Manager libraries for Java
 
