@@ -1,0 +1,92 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.resourcehealth.models.Update"
+fullName: "com.azure.resourcemanager.resourcehealth.models.Update"
+name: "Update"
+nameWithType: "Update"
+summary: "Update for service health event."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **Update**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.Update?alt=com.azure.resourcemanager.resourcehealth.models.Update&text=Update\" data-throw-if-not-resolved=\"False\" />&gt;"
+methods:
+- uid: "com.azure.resourcemanager.resourcehealth.models.Update.eventTags()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Update.eventTags()"
+  name: "eventTags()"
+  nameWithType: "Update.eventTags()"
+  summary: "Get the event<wbr>Tags property: A list of metadata tags associated with the event."
+  syntax: "public List<String> eventTags()"
+  desc: "Get the eventTags property: A list of metadata tags associated with the event. Possible values include: -Action Recommended: Action may be required by you to avoid possible disruptions or mitigate risks for your services. It is recommended to evaluate these actions and the potential impact on your services. - False Positive: After investigation, we've determined your service is healthy and service issues did not impact your services as originally communicated. - Preliminary PIR: For our largest, most impactful service issues a Preliminary Post Incident Review (PIR) is published generally within 72 hours of mitigation, to summarize what we have learned so far from the still-in-progress investigation. - Final PIR: For service issues, a Final Post Incident Review (PIR) may be published to provide additional details or learnings. Sometimes this requires us to complete an internal retrospective, generally within 14 days of mitigation."
+  returns:
+    description: "the eventTags value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Update.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Update.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "Update.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Update from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static Update fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the Update."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of Update from the JsonReader."
+  returns:
+    description: "An instance of Update if the JsonReader was pointing to an instance of it, or null if it was pointing to\n JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.resourcehealth.models.Update?alt=com.azure.resourcemanager.resourcehealth.models.Update&text=Update\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Update.summary()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Update.summary()"
+  name: "summary()"
+  nameWithType: "Update.summary()"
+  summary: "Get the summary property: Summary text for the given update for the service health event."
+  syntax: "public String summary()"
+  desc: "Get the summary property: Summary text for the given update for the service health event."
+  returns:
+    description: "the summary value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Update.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Update.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "Update.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.resourcehealth.models.Update.updateDateTime()"
+  fullName: "com.azure.resourcemanager.resourcehealth.models.Update.updateDateTime()"
+  name: "updateDateTime()"
+  nameWithType: "Update.updateDateTime()"
+  summary: "Get the update<wbr>Date<wbr>Time property: It provides the Timestamp for the given update for the service health event."
+  syntax: "public OffsetDateTime updateDateTime()"
+  desc: "Get the updateDateTime property: It provides the Timestamp for the given update for the service health event."
+  returns:
+    description: "the updateDateTime value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
+type: "class"
+desc: "Update for service health event."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.resourcehealth.models.Update?alt=com.azure.resourcemanager.resourcehealth.models.Update&text=Update\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.resourcehealth.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0
