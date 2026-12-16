@@ -30,7 +30,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -39,7 +39,7 @@ methods:
   - description: "Name of the namespace topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be deleted."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract void delete(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName)"
@@ -52,7 +52,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -61,7 +61,7 @@ methods:
   - description: "Name of the namespace topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be deleted."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -106,7 +106,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -121,7 +121,7 @@ methods:
   syntax: "public abstract Subscription get(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName)"
   desc: "Get an event subscription of a namespace topic. Get properties of an event subscription of a namespace topic."
   returns:
-    description: "properties of an event subscription of a namespace topic."
+    description: "an event subscription of a namespace topic.\n \n Get properties of an event subscription of a namespace topic."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.Subscription?alt=com.azure.resourcemanager.eventgrid.models.Subscription&text=Subscription\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getById(java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getById(String id)"
@@ -137,7 +137,7 @@ methods:
   syntax: "public abstract Subscription getById(String id)"
   desc: "Get an event subscription of a namespace topic. Get properties of an event subscription of a namespace topic."
   returns:
-    description: "properties of an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "an event subscription of a namespace topic.\n \n Get properties of an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.Subscription?alt=com.azure.resourcemanager.eventgrid.models.Subscription&text=Subscription\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getByIdWithResponse(java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getByIdWithResponse(String id, Context context)"
@@ -156,7 +156,7 @@ methods:
   syntax: "public abstract Response<Subscription> getByIdWithResponse(String id, Context context)"
   desc: "Get an event subscription of a namespace topic. Get properties of an event subscription of a namespace topic."
   returns:
-    description: "properties of an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "an event subscription of a namespace topic.\n \n Get properties of an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.Subscription?alt=com.azure.resourcemanager.eventgrid.models.Subscription&text=Subscription\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getDeliveryAttributes(java.lang.String,java.lang.String,java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getDeliveryAttributes(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName)"
@@ -166,7 +166,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -175,13 +175,13 @@ methods:
   - description: "Name of the namespace topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract DeliveryAttributeListResult getDeliveryAttributes(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName)"
   desc: "Get delivery attributes for an event subscription of a namespace topic. Get all delivery attributes for an event subscription of a namespace topic."
   returns:
-    description: "all delivery attributes for an event subscription of a namespace topic."
+    description: "delivery attributes for an event subscription of a namespace topic.\n \n Get all delivery attributes for an event subscription of a namespace topic."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult?alt=com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult&text=DeliveryAttributeListResult\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getDeliveryAttributesWithResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getDeliveryAttributesWithResponse(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName, Context context)"
@@ -191,7 +191,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -200,7 +200,7 @@ methods:
   - description: "Name of the namespace topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -209,7 +209,7 @@ methods:
   syntax: "public abstract Response<DeliveryAttributeListResult> getDeliveryAttributesWithResponse(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName, Context context)"
   desc: "Get delivery attributes for an event subscription of a namespace topic. Get all delivery attributes for an event subscription of a namespace topic."
   returns:
-    description: "all delivery attributes for an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "delivery attributes for an event subscription of a namespace topic.\n \n Get all delivery attributes for an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult?alt=com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult&text=DeliveryAttributeListResult\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getFullUrl(java.lang.String,java.lang.String,java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getFullUrl(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName)"
@@ -219,7 +219,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -228,13 +228,13 @@ methods:
   - description: "Name of the namespace topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract SubscriptionFullUrl getFullUrl(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName)"
   desc: "Get full URL of an event subscription of a namespace topic. Get the full endpoint URL for an event subscription of a namespace topic."
   returns:
-    description: "the full endpoint URL for an event subscription of a namespace topic."
+    description: "full URL of an event subscription of a namespace topic.\n \n Get the full endpoint URL for an event subscription of a namespace topic."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.SubscriptionFullUrl?alt=com.azure.resourcemanager.eventgrid.models.SubscriptionFullUrl&text=SubscriptionFullUrl\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getFullUrlWithResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getFullUrlWithResponse(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName, Context context)"
@@ -244,7 +244,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -253,7 +253,7 @@ methods:
   - description: "Name of the namespace topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -262,7 +262,7 @@ methods:
   syntax: "public abstract Response<SubscriptionFullUrl> getFullUrlWithResponse(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName, Context context)"
   desc: "Get full URL of an event subscription of a namespace topic. Get the full endpoint URL for an event subscription of a namespace topic."
   returns:
-    description: "the full endpoint URL for an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "full URL of an event subscription of a namespace topic.\n \n Get the full endpoint URL for an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.SubscriptionFullUrl?alt=com.azure.resourcemanager.eventgrid.models.SubscriptionFullUrl&text=SubscriptionFullUrl\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getWithResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.getWithResponse(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName, Context context)"
@@ -272,7 +272,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -290,7 +290,7 @@ methods:
   syntax: "public abstract Response<Subscription> getWithResponse(String resourceGroupName, String namespaceName, String topicName, String eventSubscriptionName, Context context)"
   desc: "Get an event subscription of a namespace topic. Get properties of an event subscription of a namespace topic."
   returns:
-    description: "properties of an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "an event subscription of a namespace topic.\n \n Get properties of an event subscription of a namespace topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.Subscription?alt=com.azure.resourcemanager.eventgrid.models.Subscription&text=Subscription\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.listByNamespaceTopic(java.lang.String,java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.NamespaceTopicEventSubscriptions.listByNamespaceTopic(String resourceGroupName, String namespaceName, String topicName)"
@@ -300,7 +300,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -322,7 +322,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the namespace."
@@ -349,4 +349,4 @@ type: "interface"
 desc: "Resource collection API of NamespaceTopicEventSubscriptions."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2

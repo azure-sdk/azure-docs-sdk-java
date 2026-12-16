@@ -6,6 +6,30 @@ nameWithType: "Export"
 summary: "An immutable client-side representation of Export."
 syntax: "public interface **Export**"
 methods:
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.compressionMode()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.compressionMode()"
+  name: "compressionMode()"
+  nameWithType: "Export.compressionMode()"
+  summary: "Gets the compression<wbr>Mode property: Allow customers to select compress data for exports."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract CompressionModeType compressionMode()"
+  desc: "Gets the compressionMode property: Allow customers to select compress data for exports. This setting will enable destination file compression scheme at runtime. By default set to None. Gzip is for csv and snappy for parquet."
+  returns:
+    description: "the compressionMode value."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.CompressionModeType?alt=com.azure.resourcemanager.costmanagement.models.CompressionModeType&text=CompressionModeType\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.dataOverwriteBehavior()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.dataOverwriteBehavior()"
+  name: "dataOverwriteBehavior()"
+  nameWithType: "Export.dataOverwriteBehavior()"
+  summary: "Gets the data<wbr>Overwrite<wbr>Behavior property: Allow customers to select overwrite data(Overwrite<wbr>Previous<wbr>Report) for exports."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract DataOverwriteBehaviorType dataOverwriteBehavior()"
+  desc: "Gets the dataOverwriteBehavior property: Allow customers to select overwrite data(OverwritePreviousReport) for exports. This setting will enable overwrite data for the same month in customer storage account. By default set to CreateNewReport."
+  returns:
+    description: "the dataOverwriteBehavior value."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.DataOverwriteBehaviorType?alt=com.azure.resourcemanager.costmanagement.models.DataOverwriteBehaviorType&text=DataOverwriteBehaviorType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.costmanagement.models.Export.definition()"
   fullName: "com.azure.resourcemanager.costmanagement.models.Export.definition()"
   name: "definition()"
@@ -51,22 +75,37 @@ methods:
   - "abstract"
   syntax: "public abstract void execute()"
   desc: "The operation to run an export."
-- uid: "com.azure.resourcemanager.costmanagement.models.Export.executeWithResponse(com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.costmanagement.models.Export.executeWithResponse(Context context)"
-  name: "executeWithResponse(Context context)"
-  nameWithType: "Export.executeWithResponse(Context context)"
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.executeWithResponse(com.azure.resourcemanager.costmanagement.models.ExportRunRequest,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.executeWithResponse(ExportRunRequest parameters, Context context)"
+  name: "executeWithResponse(ExportRunRequest parameters, Context context)"
+  nameWithType: "Export.executeWithResponse(ExportRunRequest parameters, Context context)"
   summary: "The operation to run an export."
   modifiers:
   - "abstract"
   parameters:
+  - description: "Parameters supplied to the Execute Export operation."
+    name: "parameters"
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportRunRequest?alt=com.azure.resourcemanager.costmanagement.models.ExportRunRequest&text=ExportRunRequest\" data-throw-if-not-resolved=\"False\" />"
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract Response<Void> executeWithResponse(Context context)"
+  syntax: "public abstract Response<Void> executeWithResponse(ExportRunRequest parameters, Context context)"
   desc: "The operation to run an export."
   returns:
     description: "the <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.exportDescription()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.exportDescription()"
+  name: "exportDescription()"
+  nameWithType: "Export.exportDescription()"
+  summary: "Gets the export<wbr>Description property: The export description set by customer at time of export creation/update."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String exportDescription()"
+  desc: "Gets the exportDescription property: The export description set by customer at time of export creation/update."
+  returns:
+    description: "the exportDescription value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.costmanagement.models.Export.format()"
   fullName: "com.azure.resourcemanager.costmanagement.models.Export.format()"
   name: "format()"
@@ -75,7 +114,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract FormatType format()"
-  desc: "Gets the format property: The format of the export being delivered. Currently only 'Csv' is supported."
+  desc: "Gets the format property: The format of the export being delivered."
   returns:
     description: "the format value."
     type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.FormatType?alt=com.azure.resourcemanager.costmanagement.models.FormatType&text=FormatType\" data-throw-if-not-resolved=\"False\" />"
@@ -91,6 +130,18 @@ methods:
   returns:
     description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.identity()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.identity()"
+  name: "identity()"
+  nameWithType: "Export.identity()"
+  summary: "Gets the identity property: The managed identity associated with Export."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SystemAssignedServiceIdentity identity()"
+  desc: "Gets the identity property: The managed identity associated with Export."
+  returns:
+    description: "the identity value."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.SystemAssignedServiceIdentity?alt=com.azure.resourcemanager.costmanagement.models.SystemAssignedServiceIdentity&text=SystemAssignedServiceIdentity\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.costmanagement.models.Export.innerModel()"
   fullName: "com.azure.resourcemanager.costmanagement.models.Export.innerModel()"
   name: "innerModel()"
@@ -103,6 +154,18 @@ methods:
   returns:
     description: "the inner object."
     type: "<xref href=\"com.azure.resourcemanager.costmanagement.fluent.models.ExportInner?alt=com.azure.resourcemanager.costmanagement.fluent.models.ExportInner&text=ExportInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.location()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.location()"
+  name: "location()"
+  nameWithType: "Export.location()"
+  summary: "Gets the location property: The location of the Export's managed identity."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String location()"
+  desc: "Gets the location property: The location of the Export's managed identity. Only required when utilizing managed identity."
+  returns:
+    description: "the location value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.costmanagement.models.Export.name()"
   fullName: "com.azure.resourcemanager.costmanagement.models.Export.name()"
   name: "name()"
@@ -135,7 +198,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract Boolean partitionData()"
-  desc: "Gets the partitionData property: If set to true, exported data will be partitioned by size and placed in a blob directory together with a manifest file. Note: this option is currently available only for Microsoft Customer Agreement commerce scopes."
+  desc: "Gets the partitionData property: If set to true, exported data will be partitioned by size and placed in a blob directory together with a manifest file."
   returns:
     description: "the partitionData value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
@@ -167,6 +230,30 @@ methods:
   returns:
     description: "the refreshed resource."
     type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.Export?alt=com.azure.resourcemanager.costmanagement.models.Export&text=Export\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.region()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.region()"
+  name: "region()"
+  nameWithType: "Export.region()"
+  summary: "Gets the region of the resource."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract Region region()"
+  desc: "Gets the region of the resource."
+  returns:
+    description: "the region of the resource."
+    type: "<xref href=\"com.azure.core.management.Region?alt=com.azure.core.management.Region&text=Region\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.regionName()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.regionName()"
+  name: "regionName()"
+  nameWithType: "Export.regionName()"
+  summary: "Gets the name of the resource region."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String regionName()"
+  desc: "Gets the name of the resource region."
+  returns:
+    description: "the name of the resource region."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.costmanagement.models.Export.runHistory()"
   fullName: "com.azure.resourcemanager.costmanagement.models.Export.runHistory()"
   name: "runHistory()"
@@ -191,6 +278,30 @@ methods:
   returns:
     description: "the schedule value."
     type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportSchedule?alt=com.azure.resourcemanager.costmanagement.models.ExportSchedule&text=ExportSchedule\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.systemData()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.systemData()"
+  name: "systemData()"
+  nameWithType: "Export.systemData()"
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract SystemData systemData()"
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
+  returns:
+    description: "the systemData value."
+    type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.Export.systemSuspensionContext()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Export.systemSuspensionContext()"
+  name: "systemSuspensionContext()"
+  nameWithType: "Export.systemSuspensionContext()"
+  summary: "Gets the system<wbr>Suspension<wbr>Context property: The export suspension reason if export is in System<wbr>Suspended state."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract ExportSuspensionContext systemSuspensionContext()"
+  desc: "Gets the systemSuspensionContext property: The export suspension reason if export is in SystemSuspended state. This is not populated currently."
+  returns:
+    description: "the systemSuspensionContext value."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportSuspensionContext?alt=com.azure.resourcemanager.costmanagement.models.ExportSuspensionContext&text=ExportSuspensionContext\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.costmanagement.models.Export.type()"
   fullName: "com.azure.resourcemanager.costmanagement.models.Export.type()"
   name: "type()"
@@ -219,4 +330,4 @@ type: "interface"
 desc: "An immutable client-side representation of Export."
 metadata: {}
 package: "com.azure.resourcemanager.costmanagement.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.1.0

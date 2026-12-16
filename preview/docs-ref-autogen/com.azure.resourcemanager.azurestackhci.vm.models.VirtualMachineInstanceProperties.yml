@@ -129,6 +129,16 @@ methods:
   returns:
     description: "the instanceView value."
     type: "<xref href=\"com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceView?alt=com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceView&text=VirtualMachineInstanceView\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.localVmName()"
+  fullName: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.localVmName()"
+  name: "localVmName()"
+  nameWithType: "VirtualMachineInstanceProperties.localVmName()"
+  summary: "Get the local<wbr>VmName property: HyperV name of the VM."
+  syntax: "public String localVmName()"
+  desc: "Get the localVmName property: HyperV name of the VM. This is only applicable when createFromLocal is true."
+  returns:
+    description: "the localVmName value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.networkProfile()"
   fullName: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.networkProfile()"
   name: "networkProfile()"
@@ -221,20 +231,13 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.validate()"
-  fullName: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.validate()"
-  name: "validate()"
-  nameWithType: "VirtualMachineInstanceProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.vmId()"
   fullName: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.vmId()"
   name: "vmId()"
   nameWithType: "VirtualMachineInstanceProperties.vmId()"
-  summary: "Get the vm<wbr>Id property: Unique identifier for the vm resource."
+  summary: "Get the vm<wbr>Id property: The SMBIOS GUID of the VM (hybrid compute identity)."
   syntax: "public String vmId()"
-  desc: "Get the vmId property: Unique identifier for the vm resource."
+  desc: "Get the vmId property: The SMBIOS GUID of the VM (hybrid compute identity). This is null for non-secure VMs and is populated for TrustedLaunch and ConfidentialVM VMs."
   returns:
     description: "the vmId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -291,6 +294,20 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.azurestackhci.vm.models.HttpProxyConfiguration?alt=com.azure.resourcemanager.azurestackhci.vm.models.HttpProxyConfiguration&text=HttpProxyConfiguration\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public VirtualMachineInstanceProperties withHttpProxyConfig(HttpProxyConfiguration httpProxyConfig)"
   desc: "Set the httpProxyConfig property: HTTP Proxy configuration for the VM."
+  returns:
+    description: "the VirtualMachineInstanceProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties?alt=com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties&text=VirtualMachineInstanceProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.withLocalVmName(java.lang.String)"
+  fullName: "com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties.withLocalVmName(String localVmName)"
+  name: "withLocalVmName(String localVmName)"
+  nameWithType: "VirtualMachineInstanceProperties.withLocalVmName(String localVmName)"
+  summary: "Set the local<wbr>VmName property: HyperV name of the VM."
+  parameters:
+  - description: "the localVmName value to set."
+    name: "localVmName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public VirtualMachineInstanceProperties withLocalVmName(String localVmName)"
+  desc: "Set the localVmName property: HyperV name of the VM. This is only applicable when createFromLocal is true."
   returns:
     description: "the VirtualMachineInstanceProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties?alt=com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties&text=VirtualMachineInstanceProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -384,4 +401,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties?alt=com.azure.resourcemanager.azurestackhci.vm.models.VirtualMachineInstanceProperties&text=VirtualMachineInstanceProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.azurestackhci.vm.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-azurestackhci-vm:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-azurestackhci-vm:1.0.0-beta.2

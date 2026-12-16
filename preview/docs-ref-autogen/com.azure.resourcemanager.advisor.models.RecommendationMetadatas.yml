@@ -53,18 +53,21 @@ methods:
   returns:
     description: "the list of metadata entities as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.advisor.models.MetadataEntity?alt=com.azure.resourcemanager.advisor.models.MetadataEntity&text=MetadataEntity\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.advisor.models.RecommendationMetadatas.list(com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.advisor.models.RecommendationMetadatas.list(Context context)"
-  name: "list(Context context)"
-  nameWithType: "RecommendationMetadatas.list(Context context)"
+- uid: "com.azure.resourcemanager.advisor.models.RecommendationMetadatas.list(java.lang.String,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.advisor.models.RecommendationMetadatas.list(String filter, Context context)"
+  name: "list(String filter, Context context)"
+  nameWithType: "RecommendationMetadatas.list(String filter, Context context)"
   summary: "Gets the list of metadata entities."
   modifiers:
   - "abstract"
   parameters:
+  - description: "The filter to apply to the recommendation metadata.&lt;br&gt;Filter can be applied to properties\n ['[recommendationCategory](#category)', '[recommendationSubCategory](#recommendationSubCategory)',\n 'RetirementDate'] with operators ['eq', 'and', 'le', 'ge']&lt;br&gt;The filter can also be applied to property\n ['[TrackingIds]']&lt;br&gt;&lt;br&gt;\\u26a0 **Note:** `recommendationControl` is a legacy filter property and will be\n deprecated in the future. Please use `recommendationSubCategory` for filtering recommendation\n subcategory.&lt;br&gt;&lt;br&gt;Valid options for recommendationSubCategory: ['BusinessContinuity',\n 'DisasterRecovery', 'HighAvailability', 'MonitoringAndAlerting', 'Other', 'Personalized',\n 'PrioritizedRecommendations', 'Scalability', 'ServiceUpgradeAndRetirement',\n 'Validation']&lt;br&gt;&lt;br&gt;Example:&lt;br&gt;- $filter=recommendationCategory eq 'HighAvailability' and\n recommendationSubCategory eq 'ServiceUpgradeAndRetirement' and retirementDate ge '2024-01-01' and retirementDate\n le '2028-01-01'. Filter can be applied on trackingIds as well.&lt;br&gt;- $filter=trackingIds/any(t: t eq\n 'some-guid')&lt;br&gt;&lt;br&gt;\\u26a0 **Note:** `trackingIDs` filter can be used for filtering one value at a time.\n The support to filter multiple values is not currently available. Also the support to add other filters along\n with `trackingIDs` is not available."
+    name: "filter"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract PagedIterable<MetadataEntity> list(Context context)"
+  syntax: "public abstract PagedIterable<MetadataEntity> list(String filter, Context context)"
   desc: "Gets the list of metadata entities."
   returns:
     description: "the list of metadata entities as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
@@ -73,4 +76,4 @@ type: "interface"
 desc: "Resource collection API of RecommendationMetadatas."
 metadata: {}
 package: "com.azure.resourcemanager.advisor.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.0.0-beta.3
+artifact: com.azure.resourcemanager:azure-resourcemanager-advisor:1.1.0-beta.1

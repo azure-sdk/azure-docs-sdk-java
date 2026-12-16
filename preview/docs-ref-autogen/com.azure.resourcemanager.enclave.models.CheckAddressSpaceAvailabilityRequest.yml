@@ -30,6 +30,16 @@ constructors:
   syntax: "public CheckAddressSpaceAvailabilityRequest()"
   desc: "Creates an instance of CheckAddressSpaceAvailabilityRequest class."
 methods:
+- uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.addressSpace()"
+  fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.addressSpace()"
+  name: "addressSpace()"
+  nameWithType: "CheckAddressSpaceAvailabilityRequest.addressSpace()"
+  summary: "Get the address<wbr>Space property: Specific CIDR address space to check availability for."
+  syntax: "public String addressSpace()"
+  desc: "Get the addressSpace property: Specific CIDR address space to check availability for. If omitted, RP checks for any available space of the given prefixLength."
+  returns:
+    description: "the addressSpace value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.communityResourceId()"
   fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.communityResourceId()"
   name: "communityResourceId()"
@@ -40,16 +50,6 @@ methods:
   returns:
     description: "the communityResourceId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.enclaveVirtualNetwork()"
-  fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.enclaveVirtualNetwork()"
-  name: "enclaveVirtualNetwork()"
-  nameWithType: "CheckAddressSpaceAvailabilityRequest.enclaveVirtualNetwork()"
-  summary: "Get the enclave<wbr>Virtual<wbr>Network property: Information about the enclave virtual network."
-  syntax: "public EnclaveVirtualNetworkModel enclaveVirtualNetwork()"
-  desc: "Get the enclaveVirtualNetwork property: Information about the enclave virtual network."
-  returns:
-    description: "the enclaveVirtualNetwork value."
-    type: "<xref href=\"com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel?alt=com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel&text=EnclaveVirtualNetworkModel\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -69,6 +69,16 @@ methods:
   returns:
     description: "An instance of CheckAddressSpaceAvailabilityRequest if the JsonReader was pointing to an instance of it,\n or null if it was pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest?alt=com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest&text=CheckAddressSpaceAvailabilityRequest\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.prefixLength()"
+  fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.prefixLength()"
+  name: "prefixLength()"
+  nameWithType: "CheckAddressSpaceAvailabilityRequest.prefixLength()"
+  summary: "Get the prefix<wbr>Length property: CIDR prefix length (e.<wbr>g., 22, 23, 24)."
+  syntax: "public Integer prefixLength()"
+  desc: "Get the prefixLength property: CIDR prefix length (e.g., 22, 23, 24). Determines the size of the address space to check."
+  returns:
+    description: "the prefixLength value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
 - uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -81,6 +91,20 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.withAddressSpace(java.lang.String)"
+  fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.withAddressSpace(String addressSpace)"
+  name: "withAddressSpace(String addressSpace)"
+  nameWithType: "CheckAddressSpaceAvailabilityRequest.withAddressSpace(String addressSpace)"
+  summary: "Set the address<wbr>Space property: Specific CIDR address space to check availability for."
+  parameters:
+  - description: "the addressSpace value to set."
+    name: "addressSpace"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public CheckAddressSpaceAvailabilityRequest withAddressSpace(String addressSpace)"
+  desc: "Set the addressSpace property: Specific CIDR address space to check availability for. If omitted, RP checks for any available space of the given prefixLength."
+  returns:
+    description: "the CheckAddressSpaceAvailabilityRequest object itself."
+    type: "<xref href=\"com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest?alt=com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest&text=CheckAddressSpaceAvailabilityRequest\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.withCommunityResourceId(java.lang.String)"
   fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.withCommunityResourceId(String communityResourceId)"
   name: "withCommunityResourceId(String communityResourceId)"
@@ -95,17 +119,17 @@ methods:
   returns:
     description: "the CheckAddressSpaceAvailabilityRequest object itself."
     type: "<xref href=\"com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest?alt=com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest&text=CheckAddressSpaceAvailabilityRequest\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.withEnclaveVirtualNetwork(com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel)"
-  fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.withEnclaveVirtualNetwork(EnclaveVirtualNetworkModel enclaveVirtualNetwork)"
-  name: "withEnclaveVirtualNetwork(EnclaveVirtualNetworkModel enclaveVirtualNetwork)"
-  nameWithType: "CheckAddressSpaceAvailabilityRequest.withEnclaveVirtualNetwork(EnclaveVirtualNetworkModel enclaveVirtualNetwork)"
-  summary: "Set the enclave<wbr>Virtual<wbr>Network property: Information about the enclave virtual network."
+- uid: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.withPrefixLength(java.lang.Integer)"
+  fullName: "com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest.withPrefixLength(Integer prefixLength)"
+  name: "withPrefixLength(Integer prefixLength)"
+  nameWithType: "CheckAddressSpaceAvailabilityRequest.withPrefixLength(Integer prefixLength)"
+  summary: "Set the prefix<wbr>Length property: CIDR prefix length (e.<wbr>g., 22, 23, 24)."
   parameters:
-  - description: "the enclaveVirtualNetwork value to set."
-    name: "enclaveVirtualNetwork"
-    type: "<xref href=\"com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel?alt=com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel&text=EnclaveVirtualNetworkModel\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public CheckAddressSpaceAvailabilityRequest withEnclaveVirtualNetwork(EnclaveVirtualNetworkModel enclaveVirtualNetwork)"
-  desc: "Set the enclaveVirtualNetwork property: Information about the enclave virtual network."
+  - description: "the prefixLength value to set."
+    name: "prefixLength"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html\">Integer</a>"
+  syntax: "public CheckAddressSpaceAvailabilityRequest withPrefixLength(Integer prefixLength)"
+  desc: "Set the prefixLength property: CIDR prefix length (e.g., 22, 23, 24). Determines the size of the address space to check."
   returns:
     description: "the CheckAddressSpaceAvailabilityRequest object itself."
     type: "<xref href=\"com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest?alt=com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest&text=CheckAddressSpaceAvailabilityRequest\" data-throw-if-not-resolved=\"False\" />"
@@ -115,4 +139,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest?alt=com.azure.resourcemanager.enclave.models.CheckAddressSpaceAvailabilityRequest&text=CheckAddressSpaceAvailabilityRequest\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.enclave.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-enclave:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-enclave:1.1.0-beta.1

@@ -22,11 +22,11 @@ methods:
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.extendedLocation()"
   name: "extendedLocation()"
   nameWithType: "Target.extendedLocation()"
-  summary: "Gets the extended<wbr>Location property: The extended<wbr>Location property."
+  summary: "Gets the extended<wbr>Location property: The extended location of the resource."
   modifiers:
   - "abstract"
   syntax: "public abstract ExtendedLocation extendedLocation()"
-  desc: "Gets the extendedLocation property: The extendedLocation property."
+  desc: "Gets the extendedLocation property: The extended location of the resource."
   returns:
     description: "the extendedLocation value."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.ExtendedLocation?alt=com.azure.resourcemanager.workloadorchestration.models.ExtendedLocation&text=ExtendedLocation\" data-throw-if-not-resolved=\"False\" />"
@@ -133,7 +133,7 @@ methods:
   syntax: "public abstract SolutionVersion publishSolutionVersion(SolutionVersionParameter body)"
   desc: "Post request to publish."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Target.publishSolutionVersion(com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.publishSolutionVersion(SolutionVersionParameter body, Context context)"
@@ -152,7 +152,7 @@ methods:
   syntax: "public abstract SolutionVersion publishSolutionVersion(SolutionVersionParameter body, Context context)"
   desc: "Post request to publish."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Target.refresh()"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.refresh()"
@@ -249,7 +249,7 @@ methods:
   syntax: "public abstract ResolvedConfiguration resolveConfiguration(SolutionTemplateParameter body)"
   desc: "Post request to resolve configuration."
   returns:
-    description: "the response."
+    description: "resolved Configuration."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.ResolvedConfiguration?alt=com.azure.resourcemanager.workloadorchestration.models.ResolvedConfiguration&text=ResolvedConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Target.resolveConfiguration(com.azure.resourcemanager.workloadorchestration.models.SolutionTemplateParameter,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.resolveConfiguration(SolutionTemplateParameter body, Context context)"
@@ -268,7 +268,7 @@ methods:
   syntax: "public abstract ResolvedConfiguration resolveConfiguration(SolutionTemplateParameter body, Context context)"
   desc: "Post request to resolve configuration."
   returns:
-    description: "the response."
+    description: "resolved Configuration."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.ResolvedConfiguration?alt=com.azure.resourcemanager.workloadorchestration.models.ResolvedConfiguration&text=ResolvedConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Target.resourceGroupName()"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.resourceGroupName()"
@@ -296,7 +296,7 @@ methods:
   syntax: "public abstract SolutionVersion reviewSolutionVersion(SolutionTemplateParameter body)"
   desc: "Post request to review configuration."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Target.reviewSolutionVersion(com.azure.resourcemanager.workloadorchestration.models.SolutionTemplateParameter,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.reviewSolutionVersion(SolutionTemplateParameter body, Context context)"
@@ -315,7 +315,7 @@ methods:
   syntax: "public abstract SolutionVersion reviewSolutionVersion(SolutionTemplateParameter body, Context context)"
   desc: "Post request to review configuration."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Target.systemData()"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.systemData()"
@@ -382,6 +382,41 @@ methods:
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract void uninstallSolution(UninstallSolutionParameter body, Context context)"
   desc: "Post request to uninstall."
+- uid: "com.azure.resourcemanager.workloadorchestration.models.Target.unstageSolutionVersion(com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter)"
+  fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.unstageSolutionVersion(SolutionVersionParameter body)"
+  name: "unstageSolutionVersion(SolutionVersionParameter body)"
+  nameWithType: "Target.unstageSolutionVersion(SolutionVersionParameter body)"
+  summary: "Post request to unstage solution version."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The content of the action request."
+    name: "body"
+    type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter&text=SolutionVersionParameter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract SolutionVersion unstageSolutionVersion(SolutionVersionParameter body)"
+  desc: "Post request to unstage solution version."
+  returns:
+    description: "solution Version Resource."
+    type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.workloadorchestration.models.Target.unstageSolutionVersion(com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.unstageSolutionVersion(SolutionVersionParameter body, Context context)"
+  name: "unstageSolutionVersion(SolutionVersionParameter body, Context context)"
+  nameWithType: "Target.unstageSolutionVersion(SolutionVersionParameter body, Context context)"
+  summary: "Post request to unstage solution version."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The content of the action request."
+    name: "body"
+    type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter&text=SolutionVersionParameter\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract SolutionVersion unstageSolutionVersion(SolutionVersionParameter body, Context context)"
+  desc: "Post request to unstage solution version."
+  returns:
+    description: "solution Version Resource."
+    type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Target.update()"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.update()"
   name: "update()"
@@ -408,7 +443,7 @@ methods:
   syntax: "public abstract SolutionVersion updateExternalValidationStatus(UpdateExternalValidationStatusParameter body)"
   desc: "Post request to update external validation status."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Target.updateExternalValidationStatus(com.azure.resourcemanager.workloadorchestration.models.UpdateExternalValidationStatusParameter,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Target.updateExternalValidationStatus(UpdateExternalValidationStatusParameter body, Context context)"
@@ -427,10 +462,10 @@ methods:
   syntax: "public abstract SolutionVersion updateExternalValidationStatus(UpdateExternalValidationStatusParameter body, Context context)"
   desc: "Post request to update external validation status."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "An immutable client-side representation of Target."
 metadata: {}
 package: "com.azure.resourcemanager.workloadorchestration.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-workloadorchestration:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-workloadorchestration:1.0.0-beta.2

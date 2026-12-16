@@ -1,0 +1,94 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties"
+fullName: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties"
+name: "TagInheritanceProperties"
+nameWithType: "TagInheritanceProperties"
+summary: "The properties of the tag inheritance setting."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **TagInheritanceProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties?alt=com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties&text=TagInheritanceProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.TagInheritanceProperties()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.TagInheritanceProperties()"
+  name: "TagInheritanceProperties()"
+  nameWithType: "TagInheritanceProperties.TagInheritanceProperties()"
+  summary: "Creates an instance of Tag<wbr>Inheritance<wbr>Properties class."
+  syntax: "public TagInheritanceProperties()"
+  desc: "Creates an instance of TagInheritanceProperties class."
+methods:
+- uid: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "TagInheritanceProperties.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Tag<wbr>Inheritance<wbr>Properties from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static TagInheritanceProperties fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of TagInheritanceProperties from the JsonReader."
+  returns:
+    description: "An instance of TagInheritanceProperties if the JsonReader was pointing to an instance of it, or null if\n it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties?alt=com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties&text=TagInheritanceProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.preferContainerTags()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.preferContainerTags()"
+  name: "preferContainerTags()"
+  nameWithType: "TagInheritanceProperties.preferContainerTags()"
+  summary: "Get the prefer<wbr>Container<wbr>Tags property: This property defines the behavior when an inherited tag being applied matches a lower scope tag (Eg."
+  syntax: "public boolean preferContainerTags()"
+  desc: "Get the preferContainerTags property: This property defines the behavior when an inherited tag being applied matches a lower scope tag (Eg. Subscription tag matches the resource tag). If set to true - when tags match, the highest scope tags will be applied. Billing profile is the highest scope, followed by invoice sections, subscriptions and resource groups (allows overriding of lower scope tag values). If set to false - when tags match, the lowest scope tags will be applied. So, if a resource has the same tag as a subscription tag, the resource tag will be applied (does not allow overriding of lower scope tag values)."
+  returns:
+    description: "the preferContainerTags value."
+    type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "TagInheritanceProperties.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.withPreferContainerTags(boolean)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties.withPreferContainerTags(boolean preferContainerTags)"
+  name: "withPreferContainerTags(boolean preferContainerTags)"
+  nameWithType: "TagInheritanceProperties.withPreferContainerTags(boolean preferContainerTags)"
+  summary: "Set the prefer<wbr>Container<wbr>Tags property: This property defines the behavior when an inherited tag being applied matches a lower scope tag (Eg."
+  parameters:
+  - description: "the preferContainerTags value to set."
+    name: "preferContainerTags"
+    type: "<xref href=\"boolean?alt=boolean&text=boolean\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public TagInheritanceProperties withPreferContainerTags(boolean preferContainerTags)"
+  desc: "Set the preferContainerTags property: This property defines the behavior when an inherited tag being applied matches a lower scope tag (Eg. Subscription tag matches the resource tag). If set to true - when tags match, the highest scope tags will be applied. Billing profile is the highest scope, followed by invoice sections, subscriptions and resource groups (allows overriding of lower scope tag values). If set to false - when tags match, the lowest scope tags will be applied. So, if a resource has the same tag as a subscription tag, the resource tag will be applied (does not allow overriding of lower scope tag values)."
+  returns:
+    description: "the TagInheritanceProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties?alt=com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties&text=TagInheritanceProperties\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "The properties of the tag inheritance setting."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties?alt=com.azure.resourcemanager.costmanagement.models.TagInheritanceProperties&text=TagInheritanceProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.costmanagement.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.1.0

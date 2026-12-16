@@ -62,7 +62,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Export Name."
@@ -78,7 +78,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Export Name."
@@ -100,7 +100,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Export Name."
@@ -108,24 +108,27 @@ methods:
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract void execute(String scope, String exportName)"
   desc: "The operation to run an export."
-- uid: "com.azure.resourcemanager.costmanagement.models.Exports.executeWithResponse(java.lang.String,java.lang.String,com.azure.core.util.Context)"
-  fullName: "com.azure.resourcemanager.costmanagement.models.Exports.executeWithResponse(String scope, String exportName, Context context)"
-  name: "executeWithResponse(String scope, String exportName, Context context)"
-  nameWithType: "Exports.executeWithResponse(String scope, String exportName, Context context)"
+- uid: "com.azure.resourcemanager.costmanagement.models.Exports.executeWithResponse(java.lang.String,java.lang.String,com.azure.resourcemanager.costmanagement.models.ExportRunRequest,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.Exports.executeWithResponse(String scope, String exportName, ExportRunRequest parameters, Context context)"
+  name: "executeWithResponse(String scope, String exportName, ExportRunRequest parameters, Context context)"
+  nameWithType: "Exports.executeWithResponse(String scope, String exportName, ExportRunRequest parameters, Context context)"
   summary: "The operation to run an export."
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Export Name."
     name: "exportName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "Parameters supplied to the Execute Export operation."
+    name: "parameters"
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportRunRequest?alt=com.azure.resourcemanager.costmanagement.models.ExportRunRequest&text=ExportRunRequest\" data-throw-if-not-resolved=\"False\" />"
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract Response<Void> executeWithResponse(String scope, String exportName, Context context)"
+  syntax: "public abstract Response<Void> executeWithResponse(String scope, String exportName, ExportRunRequest parameters, Context context)"
   desc: "The operation to run an export."
   returns:
     description: "the <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
@@ -138,7 +141,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Export Name."
@@ -195,7 +198,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Export Name."
@@ -214,7 +217,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Export Name."
@@ -236,7 +239,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The fully qualified Azure Resource manager identifier of the resource."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Export Name."
@@ -261,7 +264,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The scope associated with alerts operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract ExportListResult list(String scope)"
@@ -277,7 +280,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope associated with export operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
+  - description: "The scope associated with alerts operations. This includes '/subscriptions/{subscriptionId}/' for\n subscription scope, '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for resourceGroup scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}' for Billing Account scope and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/departments/{departmentId}' for Department\n scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/enrollmentAccounts/{enrollmentAccountId}'\n for EnrollmentAccount scope, '/providers/Microsoft.Management/managementGroups/{managementGroupId} for Management\n Group scope, '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}'\n for billingProfile scope,\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/billingProfiles/{billingProfileId}/invoiceSections/{invoiceSectionId}'\n for invoiceSection scope, and\n '/providers/Microsoft.Billing/billingAccounts/{billingAccountId}/customers/{customerId}' specific for partners."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "May be used to expand the properties within an export. Currently only 'runHistory' is supported and\n will return information for the last run of each export."
@@ -295,4 +298,4 @@ type: "interface"
 desc: "Resource collection API of Exports."
 metadata: {}
 package: "com.azure.resourcemanager.costmanagement.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.1.0

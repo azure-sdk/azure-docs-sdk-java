@@ -292,7 +292,7 @@ methods:
   syntax: "public abstract SolutionVersion publishSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body)"
   desc: "Post request to publish."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.publishSolutionVersion(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.publishSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body, Context context)"
@@ -317,7 +317,7 @@ methods:
   syntax: "public abstract SolutionVersion publishSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body, Context context)"
   desc: "Post request to publish."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.removeRevision(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.RemoveRevisionParameter)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.removeRevision(String resourceGroupName, String targetName, RemoveRevisionParameter body)"
@@ -380,7 +380,7 @@ methods:
   syntax: "public abstract ResolvedConfiguration resolveConfiguration(String resourceGroupName, String targetName, SolutionTemplateParameter body)"
   desc: "Post request to resolve configuration."
   returns:
-    description: "the response."
+    description: "resolved Configuration."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.ResolvedConfiguration?alt=com.azure.resourcemanager.workloadorchestration.models.ResolvedConfiguration&text=ResolvedConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.resolveConfiguration(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.SolutionTemplateParameter,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.resolveConfiguration(String resourceGroupName, String targetName, SolutionTemplateParameter body, Context context)"
@@ -405,7 +405,7 @@ methods:
   syntax: "public abstract ResolvedConfiguration resolveConfiguration(String resourceGroupName, String targetName, SolutionTemplateParameter body, Context context)"
   desc: "Post request to resolve configuration."
   returns:
-    description: "the response."
+    description: "resolved Configuration."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.ResolvedConfiguration?alt=com.azure.resourcemanager.workloadorchestration.models.ResolvedConfiguration&text=ResolvedConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.reviewSolutionVersion(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.SolutionTemplateParameter)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.reviewSolutionVersion(String resourceGroupName, String targetName, SolutionTemplateParameter body)"
@@ -427,7 +427,7 @@ methods:
   syntax: "public abstract SolutionVersion reviewSolutionVersion(String resourceGroupName, String targetName, SolutionTemplateParameter body)"
   desc: "Post request to review configuration."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.reviewSolutionVersion(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.SolutionTemplateParameter,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.reviewSolutionVersion(String resourceGroupName, String targetName, SolutionTemplateParameter body, Context context)"
@@ -452,7 +452,7 @@ methods:
   syntax: "public abstract SolutionVersion reviewSolutionVersion(String resourceGroupName, String targetName, SolutionTemplateParameter body, Context context)"
   desc: "Post request to review configuration."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.uninstallSolution(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.UninstallSolutionParameter)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.uninstallSolution(String resourceGroupName, String targetName, UninstallSolutionParameter body)"
@@ -495,6 +495,53 @@ methods:
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public abstract void uninstallSolution(String resourceGroupName, String targetName, UninstallSolutionParameter body, Context context)"
   desc: "Post request to uninstall."
+- uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.unstageSolutionVersion(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter)"
+  fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.unstageSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body)"
+  name: "unstageSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body)"
+  nameWithType: "Targets.unstageSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body)"
+  summary: "Post request to unstage solution version."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "Name of the target."
+    name: "targetName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The content of the action request."
+    name: "body"
+    type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter&text=SolutionVersionParameter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract SolutionVersion unstageSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body)"
+  desc: "Post request to unstage solution version."
+  returns:
+    description: "solution Version Resource."
+    type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.unstageSolutionVersion(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.unstageSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body, Context context)"
+  name: "unstageSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body, Context context)"
+  nameWithType: "Targets.unstageSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body, Context context)"
+  summary: "Post request to unstage solution version."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The name of the resource group. The name is case insensitive."
+    name: "resourceGroupName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "Name of the target."
+    name: "targetName"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  - description: "The content of the action request."
+    name: "body"
+    type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersionParameter&text=SolutionVersionParameter\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract SolutionVersion unstageSolutionVersion(String resourceGroupName, String targetName, SolutionVersionParameter body, Context context)"
+  desc: "Post request to unstage solution version."
+  returns:
+    description: "solution Version Resource."
+    type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.updateExternalValidationStatus(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.UpdateExternalValidationStatusParameter)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.updateExternalValidationStatus(String resourceGroupName, String targetName, UpdateExternalValidationStatusParameter body)"
   name: "updateExternalValidationStatus(String resourceGroupName, String targetName, UpdateExternalValidationStatusParameter body)"
@@ -515,7 +562,7 @@ methods:
   syntax: "public abstract SolutionVersion updateExternalValidationStatus(String resourceGroupName, String targetName, UpdateExternalValidationStatusParameter body)"
   desc: "Post request to update external validation status."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.workloadorchestration.models.Targets.updateExternalValidationStatus(java.lang.String,java.lang.String,com.azure.resourcemanager.workloadorchestration.models.UpdateExternalValidationStatusParameter,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.workloadorchestration.models.Targets.updateExternalValidationStatus(String resourceGroupName, String targetName, UpdateExternalValidationStatusParameter body, Context context)"
@@ -540,10 +587,10 @@ methods:
   syntax: "public abstract SolutionVersion updateExternalValidationStatus(String resourceGroupName, String targetName, UpdateExternalValidationStatusParameter body, Context context)"
   desc: "Post request to update external validation status."
   returns:
-    description: "the response."
+    description: "solution Version Resource."
     type: "<xref href=\"com.azure.resourcemanager.workloadorchestration.models.SolutionVersion?alt=com.azure.resourcemanager.workloadorchestration.models.SolutionVersion&text=SolutionVersion\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "Resource collection API of Targets."
 metadata: {}
 package: "com.azure.resourcemanager.workloadorchestration.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-workloadorchestration:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-workloadorchestration:1.0.0-beta.2

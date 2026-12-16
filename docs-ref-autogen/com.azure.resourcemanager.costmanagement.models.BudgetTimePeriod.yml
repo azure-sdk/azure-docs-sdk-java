@@ -1,0 +1,118 @@
+### YamlMime:JavaType
+uid: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod"
+fullName: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod"
+name: "BudgetTimePeriod"
+nameWithType: "BudgetTimePeriod"
+summary: "The time period that defines the active period of the budget."
+inheritances:
+- "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
+inheritedClassMethods:
+- classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
+  methodsRef:
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-\">equals</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#finalize--\">finalize</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#getClass--\">getClass</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#hashCode--\">hashCode</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notify--\">notify</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#notifyAll--\">notifyAll</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#toString--\">toString</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
+  - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
+syntax: "public final class **BudgetTimePeriod**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod?alt=com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod&text=BudgetTimePeriod\" data-throw-if-not-resolved=\"False\" />&gt;"
+constructors:
+- uid: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.BudgetTimePeriod()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.BudgetTimePeriod()"
+  name: "BudgetTimePeriod()"
+  nameWithType: "BudgetTimePeriod.BudgetTimePeriod()"
+  summary: "Creates an instance of Budget<wbr>Time<wbr>Period class."
+  syntax: "public BudgetTimePeriod()"
+  desc: "Creates an instance of BudgetTimePeriod class."
+methods:
+- uid: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.endDate()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.endDate()"
+  name: "endDate()"
+  nameWithType: "BudgetTimePeriod.endDate()"
+  summary: "Get the end<wbr>Date property: The end date for the budget."
+  syntax: "public OffsetDateTime endDate()"
+  desc: "Get the endDate property: The end date for the budget. - Constraints for \\*\\*CategoryType: Cost\\*\\* - No constraints. If not provided, we default this to 10 years from the start date. - Constraints for \\*\\*CategoryType: ReservationUtilization\\*\\* - End date cannot be more than 3 years after the start date."
+  returns:
+    description: "the endDate value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
+- uid: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "BudgetTimePeriod.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Budget<wbr>Time<wbr>Period from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static BudgetTimePeriod fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of BudgetTimePeriod from the JsonReader."
+  returns:
+    description: "An instance of BudgetTimePeriod if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod?alt=com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod&text=BudgetTimePeriod\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.startDate()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.startDate()"
+  name: "startDate()"
+  nameWithType: "BudgetTimePeriod.startDate()"
+  summary: "Get the start<wbr>Date property: The start date for the budget."
+  syntax: "public OffsetDateTime startDate()"
+  desc: "Get the startDate property: The start date for the budget. - Constraints for \\*\\*CategoryType: Cost\\*\\* - Must be first of the month and should be less than the end date. Budget start date must be on or after June 1, 2017. Future start date should not be more than twelve months. Past start date should be selected within the timegrain period. - Constraints for \\*\\*CategoryType: ReservationUtilization\\*\\* - Must be on or after the current date and less than the end date."
+  returns:
+    description: "the startDate value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
+- uid: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "BudgetTimePeriod.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.withEndDate(java.time.OffsetDateTime)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.withEndDate(OffsetDateTime endDate)"
+  name: "withEndDate(OffsetDateTime endDate)"
+  nameWithType: "BudgetTimePeriod.withEndDate(OffsetDateTime endDate)"
+  summary: "Set the end<wbr>Date property: The end date for the budget."
+  parameters:
+  - description: "the endDate value to set."
+    name: "endDate"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
+  syntax: "public BudgetTimePeriod withEndDate(OffsetDateTime endDate)"
+  desc: "Set the endDate property: The end date for the budget. - Constraints for \\*\\*CategoryType: Cost\\*\\* - No constraints. If not provided, we default this to 10 years from the start date. - Constraints for \\*\\*CategoryType: ReservationUtilization\\*\\* - End date cannot be more than 3 years after the start date."
+  returns:
+    description: "the BudgetTimePeriod object itself."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod?alt=com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod&text=BudgetTimePeriod\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.withStartDate(java.time.OffsetDateTime)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod.withStartDate(OffsetDateTime startDate)"
+  name: "withStartDate(OffsetDateTime startDate)"
+  nameWithType: "BudgetTimePeriod.withStartDate(OffsetDateTime startDate)"
+  summary: "Set the start<wbr>Date property: The start date for the budget."
+  parameters:
+  - description: "the startDate value to set."
+    name: "startDate"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
+  syntax: "public BudgetTimePeriod withStartDate(OffsetDateTime startDate)"
+  desc: "Set the startDate property: The start date for the budget. - Constraints for \\*\\*CategoryType: Cost\\*\\* - Must be first of the month and should be less than the end date. Budget start date must be on or after June 1, 2017. Future start date should not be more than twelve months. Past start date should be selected within the timegrain period. - Constraints for \\*\\*CategoryType: ReservationUtilization\\*\\* - Must be on or after the current date and less than the end date."
+  returns:
+    description: "the BudgetTimePeriod object itself."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod?alt=com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod&text=BudgetTimePeriod\" data-throw-if-not-resolved=\"False\" />"
+type: "class"
+desc: "The time period that defines the active period of the budget. The budget will evaluate data on or after the startDate and will expire on the endDate. Supported for CategoryType(s): Cost, ReservationUtilization. Required for CategoryType(s): Cost, ReservationUtilization."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod?alt=com.azure.resourcemanager.costmanagement.models.BudgetTimePeriod&text=BudgetTimePeriod\" data-throw-if-not-resolved=\"False\" />&gt;"
+metadata: {}
+package: "com.azure.resourcemanager.costmanagement.models"
+artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.1.0

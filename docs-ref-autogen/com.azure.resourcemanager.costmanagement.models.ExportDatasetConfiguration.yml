@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration
 fullName: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration"
 name: "ExportDatasetConfiguration"
 nameWithType: "ExportDatasetConfiguration"
-summary: "The export dataset configuration."
+summary: "This is on path to deprecation and will not be supported going forward."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
@@ -40,6 +40,26 @@ methods:
   returns:
     description: "the columns value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
+- uid: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.dataVersion()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.dataVersion()"
+  name: "dataVersion()"
+  nameWithType: "ExportDatasetConfiguration.dataVersion()"
+  summary: "Get the data<wbr>Version property: The data version for the selected for the export."
+  syntax: "public String dataVersion()"
+  desc: "Get the dataVersion property: The data version for the selected for the export. If not provided then the export will default to latest data version."
+  returns:
+    description: "the dataVersion value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.filters()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.filters()"
+  name: "filters()"
+  nameWithType: "ExportDatasetConfiguration.filters()"
+  summary: "Get the filters property: Filters associated with the data sets."
+  syntax: "public List<FilterItems> filters()"
+  desc: "Get the filters property: Filters associated with the data sets."
+  returns:
+    description: "the filters value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.costmanagement.models.FilterItems?alt=com.azure.resourcemanager.costmanagement.models.FilterItems&text=FilterItems\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -71,13 +91,6 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.validate()"
-  fullName: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.validate()"
-  name: "validate()"
-  nameWithType: "ExportDatasetConfiguration.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.withColumns(java.util.List<java.lang.String>)"
   fullName: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.withColumns(List<String> columns)"
   name: "withColumns(List<String> columns)"
@@ -92,10 +105,38 @@ methods:
   returns:
     description: "the ExportDatasetConfiguration object itself."
     type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration?alt=com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration&text=ExportDatasetConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.withDataVersion(java.lang.String)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.withDataVersion(String dataVersion)"
+  name: "withDataVersion(String dataVersion)"
+  nameWithType: "ExportDatasetConfiguration.withDataVersion(String dataVersion)"
+  summary: "Set the data<wbr>Version property: The data version for the selected for the export."
+  parameters:
+  - description: "the dataVersion value to set."
+    name: "dataVersion"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public ExportDatasetConfiguration withDataVersion(String dataVersion)"
+  desc: "Set the dataVersion property: The data version for the selected for the export. If not provided then the export will default to latest data version."
+  returns:
+    description: "the ExportDatasetConfiguration object itself."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration?alt=com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration&text=ExportDatasetConfiguration\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.withFilters(java.util.List<com.azure.resourcemanager.costmanagement.models.FilterItems>)"
+  fullName: "com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration.withFilters(List<FilterItems> filters)"
+  name: "withFilters(List<FilterItems> filters)"
+  nameWithType: "ExportDatasetConfiguration.withFilters(List<FilterItems> filters)"
+  summary: "Set the filters property: Filters associated with the data sets."
+  parameters:
+  - description: "the filters value to set."
+    name: "filters"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.costmanagement.models.FilterItems?alt=com.azure.resourcemanager.costmanagement.models.FilterItems&text=FilterItems\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public ExportDatasetConfiguration withFilters(List<FilterItems> filters)"
+  desc: "Set the filters property: Filters associated with the data sets."
+  returns:
+    description: "the ExportDatasetConfiguration object itself."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration?alt=com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration&text=ExportDatasetConfiguration\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "The export dataset configuration. Allows columns to be selected for the export. If not provided then the export will include all available columns."
+desc: "This is on path to deprecation and will not be supported going forward."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration?alt=com.azure.resourcemanager.costmanagement.models.ExportDatasetConfiguration&text=ExportDatasetConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.costmanagement.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.1.0

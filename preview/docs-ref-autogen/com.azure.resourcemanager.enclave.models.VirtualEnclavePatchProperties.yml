@@ -30,6 +30,16 @@ constructors:
   syntax: "public VirtualEnclavePatchProperties()"
   desc: "Creates an instance of VirtualEnclavePatchProperties class."
 methods:
+- uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.addressSpaces()"
+  fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.addressSpaces()"
+  name: "addressSpaces()"
+  nameWithType: "VirtualEnclavePatchProperties.addressSpaces()"
+  summary: "Get the address<wbr>Spaces property: Customer-requested address spaces for the enclave."
+  syntax: "public List<AddressSpaceEntry> addressSpaces()"
+  desc: "Get the addressSpaces property: Customer-requested address spaces for the enclave. Supports multiple entries. Each entry specifies a prefixLength for the RP to allocate, or a custom addressSpace CIDR. The RP returns these entries exactly as provided; allocated values are reported in computedAddressSpaces."
+  returns:
+    description: "the addressSpaces value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.enclave.models.AddressSpaceEntry?alt=com.azure.resourcemanager.enclave.models.AddressSpaceEntry&text=AddressSpaceEntry\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.approvalSettings()"
   fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.approvalSettings()"
   name: "approvalSettings()"
@@ -80,16 +90,6 @@ methods:
   returns:
     description: "the enclaveRoleAssignments value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.enclave.models.RoleAssignmentItem?alt=com.azure.resourcemanager.enclave.models.RoleAssignmentItem&text=RoleAssignmentItem\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.enclaveVirtualNetwork()"
-  fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.enclaveVirtualNetwork()"
-  name: "enclaveVirtualNetwork()"
-  nameWithType: "VirtualEnclavePatchProperties.enclaveVirtualNetwork()"
-  summary: "Get the enclave<wbr>Virtual<wbr>Network property: Virtual Network."
-  syntax: "public EnclaveVirtualNetworkModel enclaveVirtualNetwork()"
-  desc: "Get the enclaveVirtualNetwork property: Virtual Network."
-  returns:
-    description: "the enclaveVirtualNetwork value."
-    type: "<xref href=\"com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel?alt=com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel&text=EnclaveVirtualNetworkModel\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -103,7 +103,7 @@ methods:
     type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static VirtualEnclavePatchProperties fromJson(JsonReader jsonReader)"
   exceptions:
-  - description: "If the deserialized JSON object was missing any required properties."
+  - description: "If an error occurs while reading the VirtualEnclavePatchProperties."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   desc: "Reads an instance of VirtualEnclavePatchProperties from the JsonReader."
   returns:
@@ -149,6 +149,16 @@ methods:
   returns:
     description: "the rbacInheritance value."
     type: "<xref href=\"com.azure.resourcemanager.enclave.models.RbacInheritanceMode?alt=com.azure.resourcemanager.enclave.models.RbacInheritanceMode&text=RbacInheritanceMode\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.subnetConfigurations()"
+  fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.subnetConfigurations()"
+  name: "subnetConfigurations()"
+  nameWithType: "VirtualEnclavePatchProperties.subnetConfigurations()"
+  summary: "Get the subnet<wbr>Configurations property: Subnet configurations for the enclave network."
+  syntax: "public List<SubnetConfiguration> subnetConfigurations()"
+  desc: "Get the subnetConfigurations property: Subnet configurations for the enclave network."
+  returns:
+    description: "the subnetConfigurations value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.enclave.models.SubnetConfiguration?alt=com.azure.resourcemanager.enclave.models.SubnetConfiguration&text=SubnetConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -161,6 +171,20 @@ methods:
   - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   returns:
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withAddressSpaces(java.util.List<com.azure.resourcemanager.enclave.models.AddressSpaceEntry>)"
+  fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withAddressSpaces(List<AddressSpaceEntry> addressSpaces)"
+  name: "withAddressSpaces(List<AddressSpaceEntry> addressSpaces)"
+  nameWithType: "VirtualEnclavePatchProperties.withAddressSpaces(List<AddressSpaceEntry> addressSpaces)"
+  summary: "Set the address<wbr>Spaces property: Customer-requested address spaces for the enclave."
+  parameters:
+  - description: "the addressSpaces value to set."
+    name: "addressSpaces"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.enclave.models.AddressSpaceEntry?alt=com.azure.resourcemanager.enclave.models.AddressSpaceEntry&text=AddressSpaceEntry\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public VirtualEnclavePatchProperties withAddressSpaces(List<AddressSpaceEntry> addressSpaces)"
+  desc: "Set the addressSpaces property: Customer-requested address spaces for the enclave. Supports multiple entries. Each entry specifies a prefixLength for the RP to allocate, or a custom addressSpace CIDR. The RP returns these entries exactly as provided; allocated values are reported in computedAddressSpaces."
+  returns:
+    description: "the VirtualEnclavePatchProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties?alt=com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties&text=VirtualEnclavePatchProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withApprovalSettings(com.azure.resourcemanager.enclave.models.VirtualEnclaveApprovalSettingsPatchProperties)"
   fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withApprovalSettings(VirtualEnclaveApprovalSettingsPatchProperties approvalSettings)"
   name: "withApprovalSettings(VirtualEnclaveApprovalSettingsPatchProperties approvalSettings)"
@@ -231,20 +255,6 @@ methods:
   returns:
     description: "the VirtualEnclavePatchProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties?alt=com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties&text=VirtualEnclavePatchProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withEnclaveVirtualNetwork(com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel)"
-  fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withEnclaveVirtualNetwork(EnclaveVirtualNetworkModel enclaveVirtualNetwork)"
-  name: "withEnclaveVirtualNetwork(EnclaveVirtualNetworkModel enclaveVirtualNetwork)"
-  nameWithType: "VirtualEnclavePatchProperties.withEnclaveVirtualNetwork(EnclaveVirtualNetworkModel enclaveVirtualNetwork)"
-  summary: "Set the enclave<wbr>Virtual<wbr>Network property: Virtual Network."
-  parameters:
-  - description: "the enclaveVirtualNetwork value to set."
-    name: "enclaveVirtualNetwork"
-    type: "<xref href=\"com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel?alt=com.azure.resourcemanager.enclave.models.EnclaveVirtualNetworkModel&text=EnclaveVirtualNetworkModel\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public VirtualEnclavePatchProperties withEnclaveVirtualNetwork(EnclaveVirtualNetworkModel enclaveVirtualNetwork)"
-  desc: "Set the enclaveVirtualNetwork property: Virtual Network."
-  returns:
-    description: "the VirtualEnclavePatchProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties?alt=com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties&text=VirtualEnclavePatchProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withGovernedServiceList(java.util.List<com.azure.resourcemanager.enclave.models.GovernedServiceItem>)"
   fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withGovernedServiceList(List<GovernedServiceItem> governedServiceList)"
   name: "withGovernedServiceList(List<GovernedServiceItem> governedServiceList)"
@@ -298,6 +308,20 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.enclave.models.RbacInheritanceMode?alt=com.azure.resourcemanager.enclave.models.RbacInheritanceMode&text=RbacInheritanceMode\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public VirtualEnclavePatchProperties withRbacInheritance(RbacInheritanceMode rbacInheritance)"
   desc: "Set the rbacInheritance property: Controls whether standard Azure RBAC role inheritance applies to the workload resource group(s)."
+  returns:
+    description: "the VirtualEnclavePatchProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties?alt=com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties&text=VirtualEnclavePatchProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withSubnetConfigurations(java.util.List<com.azure.resourcemanager.enclave.models.SubnetConfiguration>)"
+  fullName: "com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties.withSubnetConfigurations(List<SubnetConfiguration> subnetConfigurations)"
+  name: "withSubnetConfigurations(List<SubnetConfiguration> subnetConfigurations)"
+  nameWithType: "VirtualEnclavePatchProperties.withSubnetConfigurations(List<SubnetConfiguration> subnetConfigurations)"
+  summary: "Set the subnet<wbr>Configurations property: Subnet configurations for the enclave network."
+  parameters:
+  - description: "the subnetConfigurations value to set."
+    name: "subnetConfigurations"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.enclave.models.SubnetConfiguration?alt=com.azure.resourcemanager.enclave.models.SubnetConfiguration&text=SubnetConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
+  syntax: "public VirtualEnclavePatchProperties withSubnetConfigurations(List<SubnetConfiguration> subnetConfigurations)"
+  desc: "Set the subnetConfigurations property: Subnet configurations for the enclave network."
   returns:
     description: "the VirtualEnclavePatchProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties?alt=com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties&text=VirtualEnclavePatchProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -355,4 +379,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties?alt=com.azure.resourcemanager.enclave.models.VirtualEnclavePatchProperties&text=VirtualEnclavePatchProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.enclave.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-enclave:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-enclave:1.1.0-beta.1

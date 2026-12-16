@@ -30,10 +30,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope of the event subscription. The scope can be a subscription, or a resource group, or a top\n level resource belonging to a resource provider namespace, or an EventGrid topic. For example, use\n '/subscriptions/{subscriptionId}/' for a subscription,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for a resource group, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}'\n for a resource, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EventGrid/topics/{topicName}'\n for an EventGrid topic."
+  - description: "undefined."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be deleted."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -78,10 +78,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope of the event subscription. The scope can be a subscription, or a resource group, or a top\n level resource belonging to a resource provider namespace, or an EventGrid topic. For example, use\n '/subscriptions/{subscriptionId}/' for a subscription,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for a resource group, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}'\n for a resource, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EventGrid/topics/{topicName}'\n for an EventGrid topic."
+  - description: "undefined."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be deleted."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract void deleteByResourceGroup(String scope, String eventSubscriptionName)"
@@ -94,7 +94,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope of the event subscription. The scope can be a subscription, or a resource group, or a top\n level resource belonging to a resource provider namespace, or an EventGrid topic. For example, use\n '/subscriptions/{subscriptionId}/' for a subscription,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for a resource group, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}'\n for a resource, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EventGrid/topics/{topicName}'\n for an EventGrid topic."
+  - description: "undefined."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the event subscription to be found."
@@ -103,7 +103,7 @@ methods:
   syntax: "public abstract EventSubscription get(String scope, String eventSubscriptionName)"
   desc: "Get an event subscription. Get properties of an event subscription."
   returns:
-    description: "properties of an event subscription."
+    description: "an event subscription.\n \n Get properties of an event subscription."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscription?alt=com.azure.resourcemanager.eventgrid.models.EventSubscription&text=EventSubscription\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getById(java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getById(String id)"
@@ -119,7 +119,7 @@ methods:
   syntax: "public abstract EventSubscription getById(String id)"
   desc: "Get an event subscription. Get properties of an event subscription."
   returns:
-    description: "properties of an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "an event subscription.\n \n Get properties of an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscription?alt=com.azure.resourcemanager.eventgrid.models.EventSubscription&text=EventSubscription\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getByIdWithResponse(java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getByIdWithResponse(String id, Context context)"
@@ -138,7 +138,7 @@ methods:
   syntax: "public abstract Response<EventSubscription> getByIdWithResponse(String id, Context context)"
   desc: "Get an event subscription. Get properties of an event subscription."
   returns:
-    description: "properties of an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "an event subscription.\n \n Get properties of an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscription?alt=com.azure.resourcemanager.eventgrid.models.EventSubscription&text=EventSubscription\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getDeliveryAttributes(java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getDeliveryAttributes(String scope, String eventSubscriptionName)"
@@ -148,16 +148,16 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope of the event subscription. The scope can be a subscription, or a resource group, or a top\n level resource belonging to a resource provider namespace, or an EventGrid topic. For example, use\n '/subscriptions/{subscriptionId}/' for a subscription,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for a resource group, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}'\n for a resource, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EventGrid/topics/{topicName}'\n for an EventGrid topic."
+  - description: "undefined."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract DeliveryAttributeListResult getDeliveryAttributes(String scope, String eventSubscriptionName)"
   desc: "Get delivery attributes for an event subscription. Get all delivery attributes for an event subscription."
   returns:
-    description: "all delivery attributes for an event subscription."
+    description: "delivery attributes for an event subscription.\n \n Get all delivery attributes for an event subscription."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult?alt=com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult&text=DeliveryAttributeListResult\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getDeliveryAttributesWithResponse(java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getDeliveryAttributesWithResponse(String scope, String eventSubscriptionName, Context context)"
@@ -167,10 +167,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope of the event subscription. The scope can be a subscription, or a resource group, or a top\n level resource belonging to a resource provider namespace, or an EventGrid topic. For example, use\n '/subscriptions/{subscriptionId}/' for a subscription,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for a resource group, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}'\n for a resource, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EventGrid/topics/{topicName}'\n for an EventGrid topic."
+  - description: "undefined."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -179,7 +179,7 @@ methods:
   syntax: "public abstract Response<DeliveryAttributeListResult> getDeliveryAttributesWithResponse(String scope, String eventSubscriptionName, Context context)"
   desc: "Get delivery attributes for an event subscription. Get all delivery attributes for an event subscription."
   returns:
-    description: "all delivery attributes for an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "delivery attributes for an event subscription.\n \n Get all delivery attributes for an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult?alt=com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult&text=DeliveryAttributeListResult\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getFullUrl(java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getFullUrl(String scope, String eventSubscriptionName)"
@@ -189,16 +189,16 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope of the event subscription. The scope can be a subscription, or a resource group, or a top\n level resource belonging to a resource provider namespace, or an EventGrid topic. For example, use\n '/subscriptions/{subscriptionId}/' for a subscription,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for a resource group, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}'\n for a resource, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EventGrid/topics/{topicName}'\n for an EventGrid topic."
+  - description: "undefined."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract EventSubscriptionFullUrl getFullUrl(String scope, String eventSubscriptionName)"
   desc: "Get full URL of an event subscription. Get the full endpoint URL for an event subscription."
   returns:
-    description: "the full endpoint URL for an event subscription."
+    description: "full URL of an event subscription.\n \n Get the full endpoint URL for an event subscription."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscriptionFullUrl?alt=com.azure.resourcemanager.eventgrid.models.EventSubscriptionFullUrl&text=EventSubscriptionFullUrl\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getFullUrlWithResponse(java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getFullUrlWithResponse(String scope, String eventSubscriptionName, Context context)"
@@ -208,10 +208,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope of the event subscription. The scope can be a subscription, or a resource group, or a top\n level resource belonging to a resource provider namespace, or an EventGrid topic. For example, use\n '/subscriptions/{subscriptionId}/' for a subscription,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for a resource group, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}'\n for a resource, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EventGrid/topics/{topicName}'\n for an EventGrid topic."
+  - description: "undefined."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -220,7 +220,7 @@ methods:
   syntax: "public abstract Response<EventSubscriptionFullUrl> getFullUrlWithResponse(String scope, String eventSubscriptionName, Context context)"
   desc: "Get full URL of an event subscription. Get the full endpoint URL for an event subscription."
   returns:
-    description: "the full endpoint URL for an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "full URL of an event subscription.\n \n Get the full endpoint URL for an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscriptionFullUrl?alt=com.azure.resourcemanager.eventgrid.models.EventSubscriptionFullUrl&text=EventSubscriptionFullUrl\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getWithResponse(java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.getWithResponse(String scope, String eventSubscriptionName, Context context)"
@@ -230,7 +230,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The scope of the event subscription. The scope can be a subscription, or a resource group, or a top\n level resource belonging to a resource provider namespace, or an EventGrid topic. For example, use\n '/subscriptions/{subscriptionId}/' for a subscription,\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}' for a resource group, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}'\n for a resource, and\n '/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.EventGrid/topics/{topicName}'\n for an EventGrid topic."
+  - description: "undefined."
     name: "scope"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the event subscription to be found."
@@ -242,7 +242,7 @@ methods:
   syntax: "public abstract Response<EventSubscription> getWithResponse(String scope, String eventSubscriptionName, Context context)"
   desc: "Get an event subscription. Get properties of an event subscription."
   returns:
-    description: "properties of an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "an event subscription.\n \n Get properties of an event subscription along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscription?alt=com.azure.resourcemanager.eventgrid.models.EventSubscription&text=EventSubscription\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.list()"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.list()"
@@ -254,7 +254,7 @@ methods:
   syntax: "public abstract PagedIterable<EventSubscription> list()"
   desc: "Get an aggregated list of all global event subscriptions under an Azure subscription. List all aggregated global event subscriptions under a specific Azure subscription."
   returns:
-    description: "result of the List EventSubscriptions operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "an aggregated list of all global event subscriptions under an Azure subscription.\n \n List all aggregated global event subscriptions under a specific Azure subscription as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscription?alt=com.azure.resourcemanager.eventgrid.models.EventSubscription&text=EventSubscription\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.list(java.lang.String,java.lang.Integer,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.list(String filter, Integer top, Context context)"
@@ -276,7 +276,7 @@ methods:
   syntax: "public abstract PagedIterable<EventSubscription> list(String filter, Integer top, Context context)"
   desc: "Get an aggregated list of all global event subscriptions under an Azure subscription. List all aggregated global event subscriptions under a specific Azure subscription."
   returns:
-    description: "result of the List EventSubscriptions operation as paginated response with <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    description: "an aggregated list of all global event subscriptions under an Azure subscription.\n \n List all aggregated global event subscriptions under a specific Azure subscription as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscription?alt=com.azure.resourcemanager.eventgrid.models.EventSubscription&text=EventSubscription\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.listByDomainTopic(java.lang.String,java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.EventSubscriptions.listByDomainTopic(String resourceGroupName, String domainName, String topicName)"
@@ -286,7 +286,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -308,7 +308,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -339,7 +339,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Namespace of the provider of the topic."
@@ -364,7 +364,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Namespace of the provider of the topic."
@@ -398,7 +398,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<EventSubscription> listByResourceGroup(String resourceGroupName)"
@@ -414,7 +414,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The query used to filter the search results using OData syntax. Filtering is permitted on the\n 'name' property only and with limited number of OData operations. These operations are: the 'contains' function\n as well as the following logical operations: not, and, or, eq (for equal), and ne (for not equal). No arithmetic\n operations are supported. The following is a valid filter example: $filter=contains(namE, 'PATTERN') and name ne\n 'PATTERN-1'. The following is not a valid filter example: $filter=location eq 'westus'."
@@ -439,7 +439,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the topic type."
@@ -458,7 +458,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the topic type."
@@ -527,10 +527,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the location."
+  - description: "The location name."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<EventSubscription> listRegionalByResourceGroup(String resourceGroupName, String location)"
@@ -546,10 +546,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the location."
+  - description: "The location name."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The query used to filter the search results using OData syntax. Filtering is permitted on the\n 'name' property only and with limited number of OData operations. These operations are: the 'contains' function\n as well as the following logical operations: not, and, or, eq (for equal), and ne (for not equal). No arithmetic\n operations are supported. The following is a valid filter example: $filter=contains(namE, 'PATTERN') and name ne\n 'PATTERN-1'. The following is not a valid filter example: $filter=location eq 'westus'."
@@ -574,10 +574,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the location."
+  - description: "The location name."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the topic type."
@@ -596,10 +596,10 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the location."
+  - description: "The location name."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the topic type."
@@ -627,7 +627,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the location."
+  - description: "The location name."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract PagedIterable<EventSubscription> listRegionalBySubscription(String location)"
@@ -643,7 +643,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the location."
+  - description: "The location name."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The query used to filter the search results using OData syntax. Filtering is permitted on the\n 'name' property only and with limited number of OData operations. These operations are: the 'contains' function\n as well as the following logical operations: not, and, or, eq (for equal), and ne (for not equal). No arithmetic\n operations are supported. The following is a valid filter example: $filter=contains(namE, 'PATTERN') and name ne\n 'PATTERN-1'. The following is not a valid filter example: $filter=location eq 'westus'."
@@ -668,7 +668,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the location."
+  - description: "The location name."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the topic type."
@@ -687,7 +687,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "Name of the location."
+  - description: "The location name."
     name: "location"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the topic type."
@@ -711,4 +711,4 @@ type: "interface"
 desc: "Resource collection API of EventSubscriptions."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2

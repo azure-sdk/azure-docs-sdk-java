@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **MonitoringTagRulesProperties**"
+syntax: "public final class **MonitoringTagRulesProperties**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties?alt=com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties&text=MonitoringTagRulesProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.MonitoringTagRulesProperties()"
   fullName: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.MonitoringTagRulesProperties()"
@@ -30,6 +30,25 @@ constructors:
   syntax: "public MonitoringTagRulesProperties()"
   desc: "Creates an instance of MonitoringTagRulesProperties class."
 methods:
+- uid: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "MonitoringTagRulesProperties.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Monitoring<wbr>Tag<wbr>Rules<wbr>Properties from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static MonitoringTagRulesProperties fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the MonitoringTagRulesProperties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of MonitoringTagRulesProperties from the JsonReader."
+  returns:
+    description: "An instance of MonitoringTagRulesProperties if the JsonReader was pointing to an instance of it, or null\n if it was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties?alt=com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties&text=MonitoringTagRulesProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.logRules()"
   fullName: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.logRules()"
   name: "logRules()"
@@ -44,19 +63,24 @@ methods:
   fullName: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.provisioningState()"
   name: "provisioningState()"
   nameWithType: "MonitoringTagRulesProperties.provisioningState()"
-  summary: "Get the provisioning<wbr>State property: Provisioning<wbr>State"
+  summary: "Get the provisioning<wbr>State property: Provisioning state of the monitoring tag rules."
   syntax: "public ProvisioningState provisioningState()"
-  desc: "Get the provisioningState property: ProvisioningState\n\nProvisioning state of the monitoring tag rules."
+  desc: "Get the provisioningState property: Provisioning state of the monitoring tag rules."
   returns:
     description: "the provisioningState value."
     type: "<xref href=\"com.azure.resourcemanager.elastic.models.ProvisioningState?alt=com.azure.resourcemanager.elastic.models.ProvisioningState&text=ProvisioningState\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.validate()"
-  fullName: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.validate()"
-  name: "validate()"
-  nameWithType: "MonitoringTagRulesProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "MonitoringTagRulesProperties.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.withLogRules(com.azure.resourcemanager.elastic.models.LogRules)"
   fullName: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.withLogRules(LogRules logRules)"
   name: "withLogRules(LogRules logRules)"
@@ -71,22 +95,10 @@ methods:
   returns:
     description: "the MonitoringTagRulesProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties?alt=com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties&text=MonitoringTagRulesProperties\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.withProvisioningState(com.azure.resourcemanager.elastic.models.ProvisioningState)"
-  fullName: "com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties.withProvisioningState(ProvisioningState provisioningState)"
-  name: "withProvisioningState(ProvisioningState provisioningState)"
-  nameWithType: "MonitoringTagRulesProperties.withProvisioningState(ProvisioningState provisioningState)"
-  summary: "Set the provisioning<wbr>State property: Provisioning<wbr>State"
-  parameters:
-  - description: "the provisioningState value to set."
-    name: "provisioningState"
-    type: "<xref href=\"com.azure.resourcemanager.elastic.models.ProvisioningState?alt=com.azure.resourcemanager.elastic.models.ProvisioningState&text=ProvisioningState\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public MonitoringTagRulesProperties withProvisioningState(ProvisioningState provisioningState)"
-  desc: "Set the provisioningState property: ProvisioningState\n\nProvisioning state of the monitoring tag rules."
-  returns:
-    description: "the MonitoringTagRulesProperties object itself."
-    type: "<xref href=\"com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties?alt=com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties&text=MonitoringTagRulesProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Definition of the properties for a TagRules resource."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties?alt=com.azure.resourcemanager.elastic.models.MonitoringTagRulesProperties&text=MonitoringTagRulesProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.elastic.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.3.0-beta.1

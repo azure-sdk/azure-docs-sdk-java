@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **ExternalUserInfo**"
+syntax: "public final class **ExternalUserInfo**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.elastic.models.ExternalUserInfo?alt=com.azure.resourcemanager.elastic.models.ExternalUserInfo&text=ExternalUserInfo\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.ExternalUserInfo()"
   fullName: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.ExternalUserInfo()"
@@ -40,6 +40,25 @@ methods:
   returns:
     description: "the emailId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "ExternalUserInfo.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of External<wbr>User<wbr>Info from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static ExternalUserInfo fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the ExternalUserInfo."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of ExternalUserInfo from the JsonReader."
+  returns:
+    description: "An instance of ExternalUserInfo if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.elastic.models.ExternalUserInfo?alt=com.azure.resourcemanager.elastic.models.ExternalUserInfo&text=ExternalUserInfo\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.fullName()"
   fullName: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.fullName()"
   name: "fullName()"
@@ -70,6 +89,18 @@ methods:
   returns:
     description: "the roles value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>&gt;"
+- uid: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "ExternalUserInfo.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.username()"
   fullName: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.username()"
   name: "username()"
@@ -80,13 +111,6 @@ methods:
   returns:
     description: "the username value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.validate()"
-  fullName: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.validate()"
-  name: "validate()"
-  nameWithType: "ExternalUserInfo.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.withEmailId(java.lang.String)"
   fullName: "com.azure.resourcemanager.elastic.models.ExternalUserInfo.withEmailId(String emailId)"
   name: "withEmailId(String emailId)"
@@ -159,6 +183,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.elastic.models.ExternalUserInfo?alt=com.azure.resourcemanager.elastic.models.ExternalUserInfo&text=ExternalUserInfo\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The properties of the request required for creating user on elastic side."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.elastic.models.ExternalUserInfo?alt=com.azure.resourcemanager.elastic.models.ExternalUserInfo&text=ExternalUserInfo\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.elastic.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.3.0-beta.1

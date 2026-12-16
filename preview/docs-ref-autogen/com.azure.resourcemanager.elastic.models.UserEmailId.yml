@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **UserEmailId**"
+syntax: "public final class **UserEmailId**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.elastic.models.UserEmailId?alt=com.azure.resourcemanager.elastic.models.UserEmailId&text=UserEmailId\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.elastic.models.UserEmailId.UserEmailId()"
   fullName: "com.azure.resourcemanager.elastic.models.UserEmailId.UserEmailId()"
@@ -40,13 +40,37 @@ methods:
   returns:
     description: "the emailId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.elastic.models.UserEmailId.validate()"
-  fullName: "com.azure.resourcemanager.elastic.models.UserEmailId.validate()"
-  name: "validate()"
-  nameWithType: "UserEmailId.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.elastic.models.UserEmailId.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.elastic.models.UserEmailId.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "UserEmailId.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of User<wbr>Email<wbr>Id from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static UserEmailId fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the UserEmailId."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of UserEmailId from the JsonReader."
+  returns:
+    description: "An instance of UserEmailId if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.elastic.models.UserEmailId?alt=com.azure.resourcemanager.elastic.models.UserEmailId&text=UserEmailId\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.elastic.models.UserEmailId.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.elastic.models.UserEmailId.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "UserEmailId.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.elastic.models.UserEmailId.withEmailId(java.lang.String)"
   fullName: "com.azure.resourcemanager.elastic.models.UserEmailId.withEmailId(String emailId)"
   name: "withEmailId(String emailId)"
@@ -63,6 +87,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.elastic.models.UserEmailId?alt=com.azure.resourcemanager.elastic.models.UserEmailId&text=UserEmailId\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Email Id of the User Organization, of which the API Key must be returned."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.elastic.models.UserEmailId?alt=com.azure.resourcemanager.elastic.models.UserEmailId&text=UserEmailId\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.elastic.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.0.0-beta.4
+artifact: com.azure.resourcemanager:azure-resourcemanager-elastic:1.3.0-beta.1

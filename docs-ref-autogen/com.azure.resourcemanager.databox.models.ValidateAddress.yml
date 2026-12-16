@@ -12,7 +12,6 @@ inheritedClassMethods:
   methodsRef:
   - "<xref href=\"com.azure.resourcemanager.databox.models.ValidationInputRequest.fromJson(com.azure.json.JsonReader)?alt=com.azure.resourcemanager.databox.models.ValidationInputRequest.fromJson&text=fromJson\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.databox.models.ValidationInputRequest.toJson(com.azure.json.JsonWriter)?alt=com.azure.resourcemanager.databox.models.ValidationInputRequest.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.resourcemanager.databox.models.ValidationInputRequest.validate()?alt=com.azure.resourcemanager.databox.models.ValidationInputRequest.validate&text=validate\" data-throw-if-not-resolved=\"False\" />"
   - "<xref href=\"com.azure.resourcemanager.databox.models.ValidationInputRequest.validationType()?alt=com.azure.resourcemanager.databox.models.ValidationInputRequest.validationType&text=validationType\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
   methodsRef:
@@ -66,6 +65,16 @@ methods:
   returns:
     description: "An instance of ValidateAddress if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
     type: "<xref href=\"com.azure.resourcemanager.databox.models.ValidateAddress?alt=com.azure.resourcemanager.databox.models.ValidateAddress&text=ValidateAddress\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databox.models.ValidateAddress.model()"
+  fullName: "com.azure.resourcemanager.databox.models.ValidateAddress.model()"
+  name: "model()"
+  nameWithType: "ValidateAddress.model()"
+  summary: "Get the model property: The customer friendly name of the combination of version and capacity of the device."
+  syntax: "public ModelName model()"
+  desc: "Get the model property: The customer friendly name of the combination of version and capacity of the device. This field is necessary only at the time of ordering the newer generation device i.e. AzureDataBox120 and AzureDataBox525 as of Feb/2025."
+  returns:
+    description: "the model value."
+    type: "<xref href=\"com.azure.resourcemanager.databox.models.ModelName?alt=com.azure.resourcemanager.databox.models.ModelName&text=ModelName\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.databox.models.ValidateAddress.shippingAddress()"
   fullName: "com.azure.resourcemanager.databox.models.ValidateAddress.shippingAddress()"
   name: "shippingAddress()"
@@ -99,14 +108,6 @@ methods:
   returns:
     description: "the transportPreferences value."
     type: "<xref href=\"com.azure.resourcemanager.databox.models.TransportPreferences?alt=com.azure.resourcemanager.databox.models.TransportPreferences&text=TransportPreferences\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.databox.models.ValidateAddress.validate()"
-  fullName: "com.azure.resourcemanager.databox.models.ValidateAddress.validate()"
-  name: "validate()"
-  nameWithType: "ValidateAddress.validate()"
-  summary: "Validates the instance."
-  overridden: "com.azure.resourcemanager.databox.models.ValidationInputRequest.validate()"
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.databox.models.ValidateAddress.validationType()"
   fullName: "com.azure.resourcemanager.databox.models.ValidateAddress.validationType()"
   name: "validationType()"
@@ -129,6 +130,20 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.databox.models.SkuName?alt=com.azure.resourcemanager.databox.models.SkuName&text=SkuName\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public ValidateAddress withDeviceType(SkuName deviceType)"
   desc: "Set the deviceType property: Device type to be used for the job."
+  returns:
+    description: "the ValidateAddress object itself."
+    type: "<xref href=\"com.azure.resourcemanager.databox.models.ValidateAddress?alt=com.azure.resourcemanager.databox.models.ValidateAddress&text=ValidateAddress\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.databox.models.ValidateAddress.withModel(com.azure.resourcemanager.databox.models.ModelName)"
+  fullName: "com.azure.resourcemanager.databox.models.ValidateAddress.withModel(ModelName model)"
+  name: "withModel(ModelName model)"
+  nameWithType: "ValidateAddress.withModel(ModelName model)"
+  summary: "Set the model property: The customer friendly name of the combination of version and capacity of the device."
+  parameters:
+  - description: "the model value to set."
+    name: "model"
+    type: "<xref href=\"com.azure.resourcemanager.databox.models.ModelName?alt=com.azure.resourcemanager.databox.models.ModelName&text=ModelName\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public ValidateAddress withModel(ModelName model)"
+  desc: "Set the model property: The customer friendly name of the combination of version and capacity of the device. This field is necessary only at the time of ordering the newer generation device i.e. AzureDataBox120 and AzureDataBox525 as of Feb/2025."
   returns:
     description: "the ValidateAddress object itself."
     type: "<xref href=\"com.azure.resourcemanager.databox.models.ValidateAddress?alt=com.azure.resourcemanager.databox.models.ValidateAddress&text=ValidateAddress\" data-throw-if-not-resolved=\"False\" />"
@@ -164,4 +179,4 @@ type: "class"
 desc: "The requirements to validate customer address where the device needs to be shipped."
 metadata: {}
 package: "com.azure.resourcemanager.databox.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-databox:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-databox:1.2.0

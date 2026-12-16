@@ -41,6 +41,41 @@ methods:
   returns:
     description: "the connection resource definition."
     type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.Connection?alt=com.azure.resourcemanager.datatransfer.models.Connection&text=Connection\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.datatransfer.models.Pipeline.approveTransferFlow(com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody)"
+  fullName: "com.azure.resourcemanager.datatransfer.models.Pipeline.approveTransferFlow(TransferFlowRequestBody body)"
+  name: "approveTransferFlow(TransferFlowRequestBody body)"
+  nameWithType: "Pipeline.approveTransferFlow(TransferFlowRequestBody body)"
+  summary: "Approves pending flow request(s) associated with the specified Pipeline."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The content of the action request."
+    name: "body"
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody&text=TransferFlowRequestBody\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract TransferFlowResponseBody approveTransferFlow(TransferFlowRequestBody body)"
+  desc: "Approves pending flow request(s) associated with the specified Pipeline."
+  returns:
+    description: "the resource response body to reference."
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowResponseBody?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowResponseBody&text=TransferFlowResponseBody\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.datatransfer.models.Pipeline.approveTransferFlow(com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.datatransfer.models.Pipeline.approveTransferFlow(TransferFlowRequestBody body, Context context)"
+  name: "approveTransferFlow(TransferFlowRequestBody body, Context context)"
+  nameWithType: "Pipeline.approveTransferFlow(TransferFlowRequestBody body, Context context)"
+  summary: "Approves pending flow request(s) associated with the specified Pipeline."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The content of the action request."
+    name: "body"
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody&text=TransferFlowRequestBody\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract TransferFlowResponseBody approveTransferFlow(TransferFlowRequestBody body, Context context)"
+  desc: "Approves pending flow request(s) associated with the specified Pipeline."
+  returns:
+    description: "the resource response body to reference."
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowResponseBody?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowResponseBody&text=TransferFlowResponseBody\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datatransfer.models.Pipeline.executeAction(com.azure.resourcemanager.datatransfer.models.Action)"
   fullName: "com.azure.resourcemanager.datatransfer.models.Pipeline.executeAction(Action action)"
   name: "executeAction(Action action)"
@@ -159,6 +194,37 @@ methods:
   returns:
     description: "the schemas list result along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.datatransfer.models.SchemasListResult?alt=com.azure.resourcemanager.datatransfer.models.SchemasListResult&text=SchemasListResult\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.datatransfer.models.Pipeline.listTransferFlows()"
+  fullName: "com.azure.resourcemanager.datatransfer.models.Pipeline.listTransferFlows()"
+  name: "listTransferFlows()"
+  nameWithType: "Pipeline.listTransferFlows()"
+  summary: "Lists the storage and messaging transfer flows that use the specified Pipeline, across all subscriptions and tenants that use it."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract PagedIterable<TransferFlowSummary> listTransferFlows()"
+  desc: "Lists the storage and messaging transfer flows that use the specified Pipeline, across all subscriptions and tenants that use it. This is the pipeline approver view; it differs from the subscription and resource group list operations, which only return the caller's own transfer flows. Results do not cross clouds; the remote side of each flow is referenced only through remoteTransferFlowResourceId."
+  returns:
+    description: "a page of transfer flow summaries associated with a pipeline as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowSummary?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowSummary&text=TransferFlowSummary\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.datatransfer.models.Pipeline.listTransferFlows(com.azure.resourcemanager.datatransfer.models.ListTransferFlowsByPipelineRequestBody,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.datatransfer.models.Pipeline.listTransferFlows(ListTransferFlowsByPipelineRequestBody body, Context context)"
+  name: "listTransferFlows(ListTransferFlowsByPipelineRequestBody body, Context context)"
+  nameWithType: "Pipeline.listTransferFlows(ListTransferFlowsByPipelineRequestBody body, Context context)"
+  summary: "Lists the storage and messaging transfer flows that use the specified Pipeline, across all subscriptions and tenants that use it."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "Filters used to select the flow resources to be retrieved."
+    name: "body"
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.ListTransferFlowsByPipelineRequestBody?alt=com.azure.resourcemanager.datatransfer.models.ListTransferFlowsByPipelineRequestBody&text=ListTransferFlowsByPipelineRequestBody\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract PagedIterable<TransferFlowSummary> listTransferFlows(ListTransferFlowsByPipelineRequestBody body, Context context)"
+  desc: "Lists the storage and messaging transfer flows that use the specified Pipeline, across all subscriptions and tenants that use it. This is the pipeline approver view; it differs from the subscription and resource group list operations, which only return the caller's own transfer flows. Results do not cross clouds; the remote side of each flow is referenced only through remoteTransferFlowResourceId."
+  returns:
+    description: "a page of transfer flow summaries associated with a pipeline as paginated response with\n <xref uid=\"com.azure.core.http.rest.PagedIterable\" data-throw-if-not-resolved=\"false\" data-raw-source=\"PagedIterable\"></xref>."
+    type: "<xref href=\"com.azure.core.http.rest.PagedIterable?alt=com.azure.core.http.rest.PagedIterable&text=PagedIterable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowSummary?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowSummary&text=TransferFlowSummary\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.datatransfer.models.Pipeline.listWithResponse(com.azure.resourcemanager.datatransfer.models.ConnectionIdList,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.datatransfer.models.Pipeline.listWithResponse(ConnectionIdList connections, Context context)"
   name: "listWithResponse(ConnectionIdList connections, Context context)"
@@ -301,6 +367,41 @@ methods:
   returns:
     description: "the connection resource definition."
     type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.Connection?alt=com.azure.resourcemanager.datatransfer.models.Connection&text=Connection\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.datatransfer.models.Pipeline.rejectTransferFlow(com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody)"
+  fullName: "com.azure.resourcemanager.datatransfer.models.Pipeline.rejectTransferFlow(TransferFlowRequestBody body)"
+  name: "rejectTransferFlow(TransferFlowRequestBody body)"
+  nameWithType: "Pipeline.rejectTransferFlow(TransferFlowRequestBody body)"
+  summary: "Rejects pending flow request(s) associated with the specified Pipeline."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The content of the action request."
+    name: "body"
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody&text=TransferFlowRequestBody\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract TransferFlowResponseBody rejectTransferFlow(TransferFlowRequestBody body)"
+  desc: "Rejects pending flow request(s) associated with the specified Pipeline."
+  returns:
+    description: "the resource response body to reference."
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowResponseBody?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowResponseBody&text=TransferFlowResponseBody\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.datatransfer.models.Pipeline.rejectTransferFlow(com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody,com.azure.core.util.Context)"
+  fullName: "com.azure.resourcemanager.datatransfer.models.Pipeline.rejectTransferFlow(TransferFlowRequestBody body, Context context)"
+  name: "rejectTransferFlow(TransferFlowRequestBody body, Context context)"
+  nameWithType: "Pipeline.rejectTransferFlow(TransferFlowRequestBody body, Context context)"
+  summary: "Rejects pending flow request(s) associated with the specified Pipeline."
+  modifiers:
+  - "abstract"
+  parameters:
+  - description: "The content of the action request."
+    name: "body"
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowRequestBody&text=TransferFlowRequestBody\" data-throw-if-not-resolved=\"False\" />"
+  - description: "The context to associate with this operation."
+    name: "context"
+    type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public abstract TransferFlowResponseBody rejectTransferFlow(TransferFlowRequestBody body, Context context)"
+  desc: "Rejects pending flow request(s) associated with the specified Pipeline."
+  returns:
+    description: "the resource response body to reference."
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.TransferFlowResponseBody?alt=com.azure.resourcemanager.datatransfer.models.TransferFlowResponseBody&text=TransferFlowResponseBody\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datatransfer.models.Pipeline.resourceGroupName()"
   fullName: "com.azure.resourcemanager.datatransfer.models.Pipeline.resourceGroupName()"
   name: "resourceGroupName()"
@@ -365,4 +466,4 @@ type: "interface"
 desc: "An immutable client-side representation of Pipeline."
 metadata: {}
 package: "com.azure.resourcemanager.datatransfer.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datatransfer:1.0.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-datatransfer:1.0.0-beta.2

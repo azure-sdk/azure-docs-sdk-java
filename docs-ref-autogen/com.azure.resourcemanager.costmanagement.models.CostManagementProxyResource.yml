@@ -6,15 +6,7 @@ nameWithType: "CostManagementProxyResource"
 summary: "The Resource model definition."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
-- "<xref href=\"com.azure.core.management.ProxyResource?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
-- classRef: "<xref href=\"com.azure.core.management.ProxyResource?alt=com.azure.core.management.ProxyResource&text=ProxyResource\" data-throw-if-not-resolved=\"False\" />"
-  methodsRef:
-  - "<xref href=\"com.azure.core.management.ProxyResource.fromJson(com.azure.json.JsonReader)?alt=com.azure.core.management.ProxyResource.fromJson&text=fromJson\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.core.management.ProxyResource.id()?alt=com.azure.core.management.ProxyResource.id&text=id\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.core.management.ProxyResource.name()?alt=com.azure.core.management.ProxyResource.name&text=name\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.core.management.ProxyResource.toJson(com.azure.json.JsonWriter)?alt=com.azure.core.management.ProxyResource.toJson&text=toJson\" data-throw-if-not-resolved=\"False\" />"
-  - "<xref href=\"com.azure.core.management.ProxyResource.type()?alt=com.azure.core.management.ProxyResource.type&text=type\" data-throw-if-not-resolved=\"False\" />"
 - classRef: "java.lang.<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html\">Object</a>"
   methodsRef:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#clone--\">clone</a>"
@@ -28,14 +20,16 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public class **CostManagementProxyResource**</br> extends <xref href=\"com.azure.core.management.ProxyResource?alt=com.azure.core.management.ProxyResource&text=ProxyResource\" data-throw-if-not-resolved=\"False\" />"
+syntax: "public class **CostManagementProxyResource**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource?alt=com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource&text=CostManagementProxyResource\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.CostManagementProxyResource()"
   fullName: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.CostManagementProxyResource()"
   name: "CostManagementProxyResource()"
   nameWithType: "CostManagementProxyResource.CostManagementProxyResource()"
   summary: "Creates an instance of Cost<wbr>Management<wbr>Proxy<wbr>Resource class."
-  syntax: "public CostManagementProxyResource()"
+  modifiers:
+  - "protected"
+  syntax: "protected CostManagementProxyResource()"
   desc: "Creates an instance of CostManagementProxyResource class."
 methods:
 - uid: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.etag()"
@@ -61,7 +55,7 @@ methods:
     type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public static CostManagementProxyResource fromJson(JsonReader jsonReader)"
   exceptions:
-  - description: "If the deserialized JSON object was missing any required properties."
+  - description: "If an error occurs while reading the CostManagementProxyResource."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
   desc: "Reads an instance of CostManagementProxyResource from the JsonReader."
   returns:
@@ -71,10 +65,9 @@ methods:
   fullName: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.id()"
   name: "id()"
   nameWithType: "CostManagementProxyResource.id()"
-  summary: "Get the id property: Fully qualified resource Id for the resource."
-  overridden: "com.azure.core.management.ProxyResource.id()"
+  summary: "Get the id property: Resource Id."
   syntax: "public String id()"
-  desc: "Get the id property: Fully qualified resource Id for the resource."
+  desc: "Get the id property: Resource Id."
   returns:
     description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -82,10 +75,9 @@ methods:
   fullName: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.name()"
   name: "name()"
   nameWithType: "CostManagementProxyResource.name()"
-  summary: "Get the name property: The name of the resource."
-  overridden: "com.azure.core.management.ProxyResource.name()"
+  summary: "Get the name property: Resource name."
   syntax: "public String name()"
-  desc: "Get the name property: The name of the resource."
+  desc: "Get the name property: Resource name."
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -93,7 +85,6 @@ methods:
   fullName: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
   nameWithType: "CostManagementProxyResource.toJson(JsonWriter jsonWriter)"
-  overridden: "com.azure.core.management.ProxyResource.toJson(com.azure.json.JsonWriter)"
   parameters:
   - name: "jsonWriter"
     type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
@@ -106,36 +97,16 @@ methods:
   fullName: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.type()"
   name: "type()"
   nameWithType: "CostManagementProxyResource.type()"
-  summary: "Get the type property: The type of the resource."
-  overridden: "com.azure.core.management.ProxyResource.type()"
+  summary: "Get the type property: Resource type."
   syntax: "public String type()"
-  desc: "Get the type property: The type of the resource."
+  desc: "Get the type property: Resource type."
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.validate()"
-  fullName: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.validate()"
-  name: "validate()"
-  nameWithType: "CostManagementProxyResource.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
-- uid: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.withEtag(java.lang.String)"
-  fullName: "com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource.withEtag(String etag)"
-  name: "withEtag(String etag)"
-  nameWithType: "CostManagementProxyResource.withEtag(String etag)"
-  summary: "Set the etag property: e<wbr>Tag of the resource."
-  parameters:
-  - description: "the etag value to set."
-    name: "etag"
-    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  syntax: "public CostManagementProxyResource withEtag(String etag)"
-  desc: "Set the etag property: eTag of the resource. To handle concurrent update scenario, this field will be used to determine whether the user is updating the latest version or not."
-  returns:
-    description: "the CostManagementProxyResource object itself."
-    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource?alt=com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource&text=CostManagementProxyResource\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The Resource model definition."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource?alt=com.azure.resourcemanager.costmanagement.models.CostManagementProxyResource&text=CostManagementProxyResource\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.costmanagement.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.1.0

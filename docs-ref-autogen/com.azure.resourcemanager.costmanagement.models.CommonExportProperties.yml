@@ -6,6 +6,30 @@ nameWithType: "CommonExportProperties"
 summary: "An immutable client-side representation of Common<wbr>Export<wbr>Properties."
 syntax: "public interface **CommonExportProperties**"
 methods:
+- uid: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.compressionMode()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.compressionMode()"
+  name: "compressionMode()"
+  nameWithType: "CommonExportProperties.compressionMode()"
+  summary: "Gets the compression<wbr>Mode property: Allow customers to select compress data for exports."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract CompressionModeType compressionMode()"
+  desc: "Gets the compressionMode property: Allow customers to select compress data for exports. This setting will enable destination file compression scheme at runtime. By default set to None. Gzip is for csv and snappy for parquet."
+  returns:
+    description: "the compressionMode value."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.CompressionModeType?alt=com.azure.resourcemanager.costmanagement.models.CompressionModeType&text=CompressionModeType\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.dataOverwriteBehavior()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.dataOverwriteBehavior()"
+  name: "dataOverwriteBehavior()"
+  nameWithType: "CommonExportProperties.dataOverwriteBehavior()"
+  summary: "Gets the data<wbr>Overwrite<wbr>Behavior property: Allow customers to select overwrite data(Overwrite<wbr>Previous<wbr>Report) for exports."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract DataOverwriteBehaviorType dataOverwriteBehavior()"
+  desc: "Gets the dataOverwriteBehavior property: Allow customers to select overwrite data(OverwritePreviousReport) for exports. This setting will enable overwrite data for the same month in customer storage account. By default set to CreateNewReport."
+  returns:
+    description: "the dataOverwriteBehavior value."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.DataOverwriteBehaviorType?alt=com.azure.resourcemanager.costmanagement.models.DataOverwriteBehaviorType&text=DataOverwriteBehaviorType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.definition()"
   fullName: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.definition()"
   name: "definition()"
@@ -30,6 +54,18 @@ methods:
   returns:
     description: "the deliveryInfo value."
     type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportDeliveryInfo?alt=com.azure.resourcemanager.costmanagement.models.ExportDeliveryInfo&text=ExportDeliveryInfo\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.exportDescription()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.exportDescription()"
+  name: "exportDescription()"
+  nameWithType: "CommonExportProperties.exportDescription()"
+  summary: "Gets the export<wbr>Description property: The export description set by customer at time of export creation/update."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String exportDescription()"
+  desc: "Gets the exportDescription property: The export description set by customer at time of export creation/update."
+  returns:
+    description: "the exportDescription value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.format()"
   fullName: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.format()"
   name: "format()"
@@ -38,7 +74,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract FormatType format()"
-  desc: "Gets the format property: The format of the export being delivered. Currently only 'Csv' is supported."
+  desc: "Gets the format property: The format of the export being delivered."
   returns:
     description: "the format value."
     type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.FormatType?alt=com.azure.resourcemanager.costmanagement.models.FormatType&text=FormatType\" data-throw-if-not-resolved=\"False\" />"
@@ -74,7 +110,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract Boolean partitionData()"
-  desc: "Gets the partitionData property: If set to true, exported data will be partitioned by size and placed in a blob directory together with a manifest file. Note: this option is currently available only for Microsoft Customer Agreement commerce scopes."
+  desc: "Gets the partitionData property: If set to true, exported data will be partitioned by size and placed in a blob directory together with a manifest file."
   returns:
     description: "the partitionData value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
@@ -90,8 +126,20 @@ methods:
   returns:
     description: "the runHistory value."
     type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportExecutionListResult?alt=com.azure.resourcemanager.costmanagement.models.ExportExecutionListResult&text=ExportExecutionListResult\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.systemSuspensionContext()"
+  fullName: "com.azure.resourcemanager.costmanagement.models.CommonExportProperties.systemSuspensionContext()"
+  name: "systemSuspensionContext()"
+  nameWithType: "CommonExportProperties.systemSuspensionContext()"
+  summary: "Gets the system<wbr>Suspension<wbr>Context property: The export suspension reason if export is in System<wbr>Suspended state."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract ExportSuspensionContext systemSuspensionContext()"
+  desc: "Gets the systemSuspensionContext property: The export suspension reason if export is in SystemSuspended state. This is not populated currently."
+  returns:
+    description: "the systemSuspensionContext value."
+    type: "<xref href=\"com.azure.resourcemanager.costmanagement.models.ExportSuspensionContext?alt=com.azure.resourcemanager.costmanagement.models.ExportSuspensionContext&text=ExportSuspensionContext\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "An immutable client-side representation of CommonExportProperties."
 metadata: {}
 package: "com.azure.resourcemanager.costmanagement.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-costmanagement:1.1.0

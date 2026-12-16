@@ -6,6 +6,18 @@ nameWithType: "Namespace"
 summary: "An immutable client-side representation of Namespace."
 syntax: "public interface **Namespace**"
 methods:
+- uid: "com.azure.resourcemanager.eventgrid.models.Namespace.autoScaleConfiguration()"
+  fullName: "com.azure.resourcemanager.eventgrid.models.Namespace.autoScaleConfiguration()"
+  name: "autoScaleConfiguration()"
+  nameWithType: "Namespace.autoScaleConfiguration()"
+  summary: "Gets the auto<wbr>Scale<wbr>Configuration property: Auto-scale configuration for the namespace resource."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract AutoScaleConfiguration autoScaleConfiguration()"
+  desc: "Gets the autoScaleConfiguration property: Auto-scale configuration for the namespace resource."
+  returns:
+    description: "the autoScaleConfiguration value."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.AutoScaleConfiguration?alt=com.azure.resourcemanager.eventgrid.models.AutoScaleConfiguration&text=AutoScaleConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.Namespace.id()"
   fullName: "com.azure.resourcemanager.eventgrid.models.Namespace.id()"
   name: "id()"
@@ -54,6 +66,18 @@ methods:
   returns:
     description: "the inner object."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.NamespaceInner?alt=com.azure.resourcemanager.eventgrid.fluent.models.NamespaceInner&text=NamespaceInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.eventgrid.models.Namespace.ipAddressType()"
+  fullName: "com.azure.resourcemanager.eventgrid.models.Namespace.ipAddressType()"
+  name: "ipAddressType()"
+  nameWithType: "Namespace.ipAddressType()"
+  summary: "Gets the ip<wbr>Address<wbr>Type property: IP address type for the namespace resource."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract IpAddressType ipAddressType()"
+  desc: "Gets the ipAddressType property: IP address type for the namespace resource."
+  returns:
+    description: "the ipAddressType value."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.IpAddressType?alt=com.azure.resourcemanager.eventgrid.models.IpAddressType&text=IpAddressType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.Namespace.isZoneRedundant()"
   fullName: "com.azure.resourcemanager.eventgrid.models.Namespace.isZoneRedundant()"
   name: "isZoneRedundant()"
@@ -114,7 +138,7 @@ methods:
   modifiers:
   - "abstract"
   syntax: "public abstract TlsVersion minimumTlsVersionAllowed()"
-  desc: "Gets the minimumTlsVersionAllowed property: Minimum TLS version of the publisher allowed to publish to this namespace. Only TLS version 1.2 is supported."
+  desc: "Gets the minimumTlsVersionAllowed property: Minimum TLS version of the publisher allowed to publish to this namespace. The TlsVersion values are shared with topics and domains; for namespaces, only TLS version 1.2 is currently supported."
   returns:
     description: "the minimumTlsVersionAllowed value."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.TlsVersion?alt=com.azure.resourcemanager.eventgrid.models.TlsVersion&text=TlsVersion\" data-throw-if-not-resolved=\"False\" />"
@@ -281,11 +305,11 @@ methods:
   fullName: "com.azure.resourcemanager.eventgrid.models.Namespace.systemData()"
   name: "systemData()"
   nameWithType: "Namespace.systemData()"
-  summary: "Gets the system<wbr>Data property: The system metadata relating to the Event Grid resource."
+  summary: "Gets the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
   modifiers:
   - "abstract"
   syntax: "public abstract SystemData systemData()"
-  desc: "Gets the systemData property: The system metadata relating to the Event Grid resource."
+  desc: "Gets the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
   returns:
     description: "the systemData value."
     type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
@@ -381,4 +405,4 @@ type: "interface"
 desc: "An immutable client-side representation of Namespace."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2

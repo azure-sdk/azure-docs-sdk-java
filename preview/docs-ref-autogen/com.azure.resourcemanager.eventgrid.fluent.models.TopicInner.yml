@@ -65,6 +65,16 @@ methods:
   returns:
     description: "the disableLocalAuth value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
+- uid: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.encryption()"
+  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.encryption()"
+  name: "encryption()"
+  nameWithType: "TopicInner.encryption()"
+  summary: "Get the encryption property: Key encryption configuration properties of the topic resource."
+  syntax: "public KeyEncryption encryption()"
+  desc: "Get the encryption property: Key encryption configuration properties of the topic resource. This is an optional property. When not specified, no key encryption is used."
+  returns:
+    description: "the encryption value."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.KeyEncryption?alt=com.azure.resourcemanager.eventgrid.models.KeyEncryption&text=KeyEncryption\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.endpoint()"
   fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.endpoint()"
   name: "endpoint()"
@@ -206,6 +216,16 @@ methods:
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.platformCapabilities()"
+  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.platformCapabilities()"
+  name: "platformCapabilities()"
+  nameWithType: "TopicInner.platformCapabilities()"
+  summary: "Get the platform<wbr>Capabilities property: Represents the platform capabilities of the resource, including Azure Confidential Compute related properties."
+  syntax: "public PlatformCapabilities platformCapabilities()"
+  desc: "Get the platformCapabilities property: Represents the platform capabilities of the resource, including Azure Confidential Compute related properties."
+  returns:
+    description: "the platformCapabilities value."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.PlatformCapabilities?alt=com.azure.resourcemanager.eventgrid.models.PlatformCapabilities&text=PlatformCapabilities\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.privateEndpointConnections()"
   fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.privateEndpointConnections()"
   name: "privateEndpointConnections()"
@@ -250,9 +270,9 @@ methods:
   fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.systemData()"
   name: "systemData()"
   nameWithType: "TopicInner.systemData()"
-  summary: "Get the system<wbr>Data property: The system metadata relating to the Event Grid resource."
+  summary: "Get the system<wbr>Data property: Azure Resource Manager metadata containing created<wbr>By and modified<wbr>By information."
   syntax: "public SystemData systemData()"
-  desc: "Get the systemData property: The system metadata relating to the Event Grid resource."
+  desc: "Get the systemData property: Azure Resource Manager metadata containing createdBy and modifiedBy information."
   returns:
     description: "the systemData value."
     type: "<xref href=\"com.azure.core.management.SystemData?alt=com.azure.core.management.SystemData&text=SystemData\" data-throw-if-not-resolved=\"False\" />"
@@ -280,13 +300,6 @@ methods:
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.validate()"
-  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.validate()"
-  name: "validate()"
-  nameWithType: "TopicInner.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.withDataResidencyBoundary(com.azure.resourcemanager.eventgrid.models.DataResidencyBoundary)"
   fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.withDataResidencyBoundary(DataResidencyBoundary dataResidencyBoundary)"
   name: "withDataResidencyBoundary(DataResidencyBoundary dataResidencyBoundary)"
@@ -312,6 +325,20 @@ methods:
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Boolean.html\">Boolean</a>"
   syntax: "public TopicInner withDisableLocalAuth(Boolean disableLocalAuth)"
   desc: "Set the disableLocalAuth property: This boolean is used to enable or disable local auth. Default value is false. When the property is set to true, only Microsoft Entra ID token will be used to authenticate if user is allowed to publish to the topic."
+  returns:
+    description: "the TopicInner object itself."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.TopicInner?alt=com.azure.resourcemanager.eventgrid.fluent.models.TopicInner&text=TopicInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.withEncryption(com.azure.resourcemanager.eventgrid.models.KeyEncryption)"
+  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.withEncryption(KeyEncryption encryption)"
+  name: "withEncryption(KeyEncryption encryption)"
+  nameWithType: "TopicInner.withEncryption(KeyEncryption encryption)"
+  summary: "Set the encryption property: Key encryption configuration properties of the topic resource."
+  parameters:
+  - description: "the encryption value to set."
+    name: "encryption"
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.KeyEncryption?alt=com.azure.resourcemanager.eventgrid.models.KeyEncryption&text=KeyEncryption\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public TopicInner withEncryption(KeyEncryption encryption)"
+  desc: "Set the encryption property: Key encryption configuration properties of the topic resource. This is an optional property. When not specified, no key encryption is used."
   returns:
     description: "the TopicInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.TopicInner?alt=com.azure.resourcemanager.eventgrid.fluent.models.TopicInner&text=TopicInner\" data-throw-if-not-resolved=\"False\" />"
@@ -438,6 +465,20 @@ methods:
   returns:
     description: "the TopicInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.TopicInner?alt=com.azure.resourcemanager.eventgrid.fluent.models.TopicInner&text=TopicInner\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.withPlatformCapabilities(com.azure.resourcemanager.eventgrid.models.PlatformCapabilities)"
+  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.withPlatformCapabilities(PlatformCapabilities platformCapabilities)"
+  name: "withPlatformCapabilities(PlatformCapabilities platformCapabilities)"
+  nameWithType: "TopicInner.withPlatformCapabilities(PlatformCapabilities platformCapabilities)"
+  summary: "Set the platform<wbr>Capabilities property: Represents the platform capabilities of the resource, including Azure Confidential Compute related properties."
+  parameters:
+  - description: "the platformCapabilities value to set."
+    name: "platformCapabilities"
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.PlatformCapabilities?alt=com.azure.resourcemanager.eventgrid.models.PlatformCapabilities&text=PlatformCapabilities\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public TopicInner withPlatformCapabilities(PlatformCapabilities platformCapabilities)"
+  desc: "Set the platformCapabilities property: Represents the platform capabilities of the resource, including Azure Confidential Compute related properties."
+  returns:
+    description: "the TopicInner object itself."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.TopicInner?alt=com.azure.resourcemanager.eventgrid.fluent.models.TopicInner&text=TopicInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.withPublicNetworkAccess(com.azure.resourcemanager.eventgrid.models.PublicNetworkAccess)"
   fullName: "com.azure.resourcemanager.eventgrid.fluent.models.TopicInner.withPublicNetworkAccess(PublicNetworkAccess publicNetworkAccess)"
   name: "withPublicNetworkAccess(PublicNetworkAccess publicNetworkAccess)"
@@ -481,4 +522,4 @@ type: "class"
 desc: "EventGrid Topic."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2

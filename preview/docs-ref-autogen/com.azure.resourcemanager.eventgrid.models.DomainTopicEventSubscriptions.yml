@@ -14,7 +14,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -23,7 +23,7 @@ methods:
   - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be created. Event subscription names must be\n between 3 and 64 characters in length and use alphanumeric letters only."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Event subscription properties containing the destination and filter information."
@@ -42,7 +42,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -51,7 +51,7 @@ methods:
   - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be created. Event subscription names must be\n between 3 and 64 characters in length and use alphanumeric letters only."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Event subscription properties containing the destination and filter information."
@@ -73,7 +73,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -82,7 +82,7 @@ methods:
   - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be deleted."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract void delete(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName)"
@@ -95,7 +95,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -104,7 +104,7 @@ methods:
   - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be deleted."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -120,7 +120,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -135,7 +135,7 @@ methods:
   syntax: "public abstract EventSubscription get(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName)"
   desc: "Get a nested event subscription for domain topic. Get properties of a nested event subscription for a domain topic."
   returns:
-    description: "properties of a nested event subscription for a domain topic."
+    description: "a nested event subscription for domain topic.\n \n Get properties of a nested event subscription for a domain topic."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscription?alt=com.azure.resourcemanager.eventgrid.models.EventSubscription&text=EventSubscription\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getDeliveryAttributes(java.lang.String,java.lang.String,java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getDeliveryAttributes(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName)"
@@ -145,7 +145,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -154,13 +154,13 @@ methods:
   - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract DeliveryAttributeListResult getDeliveryAttributes(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName)"
   desc: "Get delivery attributes for an event subscription for domain topic. Get all delivery attributes for an event subscription for domain topic."
   returns:
-    description: "all delivery attributes for an event subscription for domain topic."
+    description: "delivery attributes for an event subscription for domain topic.\n \n Get all delivery attributes for an event subscription for domain topic."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult?alt=com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult&text=DeliveryAttributeListResult\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getDeliveryAttributesWithResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getDeliveryAttributesWithResponse(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName, Context context)"
@@ -170,7 +170,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -179,7 +179,7 @@ methods:
   - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -188,7 +188,7 @@ methods:
   syntax: "public abstract Response<DeliveryAttributeListResult> getDeliveryAttributesWithResponse(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName, Context context)"
   desc: "Get delivery attributes for an event subscription for domain topic. Get all delivery attributes for an event subscription for domain topic."
   returns:
-    description: "all delivery attributes for an event subscription for domain topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "delivery attributes for an event subscription for domain topic.\n \n Get all delivery attributes for an event subscription for domain topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult?alt=com.azure.resourcemanager.eventgrid.models.DeliveryAttributeListResult&text=DeliveryAttributeListResult\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getFullUrl(java.lang.String,java.lang.String,java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getFullUrl(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName)"
@@ -198,7 +198,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -207,13 +207,13 @@ methods:
   - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public abstract EventSubscriptionFullUrl getFullUrl(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName)"
   desc: "Get full URL of a nested event subscription for domain topic. Get the full endpoint URL for a nested event subscription for domain topic."
   returns:
-    description: "the full endpoint URL for a nested event subscription for domain topic."
+    description: "full URL of a nested event subscription for domain topic.\n \n Get the full endpoint URL for a nested event subscription for domain topic."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscriptionFullUrl?alt=com.azure.resourcemanager.eventgrid.models.EventSubscriptionFullUrl&text=EventSubscriptionFullUrl\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getFullUrlWithResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getFullUrlWithResponse(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName, Context context)"
@@ -223,7 +223,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -232,7 +232,7 @@ methods:
   - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "The context to associate with this operation."
@@ -241,7 +241,7 @@ methods:
   syntax: "public abstract Response<EventSubscriptionFullUrl> getFullUrlWithResponse(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName, Context context)"
   desc: "Get full URL of a nested event subscription for domain topic. Get the full endpoint URL for a nested event subscription for domain topic."
   returns:
-    description: "the full endpoint URL for a nested event subscription for domain topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "full URL of a nested event subscription for domain topic.\n \n Get the full endpoint URL for a nested event subscription for domain topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscriptionFullUrl?alt=com.azure.resourcemanager.eventgrid.models.EventSubscriptionFullUrl&text=EventSubscriptionFullUrl\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getWithResponse(java.lang.String,java.lang.String,java.lang.String,java.lang.String,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.getWithResponse(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName, Context context)"
@@ -251,7 +251,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -269,7 +269,7 @@ methods:
   syntax: "public abstract Response<EventSubscription> getWithResponse(String resourceGroupName, String domainName, String topicName, String eventSubscriptionName, Context context)"
   desc: "Get a nested event subscription for domain topic. Get properties of a nested event subscription for a domain topic."
   returns:
-    description: "properties of a nested event subscription for a domain topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
+    description: "a nested event subscription for domain topic.\n \n Get properties of a nested event subscription for a domain topic along with <xref uid=\"com.azure.core.http.rest.Response\" data-throw-if-not-resolved=\"false\" data-raw-source=\"Response\"></xref>."
     type: "<xref href=\"com.azure.core.http.rest.Response?alt=com.azure.core.http.rest.Response&text=Response\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.EventSubscription?alt=com.azure.resourcemanager.eventgrid.models.EventSubscription&text=EventSubscription\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.list(java.lang.String,java.lang.String,java.lang.String)"
   fullName: "com.azure.resourcemanager.eventgrid.models.DomainTopicEventSubscriptions.list(String resourceGroupName, String domainName, String topicName)"
@@ -279,7 +279,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -301,7 +301,7 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Name of the top level domain."
@@ -332,16 +332,16 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the domain."
+  - description: "Name of the top level domain."
     name: "domainName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the topic."
+  - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be updated."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Updated event subscription information."
@@ -360,16 +360,16 @@ methods:
   modifiers:
   - "abstract"
   parameters:
-  - description: "The name of the resource group within the user's subscription."
+  - description: "The name of the resource group. The name is case insensitive."
     name: "resourceGroupName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the domain."
+  - description: "Name of the top level domain."
     name: "domainName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the topic."
+  - description: "Name of the domain topic."
     name: "topicName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-  - description: "Name of the event subscription to be updated."
+  - description: "Name of the event subscription to be found."
     name: "eventSubscriptionName"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   - description: "Updated event subscription information."
@@ -387,4 +387,4 @@ type: "interface"
 desc: "Resource collection API of DomainTopicEventSubscriptions."
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2

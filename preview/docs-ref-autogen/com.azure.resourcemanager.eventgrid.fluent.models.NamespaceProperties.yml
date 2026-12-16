@@ -30,6 +30,16 @@ constructors:
   syntax: "public NamespaceProperties()"
   desc: "Creates an instance of NamespaceProperties class."
 methods:
+- uid: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.autoScaleConfiguration()"
+  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.autoScaleConfiguration()"
+  name: "autoScaleConfiguration()"
+  nameWithType: "NamespaceProperties.autoScaleConfiguration()"
+  summary: "Get the auto<wbr>Scale<wbr>Configuration property: Auto-scale configuration for the namespace resource."
+  syntax: "public AutoScaleConfiguration autoScaleConfiguration()"
+  desc: "Get the autoScaleConfiguration property: Auto-scale configuration for the namespace resource."
+  returns:
+    description: "the autoScaleConfiguration value."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.AutoScaleConfiguration?alt=com.azure.resourcemanager.eventgrid.models.AutoScaleConfiguration&text=AutoScaleConfiguration\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -59,6 +69,16 @@ methods:
   returns:
     description: "the inboundIpRules value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.InboundIpRule?alt=com.azure.resourcemanager.eventgrid.models.InboundIpRule&text=InboundIpRule\" data-throw-if-not-resolved=\"False\" />&gt;"
+- uid: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.ipAddressType()"
+  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.ipAddressType()"
+  name: "ipAddressType()"
+  nameWithType: "NamespaceProperties.ipAddressType()"
+  summary: "Get the ip<wbr>Address<wbr>Type property: IP address type for the namespace resource."
+  syntax: "public IpAddressType ipAddressType()"
+  desc: "Get the ipAddressType property: IP address type for the namespace resource."
+  returns:
+    description: "the ipAddressType value."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.IpAddressType?alt=com.azure.resourcemanager.eventgrid.models.IpAddressType&text=IpAddressType\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.isZoneRedundant()"
   fullName: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.isZoneRedundant()"
   name: "isZoneRedundant()"
@@ -75,7 +95,7 @@ methods:
   nameWithType: "NamespaceProperties.minimumTlsVersionAllowed()"
   summary: "Get the minimum<wbr>Tls<wbr>Version<wbr>Allowed property: Minimum TLS version of the publisher allowed to publish to this namespace."
   syntax: "public TlsVersion minimumTlsVersionAllowed()"
-  desc: "Get the minimumTlsVersionAllowed property: Minimum TLS version of the publisher allowed to publish to this namespace. Only TLS version 1.2 is supported."
+  desc: "Get the minimumTlsVersionAllowed property: Minimum TLS version of the publisher allowed to publish to this namespace. The TlsVersion values are shared with topics and domains; for namespaces, only TLS version 1.2 is currently supported."
   returns:
     description: "the minimumTlsVersionAllowed value."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.TlsVersion?alt=com.azure.resourcemanager.eventgrid.models.TlsVersion&text=TlsVersion\" data-throw-if-not-resolved=\"False\" />"
@@ -141,13 +161,20 @@ methods:
   returns:
     description: "the topicSpacesConfiguration value."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.TopicSpacesConfiguration?alt=com.azure.resourcemanager.eventgrid.models.TopicSpacesConfiguration&text=TopicSpacesConfiguration\" data-throw-if-not-resolved=\"False\" />"
-- uid: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.validate()"
-  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.validate()"
-  name: "validate()"
-  nameWithType: "NamespaceProperties.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.withAutoScaleConfiguration(com.azure.resourcemanager.eventgrid.models.AutoScaleConfiguration)"
+  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.withAutoScaleConfiguration(AutoScaleConfiguration autoScaleConfiguration)"
+  name: "withAutoScaleConfiguration(AutoScaleConfiguration autoScaleConfiguration)"
+  nameWithType: "NamespaceProperties.withAutoScaleConfiguration(AutoScaleConfiguration autoScaleConfiguration)"
+  summary: "Set the auto<wbr>Scale<wbr>Configuration property: Auto-scale configuration for the namespace resource."
+  parameters:
+  - description: "the autoScaleConfiguration value to set."
+    name: "autoScaleConfiguration"
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.AutoScaleConfiguration?alt=com.azure.resourcemanager.eventgrid.models.AutoScaleConfiguration&text=AutoScaleConfiguration\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public NamespaceProperties withAutoScaleConfiguration(AutoScaleConfiguration autoScaleConfiguration)"
+  desc: "Set the autoScaleConfiguration property: Auto-scale configuration for the namespace resource."
+  returns:
+    description: "the NamespaceProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties?alt=com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties&text=NamespaceProperties\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.withInboundIpRules(java.util.List<com.azure.resourcemanager.eventgrid.models.InboundIpRule>)"
   fullName: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.withInboundIpRules(List<InboundIpRule> inboundIpRules)"
   name: "withInboundIpRules(List<InboundIpRule> inboundIpRules)"
@@ -159,6 +186,20 @@ methods:
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.eventgrid.models.InboundIpRule?alt=com.azure.resourcemanager.eventgrid.models.InboundIpRule&text=InboundIpRule\" data-throw-if-not-resolved=\"False\" />&gt;"
   syntax: "public NamespaceProperties withInboundIpRules(List<InboundIpRule> inboundIpRules)"
   desc: "Set the inboundIpRules property: This can be used to restrict traffic from specific IPs instead of all IPs. Note: These are considered only if PublicNetworkAccess is enabled."
+  returns:
+    description: "the NamespaceProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties?alt=com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties&text=NamespaceProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.withIpAddressType(com.azure.resourcemanager.eventgrid.models.IpAddressType)"
+  fullName: "com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties.withIpAddressType(IpAddressType ipAddressType)"
+  name: "withIpAddressType(IpAddressType ipAddressType)"
+  nameWithType: "NamespaceProperties.withIpAddressType(IpAddressType ipAddressType)"
+  summary: "Set the ip<wbr>Address<wbr>Type property: IP address type for the namespace resource."
+  parameters:
+  - description: "the ipAddressType value to set."
+    name: "ipAddressType"
+    type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.IpAddressType?alt=com.azure.resourcemanager.eventgrid.models.IpAddressType&text=IpAddressType\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public NamespaceProperties withIpAddressType(IpAddressType ipAddressType)"
+  desc: "Set the ipAddressType property: IP address type for the namespace resource."
   returns:
     description: "the NamespaceProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties?alt=com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties&text=NamespaceProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -186,7 +227,7 @@ methods:
     name: "minimumTlsVersionAllowed"
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.models.TlsVersion?alt=com.azure.resourcemanager.eventgrid.models.TlsVersion&text=TlsVersion\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public NamespaceProperties withMinimumTlsVersionAllowed(TlsVersion minimumTlsVersionAllowed)"
-  desc: "Set the minimumTlsVersionAllowed property: Minimum TLS version of the publisher allowed to publish to this namespace. Only TLS version 1.2 is supported."
+  desc: "Set the minimumTlsVersionAllowed property: Minimum TLS version of the publisher allowed to publish to this namespace. The TlsVersion values are shared with topics and domains; for namespaces, only TLS version 1.2 is currently supported."
   returns:
     description: "the NamespaceProperties object itself."
     type: "<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties?alt=com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties&text=NamespaceProperties\" data-throw-if-not-resolved=\"False\" />"
@@ -252,4 +293,4 @@ implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties?alt=com.azure.resourcemanager.eventgrid.fluent.models.NamespaceProperties&text=NamespaceProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.eventgrid.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-eventgrid:1.3.0-beta.2
