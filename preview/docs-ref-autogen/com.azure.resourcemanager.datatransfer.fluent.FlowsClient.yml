@@ -532,11 +532,11 @@ methods:
   - description: "Flow body."
     name: "flow"
     type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.FlowsPatch?alt=com.azure.resourcemanager.datatransfer.models.FlowsPatch&text=FlowsPatch\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract SyncPoller<PollResult<Void>,Void> beginUpdate(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow)"
+  syntax: "public abstract SyncPoller<PollResult<FlowInner>,FlowInner> beginUpdate(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow)"
   desc: "Updates the flow resource."
   returns:
     description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of the flow resource definition."
-    type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
+    type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.FlowInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.FlowInner&text=FlowInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.FlowInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.FlowInner&text=FlowInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.datatransfer.fluent.FlowsClient.beginUpdate(java.lang.String,java.lang.String,java.lang.String,com.azure.resourcemanager.datatransfer.models.FlowsPatch,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.datatransfer.fluent.FlowsClient.beginUpdate(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow, Context context)"
   name: "beginUpdate(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow, Context context)"
@@ -560,11 +560,11 @@ methods:
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract SyncPoller<PollResult<Void>,Void> beginUpdate(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow, Context context)"
+  syntax: "public abstract SyncPoller<PollResult<FlowInner>,FlowInner> beginUpdate(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow, Context context)"
   desc: "Updates the flow resource."
   returns:
     description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of the flow resource definition."
-    type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
+    type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.FlowInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.FlowInner&text=FlowInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.FlowInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.FlowInner&text=FlowInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.datatransfer.fluent.FlowsClient.createOrUpdate(java.lang.String,java.lang.String,java.lang.String,com.azure.resourcemanager.datatransfer.fluent.models.FlowInner)"
   fullName: "com.azure.resourcemanager.datatransfer.fluent.FlowsClient.createOrUpdate(String resourceGroupName, String connectionName, String flowName, FlowInner flow)"
   name: "createOrUpdate(String resourceGroupName, String connectionName, String flowName, FlowInner flow)"
@@ -1361,8 +1361,11 @@ methods:
   - description: "Flow body."
     name: "flow"
     type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.FlowsPatch?alt=com.azure.resourcemanager.datatransfer.models.FlowsPatch&text=FlowsPatch\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract void update(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow)"
+  syntax: "public abstract FlowInner update(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow)"
   desc: "Updates the flow resource."
+  returns:
+    description: "the flow resource definition."
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.FlowInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.FlowInner&text=FlowInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datatransfer.fluent.FlowsClient.update(java.lang.String,java.lang.String,java.lang.String,com.azure.resourcemanager.datatransfer.models.FlowsPatch,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.datatransfer.fluent.FlowsClient.update(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow, Context context)"
   name: "update(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow, Context context)"
@@ -1386,10 +1389,13 @@ methods:
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract void update(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow, Context context)"
+  syntax: "public abstract FlowInner update(String resourceGroupName, String connectionName, String flowName, FlowsPatch flow, Context context)"
   desc: "Updates the flow resource."
+  returns:
+    description: "the flow resource definition."
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.FlowInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.FlowInner&text=FlowInner\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "An instance of this class provides access to all the operations defined in FlowsClient."
 metadata: {}
 package: "com.azure.resourcemanager.datatransfer.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datatransfer:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-datatransfer:1.0.0-beta.3

@@ -440,11 +440,11 @@ methods:
   - description: "The request body containing the updated Pipeline properties."
     name: "pipeline"
     type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.PipelinesPatch?alt=com.azure.resourcemanager.datatransfer.models.PipelinesPatch&text=PipelinesPatch\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract SyncPoller<PollResult<Void>,Void> beginUpdate(String resourceGroupName, String pipelineName, PipelinesPatch pipeline)"
+  syntax: "public abstract SyncPoller<PollResult<PipelineInner>,PipelineInner> beginUpdate(String resourceGroupName, String pipelineName, PipelinesPatch pipeline)"
   desc: "Applies partial updates to an existing Pipeline resource. This operation supports patch semantics and returns the updated Pipeline."
   returns:
     description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of the pipeline resource definition."
-    type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
+    type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner&text=PipelineInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner&text=PipelineInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.datatransfer.fluent.PipelinesClient.beginUpdate(java.lang.String,java.lang.String,com.azure.resourcemanager.datatransfer.models.PipelinesPatch,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.datatransfer.fluent.PipelinesClient.beginUpdate(String resourceGroupName, String pipelineName, PipelinesPatch pipeline, Context context)"
   name: "beginUpdate(String resourceGroupName, String pipelineName, PipelinesPatch pipeline, Context context)"
@@ -465,11 +465,11 @@ methods:
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract SyncPoller<PollResult<Void>,Void> beginUpdate(String resourceGroupName, String pipelineName, PipelinesPatch pipeline, Context context)"
+  syntax: "public abstract SyncPoller<PollResult<PipelineInner>,PipelineInner> beginUpdate(String resourceGroupName, String pipelineName, PipelinesPatch pipeline, Context context)"
   desc: "Applies partial updates to an existing Pipeline resource. This operation supports patch semantics and returns the updated Pipeline."
   returns:
     description: "the <xref uid=\"com.azure.core.util.polling.SyncPoller\" data-throw-if-not-resolved=\"false\" data-raw-source=\"SyncPoller\"></xref> for polling of the pipeline resource definition."
-    type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;,<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Void.html\">Void</a>&gt;"
+    type: "<xref href=\"com.azure.core.util.polling.SyncPoller?alt=com.azure.core.util.polling.SyncPoller&text=SyncPoller\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.core.management.polling.PollResult?alt=com.azure.core.management.polling.PollResult&text=PollResult\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner&text=PipelineInner\" data-throw-if-not-resolved=\"False\" />&gt;,<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner&text=PipelineInner\" data-throw-if-not-resolved=\"False\" />&gt;"
 - uid: "com.azure.resourcemanager.datatransfer.fluent.PipelinesClient.createOrUpdate(java.lang.String,java.lang.String,com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner)"
   fullName: "com.azure.resourcemanager.datatransfer.fluent.PipelinesClient.createOrUpdate(String resourceGroupName, String pipelineName, PipelineInner pipeline)"
   name: "createOrUpdate(String resourceGroupName, String pipelineName, PipelineInner pipeline)"
@@ -949,8 +949,11 @@ methods:
   - description: "The request body containing the updated Pipeline properties."
     name: "pipeline"
     type: "<xref href=\"com.azure.resourcemanager.datatransfer.models.PipelinesPatch?alt=com.azure.resourcemanager.datatransfer.models.PipelinesPatch&text=PipelinesPatch\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract void update(String resourceGroupName, String pipelineName, PipelinesPatch pipeline)"
+  syntax: "public abstract PipelineInner update(String resourceGroupName, String pipelineName, PipelinesPatch pipeline)"
   desc: "Applies partial updates to an existing Pipeline resource. This operation supports patch semantics and returns the updated Pipeline."
+  returns:
+    description: "the pipeline resource definition."
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner&text=PipelineInner\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.datatransfer.fluent.PipelinesClient.update(java.lang.String,java.lang.String,com.azure.resourcemanager.datatransfer.models.PipelinesPatch,com.azure.core.util.Context)"
   fullName: "com.azure.resourcemanager.datatransfer.fluent.PipelinesClient.update(String resourceGroupName, String pipelineName, PipelinesPatch pipeline, Context context)"
   name: "update(String resourceGroupName, String pipelineName, PipelinesPatch pipeline, Context context)"
@@ -971,10 +974,13 @@ methods:
   - description: "The context to associate with this operation."
     name: "context"
     type: "<xref href=\"com.azure.core.util.Context?alt=com.azure.core.util.Context&text=Context\" data-throw-if-not-resolved=\"False\" />"
-  syntax: "public abstract void update(String resourceGroupName, String pipelineName, PipelinesPatch pipeline, Context context)"
+  syntax: "public abstract PipelineInner update(String resourceGroupName, String pipelineName, PipelinesPatch pipeline, Context context)"
   desc: "Applies partial updates to an existing Pipeline resource. This operation supports patch semantics and returns the updated Pipeline."
+  returns:
+    description: "the pipeline resource definition."
+    type: "<xref href=\"com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner?alt=com.azure.resourcemanager.datatransfer.fluent.models.PipelineInner&text=PipelineInner\" data-throw-if-not-resolved=\"False\" />"
 type: "interface"
 desc: "An instance of this class provides access to all the operations defined in PipelinesClient."
 metadata: {}
 package: "com.azure.resourcemanager.datatransfer.fluent"
-artifact: com.azure.resourcemanager:azure-resourcemanager-datatransfer:1.0.0-beta.2
+artifact: com.azure.resourcemanager:azure-resourcemanager-datatransfer:1.0.0-beta.3
