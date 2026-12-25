@@ -30,6 +30,16 @@ constructors:
   syntax: "public NetworkSecurityPerimeterProperties()"
   desc: "Creates an instance of NetworkSecurityPerimeterProperties class."
 methods:
+- uid: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.createMode()"
+  fullName: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.createMode()"
+  name: "createMode()"
+  nameWithType: "NetworkSecurityPerimeterProperties.createMode()"
+  summary: "Get the create<wbr>Mode property: The perimeter creation mode."
+  syntax: "public NspCreateMode createMode()"
+  desc: "Get the createMode property: The perimeter creation mode. When omitted, the createMode is set to Default. This property cannot be changed after creation."
+  returns:
+    description: "the createMode value."
+    type: "<xref href=\"com.azure.resourcemanager.network.models.NspCreateMode?alt=com.azure.resourcemanager.network.models.NspCreateMode&text=NspCreateMode\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.fromJson(com.azure.json.JsonReader)"
   fullName: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.fromJson(JsonReader jsonReader)"
   name: "fromJson(JsonReader jsonReader)"
@@ -69,6 +79,16 @@ methods:
   returns:
     description: "the provisioningState value."
     type: "<xref href=\"com.azure.resourcemanager.network.models.NspProvisioningState?alt=com.azure.resourcemanager.network.models.NspProvisioningState&text=NspProvisioningState\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.remotePerimeterId()"
+  fullName: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.remotePerimeterId()"
+  name: "remotePerimeterId()"
+  nameWithType: "NetworkSecurityPerimeterProperties.remotePerimeterId()"
+  summary: "Get the remote<wbr>Perimeter<wbr>Id property: The resource ID of the primary network security perimeter in another region for which the geo-linked perimeter is created."
+  syntax: "public String remotePerimeterId()"
+  desc: "Get the remotePerimeterId property: The resource ID of the primary network security perimeter in another region for which the geo-linked perimeter is created. Required when createMode is GeoLinkedPerimeter and empty for a primary perimeter. The source/primary perimeter can itself be a geo-linked perimeter. This property cannot be changed after creation. E.g. \"/subscriptions/\\{subscriptionId\\}/resourceGroups/\\{resourceGroupName\\}/providers/Microsoft.Network/networkSecurityPerimeters/\\{networkSecurityPerimeterName\\}\"."
+  returns:
+    description: "the remotePerimeterId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.toJson(com.azure.json.JsonWriter)"
   fullName: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.toJson(JsonWriter jsonWriter)"
   name: "toJson(JsonWriter jsonWriter)"
@@ -88,10 +108,38 @@ methods:
   summary: "Validates the instance."
   syntax: "public void validate()"
   desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.withCreateMode(com.azure.resourcemanager.network.models.NspCreateMode)"
+  fullName: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.withCreateMode(NspCreateMode createMode)"
+  name: "withCreateMode(NspCreateMode createMode)"
+  nameWithType: "NetworkSecurityPerimeterProperties.withCreateMode(NspCreateMode createMode)"
+  summary: "Set the create<wbr>Mode property: The perimeter creation mode."
+  parameters:
+  - description: "the createMode value to set."
+    name: "createMode"
+    type: "<xref href=\"com.azure.resourcemanager.network.models.NspCreateMode?alt=com.azure.resourcemanager.network.models.NspCreateMode&text=NspCreateMode\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public NetworkSecurityPerimeterProperties withCreateMode(NspCreateMode createMode)"
+  desc: "Set the createMode property: The perimeter creation mode. When omitted, the createMode is set to Default. This property cannot be changed after creation."
+  returns:
+    description: "the NetworkSecurityPerimeterProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties?alt=com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties&text=NetworkSecurityPerimeterProperties\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.withRemotePerimeterId(java.lang.String)"
+  fullName: "com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties.withRemotePerimeterId(String remotePerimeterId)"
+  name: "withRemotePerimeterId(String remotePerimeterId)"
+  nameWithType: "NetworkSecurityPerimeterProperties.withRemotePerimeterId(String remotePerimeterId)"
+  summary: "Set the remote<wbr>Perimeter<wbr>Id property: The resource ID of the primary network security perimeter in another region for which the geo-linked perimeter is created."
+  parameters:
+  - description: "the remotePerimeterId value to set."
+    name: "remotePerimeterId"
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+  syntax: "public NetworkSecurityPerimeterProperties withRemotePerimeterId(String remotePerimeterId)"
+  desc: "Set the remotePerimeterId property: The resource ID of the primary network security perimeter in another region for which the geo-linked perimeter is created. Required when createMode is GeoLinkedPerimeter and empty for a primary perimeter. The source/primary perimeter can itself be a geo-linked perimeter. This property cannot be changed after creation. E.g. \"/subscriptions/\\{subscriptionId\\}/resourceGroups/\\{resourceGroupName\\}/providers/Microsoft.Network/networkSecurityPerimeters/\\{networkSecurityPerimeterName\\}\"."
+  returns:
+    description: "the NetworkSecurityPerimeterProperties object itself."
+    type: "<xref href=\"com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties?alt=com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties&text=NetworkSecurityPerimeterProperties\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Properties of network security perimeter."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties?alt=com.azure.resourcemanager.network.fluent.models.NetworkSecurityPerimeterProperties&text=NetworkSecurityPerimeterProperties\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.network.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-network:2.64.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-network:2.65.0
