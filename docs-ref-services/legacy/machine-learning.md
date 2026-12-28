@@ -1,7 +1,7 @@
 ---
 title: Azure Machine Learning SDK for Java
 description: Reference for Azure Machine Learning SDK for Java
-ms.date: 12/25/2026
+ms.date: 12/28/2026
 ms.topic: reference
 ms.devlang: java
 ms.service: machinelearning
