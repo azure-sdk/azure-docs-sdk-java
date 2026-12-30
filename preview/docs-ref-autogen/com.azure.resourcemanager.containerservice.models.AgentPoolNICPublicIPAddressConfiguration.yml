@@ -3,7 +3,7 @@ uid: "com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddr
 fullName: "com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration"
 name: "AgentPoolNICPublicIPAddressConfiguration"
 nameWithType: "AgentPoolNICPublicIPAddressConfiguration"
-summary: "Public IP configuration applied to a secondary NIC on an agent pool."
+summary: "Public IP configuration for one address family on a Standard secondary NIC."
 inheritances:
 - "<xref href=\"java.lang.Object?displayProperty=fullName\" data-throw-if-not-resolved=\"False\" />"
 inheritedClassMethods:
@@ -53,9 +53,9 @@ methods:
   fullName: "com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration.ipTags()"
   name: "ipTags()"
   nameWithType: "AgentPoolNICPublicIPAddressConfiguration.ipTags()"
-  summary: "Get the ip<wbr>Tags property: IP tags to attach to the public IP allocated for this NIC."
+  summary: "Get the ip<wbr>Tags property: IP tags supported for the address family of this public IP configuration."
   syntax: "public List<IpTag> ipTags()"
-  desc: "Get the ipTags property: IP tags to attach to the public IP allocated for this NIC. Each tag's \\`ipTagType\\` must be \\`FirstPartyUsage\\`, \\`NetworkDomain\\`, or \\`RoutingPreference\\`. Mutually exclusive with \\`publicIPPrefixID\\`."
+  desc: "Get the ipTags property: IP tags supported for the address family of this public IP configuration. Each tag's \\`ipTagType\\` must be \\`FirstPartyUsage\\`, \\`NetworkDomain\\`, or \\`RoutingPreference\\`. RoutingPreference=Internet is supported only for IPv4. No configuration on the same NIC may use a public IP prefix when tags are specified."
   returns:
     description: "the ipTags value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.containerservice.models.IpTag?alt=com.azure.resourcemanager.containerservice.models.IpTag&text=IpTag\" data-throw-if-not-resolved=\"False\" />&gt;"
@@ -63,9 +63,9 @@ methods:
   fullName: "com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration.publicIPAddressVersion()"
   name: "publicIPAddressVersion()"
   nameWithType: "AgentPoolNICPublicIPAddressConfiguration.publicIPAddressVersion()"
-  summary: "Get the public<wbr>IPAddress<wbr>Version property: IP version of the public IP provisioned for this NIC."
+  summary: "Get the public<wbr>IPAddress<wbr>Version property: Address family of this public IP configuration."
   syntax: "public AgentPoolNICPublicIPAddressVersion publicIPAddressVersion()"
-  desc: "Get the publicIPAddressVersion property: IP version of the public IP provisioned for this NIC. Required: its presence is what enables public IP provisioning, so an empty configuration allocates nothing. \\`IPv4\\` is the only accepted value."
+  desc: "Get the publicIPAddressVersion property: Address family of this public IP configuration. IPv4 is required on the NIC; an additional IPv6 configuration requires a dual-stack cluster and secondary subnet. Each family may appear at most once."
   returns:
     description: "the publicIPAddressVersion value."
     type: "<xref href=\"com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressVersion?alt=com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressVersion&text=AgentPoolNICPublicIPAddressVersion\" data-throw-if-not-resolved=\"False\" />"
@@ -73,9 +73,9 @@ methods:
   fullName: "com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration.publicIPPrefixID()"
   name: "publicIPPrefixID()"
   nameWithType: "AgentPoolNICPublicIPAddressConfiguration.publicIPPrefixID()"
-  summary: "Get the public<wbr>IPPrefixID property: The resource ID of a public IP prefix to draw this NIC's public IP from."
+  summary: "Get the public<wbr>IPPrefixID property: The resource ID of a public IP prefix with the same address family as this configuration."
   syntax: "public String publicIPPrefixID()"
-  desc: "Get the publicIPPrefixID property: The resource ID of a public IP prefix to draw this NIC's public IP from. Mutually exclusive with \\`ipTags\\`."
+  desc: "Get the publicIPPrefixID property: The resource ID of a public IP prefix with the same address family as this configuration. An IPv6 prefix requires an IPv4 prefix on the same NIC. No configuration on that NIC may use IP tags when a prefix is specified."
   returns:
     description: "the publicIPPrefixID value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -102,13 +102,13 @@ methods:
   fullName: "com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration.withIpTags(List<IpTag> ipTags)"
   name: "withIpTags(List<IpTag> ipTags)"
   nameWithType: "AgentPoolNICPublicIPAddressConfiguration.withIpTags(List<IpTag> ipTags)"
-  summary: "Set the ip<wbr>Tags property: IP tags to attach to the public IP allocated for this NIC."
+  summary: "Set the ip<wbr>Tags property: IP tags supported for the address family of this public IP configuration."
   parameters:
   - description: "the ipTags value to set."
     name: "ipTags"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.containerservice.models.IpTag?alt=com.azure.resourcemanager.containerservice.models.IpTag&text=IpTag\" data-throw-if-not-resolved=\"False\" />&gt;"
   syntax: "public AgentPoolNICPublicIPAddressConfiguration withIpTags(List<IpTag> ipTags)"
-  desc: "Set the ipTags property: IP tags to attach to the public IP allocated for this NIC. Each tag's \\`ipTagType\\` must be \\`FirstPartyUsage\\`, \\`NetworkDomain\\`, or \\`RoutingPreference\\`. Mutually exclusive with \\`publicIPPrefixID\\`."
+  desc: "Set the ipTags property: IP tags supported for the address family of this public IP configuration. Each tag's \\`ipTagType\\` must be \\`FirstPartyUsage\\`, \\`NetworkDomain\\`, or \\`RoutingPreference\\`. RoutingPreference=Internet is supported only for IPv4. No configuration on the same NIC may use a public IP prefix when tags are specified."
   returns:
     description: "the AgentPoolNICPublicIPAddressConfiguration object itself."
     type: "<xref href=\"com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration?alt=com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration&text=AgentPoolNICPublicIPAddressConfiguration\" data-throw-if-not-resolved=\"False\" />"
@@ -116,13 +116,13 @@ methods:
   fullName: "com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration.withPublicIPAddressVersion(AgentPoolNICPublicIPAddressVersion publicIPAddressVersion)"
   name: "withPublicIPAddressVersion(AgentPoolNICPublicIPAddressVersion publicIPAddressVersion)"
   nameWithType: "AgentPoolNICPublicIPAddressConfiguration.withPublicIPAddressVersion(AgentPoolNICPublicIPAddressVersion publicIPAddressVersion)"
-  summary: "Set the public<wbr>IPAddress<wbr>Version property: IP version of the public IP provisioned for this NIC."
+  summary: "Set the public<wbr>IPAddress<wbr>Version property: Address family of this public IP configuration."
   parameters:
   - description: "the publicIPAddressVersion value to set."
     name: "publicIPAddressVersion"
     type: "<xref href=\"com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressVersion?alt=com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressVersion&text=AgentPoolNICPublicIPAddressVersion\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public AgentPoolNICPublicIPAddressConfiguration withPublicIPAddressVersion(AgentPoolNICPublicIPAddressVersion publicIPAddressVersion)"
-  desc: "Set the publicIPAddressVersion property: IP version of the public IP provisioned for this NIC. Required: its presence is what enables public IP provisioning, so an empty configuration allocates nothing. \\`IPv4\\` is the only accepted value."
+  desc: "Set the publicIPAddressVersion property: Address family of this public IP configuration. IPv4 is required on the NIC; an additional IPv6 configuration requires a dual-stack cluster and secondary subnet. Each family may appear at most once."
   returns:
     description: "the AgentPoolNICPublicIPAddressConfiguration object itself."
     type: "<xref href=\"com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration?alt=com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration&text=AgentPoolNICPublicIPAddressConfiguration\" data-throw-if-not-resolved=\"False\" />"
@@ -130,20 +130,20 @@ methods:
   fullName: "com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration.withPublicIPPrefixID(String publicIPPrefixID)"
   name: "withPublicIPPrefixID(String publicIPPrefixID)"
   nameWithType: "AgentPoolNICPublicIPAddressConfiguration.withPublicIPPrefixID(String publicIPPrefixID)"
-  summary: "Set the public<wbr>IPPrefixID property: The resource ID of a public IP prefix to draw this NIC's public IP from."
+  summary: "Set the public<wbr>IPPrefixID property: The resource ID of a public IP prefix with the same address family as this configuration."
   parameters:
   - description: "the publicIPPrefixID value to set."
     name: "publicIPPrefixID"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public AgentPoolNICPublicIPAddressConfiguration withPublicIPPrefixID(String publicIPPrefixID)"
-  desc: "Set the publicIPPrefixID property: The resource ID of a public IP prefix to draw this NIC's public IP from. Mutually exclusive with \\`ipTags\\`."
+  desc: "Set the publicIPPrefixID property: The resource ID of a public IP prefix with the same address family as this configuration. An IPv6 prefix requires an IPv4 prefix on the same NIC. No configuration on that NIC may use IP tags when a prefix is specified."
   returns:
     description: "the AgentPoolNICPublicIPAddressConfiguration object itself."
     type: "<xref href=\"com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration?alt=com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration&text=AgentPoolNICPublicIPAddressConfiguration\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
-desc: "Public IP configuration applied to a secondary NIC on an agent pool. \\`ipTags\\` and \\`publicIPPrefixID\\` are mutually exclusive, matching the primary NIC's behavior. For more information, see https://aka.ms/aks/multi-nic."
+desc: "Public IP configuration for one address family on a Standard secondary NIC. Each NIC requires IPv4 and may also configure IPv6 on a dual-stack cluster and secondary subnet. IP tags cannot be combined with a public IP prefix on any configuration of the same NIC. For more information, see https://aka.ms/aks/multi-nic."
 implements:
 - "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration?alt=com.azure.resourcemanager.containerservice.models.AgentPoolNICPublicIPAddressConfiguration&text=AgentPoolNICPublicIPAddressConfiguration\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.containerservice.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-containerservice:2.68.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-containerservice:2.69.0-beta.1

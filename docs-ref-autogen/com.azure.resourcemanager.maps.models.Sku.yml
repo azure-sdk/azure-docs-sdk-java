@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **Sku**"
+syntax: "public final class **Sku**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.maps.models.Sku?alt=com.azure.resourcemanager.maps.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.maps.models.Sku.Sku()"
   fullName: "com.azure.resourcemanager.maps.models.Sku.Sku()"
@@ -30,13 +30,32 @@ constructors:
   syntax: "public Sku()"
   desc: "Creates an instance of Sku class."
 methods:
+- uid: "com.azure.resourcemanager.maps.models.Sku.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.maps.models.Sku.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "Sku.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Sku from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static Sku fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of Sku from the JsonReader."
+  returns:
+    description: "An instance of Sku if the JsonReader was pointing to an instance of it, or null if it was pointing to\n JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.maps.models.Sku?alt=com.azure.resourcemanager.maps.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.maps.models.Sku.name()"
   fullName: "com.azure.resourcemanager.maps.models.Sku.name()"
   name: "name()"
   nameWithType: "Sku.name()"
-  summary: "Get the name property: The name of the SKU, in standard format (such as S0)."
+  summary: "Get the name property: The name of the SKU, in standard format (such as G2)."
   syntax: "public Name name()"
-  desc: "Get the name property: The name of the SKU, in standard format (such as S0)."
+  desc: "Get the name property: The name of the SKU, in standard format (such as G2)."
   returns:
     description: "the name value."
     type: "<xref href=\"com.azure.resourcemanager.maps.models.Name?alt=com.azure.resourcemanager.maps.models.Name&text=Name\" data-throw-if-not-resolved=\"False\" />"
@@ -50,29 +69,36 @@ methods:
   returns:
     description: "the tier value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.maps.models.Sku.validate()"
-  fullName: "com.azure.resourcemanager.maps.models.Sku.validate()"
-  name: "validate()"
-  nameWithType: "Sku.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.maps.models.Sku.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.maps.models.Sku.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "Sku.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.maps.models.Sku.withName(com.azure.resourcemanager.maps.models.Name)"
   fullName: "com.azure.resourcemanager.maps.models.Sku.withName(Name name)"
   name: "withName(Name name)"
   nameWithType: "Sku.withName(Name name)"
-  summary: "Set the name property: The name of the SKU, in standard format (such as S0)."
+  summary: "Set the name property: The name of the SKU, in standard format (such as G2)."
   parameters:
   - description: "the name value to set."
     name: "name"
     type: "<xref href=\"com.azure.resourcemanager.maps.models.Name?alt=com.azure.resourcemanager.maps.models.Name&text=Name\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public Sku withName(Name name)"
-  desc: "Set the name property: The name of the SKU, in standard format (such as S0)."
+  desc: "Set the name property: The name of the SKU, in standard format (such as G2)."
   returns:
     description: "the Sku object itself."
     type: "<xref href=\"com.azure.resourcemanager.maps.models.Sku?alt=com.azure.resourcemanager.maps.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "The SKU of the Maps Account."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.maps.models.Sku?alt=com.azure.resourcemanager.maps.models.Sku&text=Sku\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.maps.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-maps:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-maps:2.0.0

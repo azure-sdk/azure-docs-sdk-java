@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **LinkedResource**"
+syntax: "public final class **LinkedResource**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.maps.models.LinkedResource?alt=com.azure.resourcemanager.maps.models.LinkedResource&text=LinkedResource\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.maps.models.LinkedResource.LinkedResource()"
   fullName: "com.azure.resourcemanager.maps.models.LinkedResource.LinkedResource()"
@@ -30,6 +30,25 @@ constructors:
   syntax: "public LinkedResource()"
   desc: "Creates an instance of LinkedResource class."
 methods:
+- uid: "com.azure.resourcemanager.maps.models.LinkedResource.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.maps.models.LinkedResource.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "LinkedResource.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Linked<wbr>Resource from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static LinkedResource fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of LinkedResource from the JsonReader."
+  returns:
+    description: "An instance of LinkedResource if the JsonReader was pointing to an instance of it, or null if it was\n pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.maps.models.LinkedResource?alt=com.azure.resourcemanager.maps.models.LinkedResource&text=LinkedResource\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.maps.models.LinkedResource.id()"
   fullName: "com.azure.resourcemanager.maps.models.LinkedResource.id()"
   name: "id()"
@@ -40,6 +59,18 @@ methods:
   returns:
     description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.maps.models.LinkedResource.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.maps.models.LinkedResource.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "LinkedResource.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.maps.models.LinkedResource.uniqueName()"
   fullName: "com.azure.resourcemanager.maps.models.LinkedResource.uniqueName()"
   name: "uniqueName()"
@@ -50,13 +81,6 @@ methods:
   returns:
     description: "the uniqueName value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.maps.models.LinkedResource.validate()"
-  fullName: "com.azure.resourcemanager.maps.models.LinkedResource.validate()"
-  name: "validate()"
-  nameWithType: "LinkedResource.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
 - uid: "com.azure.resourcemanager.maps.models.LinkedResource.withId(java.lang.String)"
   fullName: "com.azure.resourcemanager.maps.models.LinkedResource.withId(String id)"
   name: "withId(String id)"
@@ -87,6 +111,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.maps.models.LinkedResource?alt=com.azure.resourcemanager.maps.models.LinkedResource&text=LinkedResource\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Linked resource is reference to a resource deployed in an Azure subscription, add the linked resource \\`uniqueName\\` value as an optional parameter for operations on Azure Maps Geospatial REST APIs."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.maps.models.LinkedResource?alt=com.azure.resourcemanager.maps.models.LinkedResource&text=LinkedResource\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.maps.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-maps:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-maps:2.0.0

@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **CorsRules**"
+syntax: "public final class **CorsRules**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.maps.models.CorsRules?alt=com.azure.resourcemanager.maps.models.CorsRules&text=CorsRules\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.maps.models.CorsRules.CorsRules()"
   fullName: "com.azure.resourcemanager.maps.models.CorsRules.CorsRules()"
@@ -40,13 +40,37 @@ methods:
   returns:
     description: "the corsRules value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/util/List.html\">List</a>&lt;<xref href=\"com.azure.resourcemanager.maps.models.CorsRule?alt=com.azure.resourcemanager.maps.models.CorsRule&text=CorsRule\" data-throw-if-not-resolved=\"False\" />&gt;"
-- uid: "com.azure.resourcemanager.maps.models.CorsRules.validate()"
-  fullName: "com.azure.resourcemanager.maps.models.CorsRules.validate()"
-  name: "validate()"
-  nameWithType: "CorsRules.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.maps.models.CorsRules.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.maps.models.CorsRules.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "CorsRules.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Cors<wbr>Rules from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static CorsRules fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If an error occurs while reading the CorsRules."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of CorsRules from the JsonReader."
+  returns:
+    description: "An instance of CorsRules if the JsonReader was pointing to an instance of it, or null if it was pointing\n to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.maps.models.CorsRules?alt=com.azure.resourcemanager.maps.models.CorsRules&text=CorsRules\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.maps.models.CorsRules.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.maps.models.CorsRules.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "CorsRules.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.maps.models.CorsRules.withCorsRules(java.util.List<com.azure.resourcemanager.maps.models.CorsRule>)"
   fullName: "com.azure.resourcemanager.maps.models.CorsRules.withCorsRules(List<CorsRule> corsRules)"
   name: "withCorsRules(List<CorsRule> corsRules)"
@@ -63,6 +87,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.maps.models.CorsRules?alt=com.azure.resourcemanager.maps.models.CorsRules&text=CorsRules\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Sets the CORS rules. You can include up to five CorsRule elements in the request."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.maps.models.CorsRules?alt=com.azure.resourcemanager.maps.models.CorsRules&text=CorsRules\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.maps.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-maps:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-maps:2.0.0

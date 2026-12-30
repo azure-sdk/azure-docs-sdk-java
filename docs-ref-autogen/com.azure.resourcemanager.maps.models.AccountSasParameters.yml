@@ -20,7 +20,7 @@ inheritedClassMethods:
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait--\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-\">wait</a>"
   - "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#wait-long-int-\">wait</a>"
-syntax: "public final class **AccountSasParameters**"
+syntax: "public final class **AccountSasParameters**</br> implements <xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.maps.models.AccountSasParameters?alt=com.azure.resourcemanager.maps.models.AccountSasParameters&text=AccountSasParameters\" data-throw-if-not-resolved=\"False\" />&gt;"
 constructors:
 - uid: "com.azure.resourcemanager.maps.models.AccountSasParameters.AccountSasParameters()"
   fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.AccountSasParameters()"
@@ -40,6 +40,25 @@ methods:
   returns:
     description: "the expiry value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.maps.models.AccountSasParameters.fromJson(com.azure.json.JsonReader)"
+  fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.fromJson(JsonReader jsonReader)"
+  name: "fromJson(JsonReader jsonReader)"
+  nameWithType: "AccountSasParameters.fromJson(JsonReader jsonReader)"
+  summary: "Reads an instance of Account<wbr>Sas<wbr>Parameters from the Json<wbr>Reader."
+  modifiers:
+  - "static"
+  parameters:
+  - description: "The JsonReader being read."
+    name: "jsonReader"
+    type: "<xref href=\"com.azure.json.JsonReader?alt=com.azure.json.JsonReader&text=JsonReader\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public static AccountSasParameters fromJson(JsonReader jsonReader)"
+  exceptions:
+  - description: "If the deserialized JSON object was missing any required properties."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  desc: "Reads an instance of AccountSasParameters from the JsonReader."
+  returns:
+    description: "An instance of AccountSasParameters if the JsonReader was pointing to an instance of it, or null if it\n was pointing to JSON null."
+    type: "<xref href=\"com.azure.resourcemanager.maps.models.AccountSasParameters?alt=com.azure.resourcemanager.maps.models.AccountSasParameters&text=AccountSasParameters\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.maps.models.AccountSasParameters.maxRatePerSecond()"
   fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.maxRatePerSecond()"
   name: "maxRatePerSecond()"
@@ -54,9 +73,9 @@ methods:
   fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.principalId()"
   name: "principalId()"
   nameWithType: "AccountSasParameters.principalId()"
-  summary: "Get the principal<wbr>Id property: The principal Id also known as the object Id of a User Assigned Managed Identity currently assigned to the Map Account."
+  summary: "Get the principal<wbr>Id property: The principal Id also known as the object Id of a User Assigned Managed Identity currently assigned to the Maps Account."
   syntax: "public String principalId()"
-  desc: "Get the principalId property: The principal Id also known as the object Id of a User Assigned Managed Identity currently assigned to the Map Account. To assign a Managed Identity of the account, use operation Create or Update an assign a User Assigned Identity resource Id."
+  desc: "Get the principalId property: The principal Id also known as the object Id of a User Assigned Managed Identity currently assigned to the Maps Account. To assign a Managed Identity of the account, use operation Create or Update an assign a User Assigned Identity resource Id."
   returns:
     description: "the principalId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -74,9 +93,9 @@ methods:
   fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.signingKey()"
   name: "signingKey()"
   nameWithType: "AccountSasParameters.signingKey()"
-  summary: "Get the signing<wbr>Key property: The Map account key to use for signing."
+  summary: "Get the signing<wbr>Key property: The Maps account key to use for signing."
   syntax: "public SigningKey signingKey()"
-  desc: "Get the signingKey property: The Map account key to use for signing. Picking \\`primaryKey\\` or \\`secondaryKey\\` will use the Map account Shared Keys, and using \\`managedIdentity\\` will use the auto-renewed private key to sign the SAS."
+  desc: "Get the signingKey property: The Maps account key to use for signing. Picking \\`primaryKey\\` or \\`secondaryKey\\` will use the Maps account Shared Keys, and using \\`managedIdentity\\` will use the auto-renewed private key to sign the SAS."
   returns:
     description: "the signingKey value."
     type: "<xref href=\"com.azure.resourcemanager.maps.models.SigningKey?alt=com.azure.resourcemanager.maps.models.SigningKey&text=SigningKey\" data-throw-if-not-resolved=\"False\" />"
@@ -90,13 +109,18 @@ methods:
   returns:
     description: "the start value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
-- uid: "com.azure.resourcemanager.maps.models.AccountSasParameters.validate()"
-  fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.validate()"
-  name: "validate()"
-  nameWithType: "AccountSasParameters.validate()"
-  summary: "Validates the instance."
-  syntax: "public void validate()"
-  desc: "Validates the instance."
+- uid: "com.azure.resourcemanager.maps.models.AccountSasParameters.toJson(com.azure.json.JsonWriter)"
+  fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.toJson(JsonWriter jsonWriter)"
+  name: "toJson(JsonWriter jsonWriter)"
+  nameWithType: "AccountSasParameters.toJson(JsonWriter jsonWriter)"
+  parameters:
+  - name: "jsonWriter"
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
+  syntax: "public JsonWriter toJson(JsonWriter jsonWriter)"
+  exceptions:
+  - type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/io/IOException.html\">IOException</a>"
+  returns:
+    type: "<xref href=\"com.azure.json.JsonWriter?alt=com.azure.json.JsonWriter&text=JsonWriter\" data-throw-if-not-resolved=\"False\" />"
 - uid: "com.azure.resourcemanager.maps.models.AccountSasParameters.withExpiry(java.lang.String)"
   fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.withExpiry(String expiry)"
   name: "withExpiry(String expiry)"
@@ -129,13 +153,13 @@ methods:
   fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.withPrincipalId(String principalId)"
   name: "withPrincipalId(String principalId)"
   nameWithType: "AccountSasParameters.withPrincipalId(String principalId)"
-  summary: "Set the principal<wbr>Id property: The principal Id also known as the object Id of a User Assigned Managed Identity currently assigned to the Map Account."
+  summary: "Set the principal<wbr>Id property: The principal Id also known as the object Id of a User Assigned Managed Identity currently assigned to the Maps Account."
   parameters:
   - description: "the principalId value to set."
     name: "principalId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public AccountSasParameters withPrincipalId(String principalId)"
-  desc: "Set the principalId property: The principal Id also known as the object Id of a User Assigned Managed Identity currently assigned to the Map Account. To assign a Managed Identity of the account, use operation Create or Update an assign a User Assigned Identity resource Id."
+  desc: "Set the principalId property: The principal Id also known as the object Id of a User Assigned Managed Identity currently assigned to the Maps Account. To assign a Managed Identity of the account, use operation Create or Update an assign a User Assigned Identity resource Id."
   returns:
     description: "the AccountSasParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.maps.models.AccountSasParameters?alt=com.azure.resourcemanager.maps.models.AccountSasParameters&text=AccountSasParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -157,13 +181,13 @@ methods:
   fullName: "com.azure.resourcemanager.maps.models.AccountSasParameters.withSigningKey(SigningKey signingKey)"
   name: "withSigningKey(SigningKey signingKey)"
   nameWithType: "AccountSasParameters.withSigningKey(SigningKey signingKey)"
-  summary: "Set the signing<wbr>Key property: The Map account key to use for signing."
+  summary: "Set the signing<wbr>Key property: The Maps account key to use for signing."
   parameters:
   - description: "the signingKey value to set."
     name: "signingKey"
     type: "<xref href=\"com.azure.resourcemanager.maps.models.SigningKey?alt=com.azure.resourcemanager.maps.models.SigningKey&text=SigningKey\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public AccountSasParameters withSigningKey(SigningKey signingKey)"
-  desc: "Set the signingKey property: The Map account key to use for signing. Picking \\`primaryKey\\` or \\`secondaryKey\\` will use the Map account Shared Keys, and using \\`managedIdentity\\` will use the auto-renewed private key to sign the SAS."
+  desc: "Set the signingKey property: The Maps account key to use for signing. Picking \\`primaryKey\\` or \\`secondaryKey\\` will use the Maps account Shared Keys, and using \\`managedIdentity\\` will use the auto-renewed private key to sign the SAS."
   returns:
     description: "the AccountSasParameters object itself."
     type: "<xref href=\"com.azure.resourcemanager.maps.models.AccountSasParameters?alt=com.azure.resourcemanager.maps.models.AccountSasParameters&text=AccountSasParameters\" data-throw-if-not-resolved=\"False\" />"
@@ -183,6 +207,8 @@ methods:
     type: "<xref href=\"com.azure.resourcemanager.maps.models.AccountSasParameters?alt=com.azure.resourcemanager.maps.models.AccountSasParameters&text=AccountSasParameters\" data-throw-if-not-resolved=\"False\" />"
 type: "class"
 desc: "Parameters used to create an account Shared Access Signature (SAS) token. The REST API access control is provided by Azure Maps Role Based Access (RBAC) identity and access."
+implements:
+- "<xref href=\"com.azure.json.JsonSerializable?alt=com.azure.json.JsonSerializable&text=JsonSerializable\" data-throw-if-not-resolved=\"False\" />&lt;<xref href=\"com.azure.resourcemanager.maps.models.AccountSasParameters?alt=com.azure.resourcemanager.maps.models.AccountSasParameters&text=AccountSasParameters\" data-throw-if-not-resolved=\"False\" />&gt;"
 metadata: {}
 package: "com.azure.resourcemanager.maps.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-maps:1.0.0
+artifact: com.azure.resourcemanager:azure-resourcemanager-maps:2.0.0
