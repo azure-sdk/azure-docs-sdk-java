@@ -1,7 +1,7 @@
 ---
 title: Azure Container Orchestrator Runtime SDK for Java
 description: Reference for Azure Container Orchestrator Runtime SDK for Java
-ms.date: 12/30/2026
+ms.date: 12/31/2026
 ms.topic: reference
 ms.devlang: java
 ms.service: containerorchestratorruntime

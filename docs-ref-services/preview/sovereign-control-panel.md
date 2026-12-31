@@ -1,7 +1,7 @@
 ---
 title: Azure Sovereign Control Panel SDK for Java
 description: Reference for Azure Sovereign Control Panel SDK for Java
-ms.date: 12/30/2026
+ms.date: 12/31/2026
 ms.topic: reference
 ms.devlang: java
 ms.service: sovereigncontrolpanel

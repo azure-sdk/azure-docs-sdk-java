@@ -1,7 +1,7 @@
 ---
 title: Azure Dependency Map SDK for Java
 description: Reference for Azure Dependency Map SDK for Java
-ms.date: 12/30/2026
+ms.date: 12/31/2026
 ms.topic: reference
 ms.devlang: java
 ms.service: dependencymap
