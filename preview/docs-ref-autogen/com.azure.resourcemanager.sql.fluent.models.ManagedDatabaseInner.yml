@@ -81,7 +81,7 @@ methods:
   nameWithType: "ManagedDatabaseInner.createMode()"
   summary: "Get the create<wbr>Mode property: Managed database create mode."
   syntax: "public ManagedDatabaseCreateMode createMode()"
-  desc: "Get the createMode property: Managed database create mode. PointInTimeRestore: Create a database by restoring a point in time backup of an existing database. SourceDatabaseName, SourceManagedInstanceName and PointInTime must be specified. RestoreExternalBackup: Create a database by restoring from external backup files. Collation, StorageContainerUri and StorageContainerSasToken must be specified. Recovery: Creates a database by restoring a geo-replicated backup. RecoverableDatabaseId must be specified as the recoverable database resource ID to restore. RestoreLongTermRetentionBackup: Create a database by restoring from a long term retention backup (longTermRetentionBackupResourceId required)."
+  desc: "Get the createMode property: Managed database create mode. PointInTimeRestore: Create a database by restoring a point in time backup. Specify sourceDatabaseId for an existing database or restorableDroppedDatabaseId for a dropped database, and specify restorePointInTime. The dropped database can be on an existing or dropped managed instance. RestoreExternalBackup: Create a database by restoring from external backup files. Collation, StorageContainerUri and StorageContainerSasToken must be specified. Recovery: Creates a database by restoring a geo-replicated backup. RecoverableDatabaseId must be specified as the recoverable database resource ID to restore. RestoreLongTermRetentionBackup: Create a database by restoring from a long term retention backup (longTermRetentionBackupResourceId required)."
   returns:
     description: "the createMode value."
     type: "<xref href=\"com.azure.resourcemanager.sql.models.ManagedDatabaseCreateMode?alt=com.azure.resourcemanager.sql.models.ManagedDatabaseCreateMode&text=ManagedDatabaseCreateMode\" data-throw-if-not-resolved=\"False\" />"
@@ -252,7 +252,7 @@ methods:
   nameWithType: "ManagedDatabaseInner.restorableDroppedDatabaseId()"
   summary: "Get the restorable<wbr>Dropped<wbr>Database<wbr>Id property: The restorable dropped database resource id to restore when creating this database."
   syntax: "public String restorableDroppedDatabaseId()"
-  desc: "Get the restorableDroppedDatabaseId property: The restorable dropped database resource id to restore when creating this database."
+  desc: "Get the restorableDroppedDatabaseId property: The restorable dropped database resource id to restore when creating this database. This may identify a database on a dropped managed instance."
   returns:
     description: "the restorableDroppedDatabaseId value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -409,7 +409,7 @@ methods:
     name: "createMode"
     type: "<xref href=\"com.azure.resourcemanager.sql.models.ManagedDatabaseCreateMode?alt=com.azure.resourcemanager.sql.models.ManagedDatabaseCreateMode&text=ManagedDatabaseCreateMode\" data-throw-if-not-resolved=\"False\" />"
   syntax: "public ManagedDatabaseInner withCreateMode(ManagedDatabaseCreateMode createMode)"
-  desc: "Set the createMode property: Managed database create mode. PointInTimeRestore: Create a database by restoring a point in time backup of an existing database. SourceDatabaseName, SourceManagedInstanceName and PointInTime must be specified. RestoreExternalBackup: Create a database by restoring from external backup files. Collation, StorageContainerUri and StorageContainerSasToken must be specified. Recovery: Creates a database by restoring a geo-replicated backup. RecoverableDatabaseId must be specified as the recoverable database resource ID to restore. RestoreLongTermRetentionBackup: Create a database by restoring from a long term retention backup (longTermRetentionBackupResourceId required)."
+  desc: "Set the createMode property: Managed database create mode. PointInTimeRestore: Create a database by restoring a point in time backup. Specify sourceDatabaseId for an existing database or restorableDroppedDatabaseId for a dropped database, and specify restorePointInTime. The dropped database can be on an existing or dropped managed instance. RestoreExternalBackup: Create a database by restoring from external backup files. Collation, StorageContainerUri and StorageContainerSasToken must be specified. Recovery: Creates a database by restoring a geo-replicated backup. RecoverableDatabaseId must be specified as the recoverable database resource ID to restore. RestoreLongTermRetentionBackup: Create a database by restoring from a long term retention backup (longTermRetentionBackupResourceId required)."
   returns:
     description: "the ManagedDatabaseInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.sql.fluent.models.ManagedDatabaseInner?alt=com.azure.resourcemanager.sql.fluent.models.ManagedDatabaseInner&text=ManagedDatabaseInner\" data-throw-if-not-resolved=\"False\" />"
@@ -532,7 +532,7 @@ methods:
     name: "restorableDroppedDatabaseId"
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
   syntax: "public ManagedDatabaseInner withRestorableDroppedDatabaseId(String restorableDroppedDatabaseId)"
-  desc: "Set the restorableDroppedDatabaseId property: The restorable dropped database resource id to restore when creating this database."
+  desc: "Set the restorableDroppedDatabaseId property: The restorable dropped database resource id to restore when creating this database. This may identify a database on a dropped managed instance."
   returns:
     description: "the ManagedDatabaseInner object itself."
     type: "<xref href=\"com.azure.resourcemanager.sql.fluent.models.ManagedDatabaseInner?alt=com.azure.resourcemanager.sql.fluent.models.ManagedDatabaseInner&text=ManagedDatabaseInner\" data-throw-if-not-resolved=\"False\" />"
@@ -621,4 +621,4 @@ type: "class"
 desc: "A managed database resource."
 metadata: {}
 package: "com.azure.resourcemanager.sql.fluent.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-sql:2.55.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-sql:2.56.0-beta.1

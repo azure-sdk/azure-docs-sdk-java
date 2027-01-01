@@ -42,6 +42,30 @@ methods:
   returns:
     description: "the applicationType value."
     type: "<xref href=\"com.azure.resourcemanager.applicationinsights.models.ApplicationType?alt=com.azure.resourcemanager.applicationinsights.models.ApplicationType&text=ApplicationType\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.azureMonitorWorkspaceIngestionMode()"
+  fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.azureMonitorWorkspaceIngestionMode()"
+  name: "azureMonitorWorkspaceIngestionMode()"
+  nameWithType: "ApplicationInsightsComponent.azureMonitorWorkspaceIngestionMode()"
+  summary: "Gets the azure<wbr>Monitor<wbr>Workspace<wbr>Ingestion<wbr>Mode property: Indicates the state of the Open<wbr>Telemetry ingestion into the linked Azure Monitor workspace."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract AzureMonitorWorkspaceIngestionMode azureMonitorWorkspaceIngestionMode()"
+  desc: "Gets the azureMonitorWorkspaceIngestionMode property: Indicates the state of the OpenTelemetry ingestion into the linked Azure Monitor workspace. Clients may set this to \\`NotOptedIn\\` or \\`Enabled\\`; \\`Disabled\\` is set only by the service when the link to the Azure Monitor workspace is broken."
+  returns:
+    description: "the azureMonitorWorkspaceIngestionMode value."
+    type: "<xref href=\"com.azure.resourcemanager.applicationinsights.models.AzureMonitorWorkspaceIngestionMode?alt=com.azure.resourcemanager.applicationinsights.models.AzureMonitorWorkspaceIngestionMode&text=AzureMonitorWorkspaceIngestionMode\" data-throw-if-not-resolved=\"False\" />"
+- uid: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.azureMonitorWorkspaceResourceId()"
+  fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.azureMonitorWorkspaceResourceId()"
+  name: "azureMonitorWorkspaceResourceId()"
+  nameWithType: "ApplicationInsightsComponent.azureMonitorWorkspaceResourceId()"
+  summary: "Gets the azure<wbr>Monitor<wbr>Workspace<wbr>Resource<wbr>Id property: Resource Id of the Azure Monitor workspace which the Open<wbr>Telemetry data will be ingested to."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String azureMonitorWorkspaceResourceId()"
+  desc: "Gets the azureMonitorWorkspaceResourceId property: Resource Id of the Azure Monitor workspace which the OpenTelemetry data will be ingested to."
+  returns:
+    description: "the azureMonitorWorkspaceResourceId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.connectionString()"
   fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.connectionString()"
   name: "connectionString()"
@@ -66,6 +90,18 @@ methods:
   returns:
     description: "the creationDate value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/time/OffsetDateTime.html\">OffsetDateTime</a>"
+- uid: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.dataCollectionRuleResourceId()"
+  fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.dataCollectionRuleResourceId()"
+  name: "dataCollectionRuleResourceId()"
+  nameWithType: "ApplicationInsightsComponent.dataCollectionRuleResourceId()"
+  summary: "Gets the data<wbr>Collection<wbr>Rule<wbr>Resource<wbr>Id property: Resource Id of the data collection rule that routes the Open<wbr>Telemetry data ingested through the OTLP endpoints of this component."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String dataCollectionRuleResourceId()"
+  desc: "Gets the dataCollectionRuleResourceId property: Resource Id of the data collection rule that routes the OpenTelemetry data ingested through the OTLP endpoints of this component."
+  returns:
+    description: "the dataCollectionRuleResourceId value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.disableIpMasking()"
   fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.disableIpMasking()"
   name: "disableIpMasking()"
@@ -154,11 +190,11 @@ methods:
   fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.id()"
   name: "id()"
   nameWithType: "ApplicationInsightsComponent.id()"
-  summary: "Gets the id property: Fully qualified resource Id for the resource."
+  summary: "Gets the id property: Azure resource Id."
   modifiers:
   - "abstract"
   syntax: "public abstract String id()"
-  desc: "Gets the id property: Fully qualified resource Id for the resource."
+  desc: "Gets the id property: Azure resource Id."
   returns:
     description: "the id value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -238,11 +274,11 @@ methods:
   fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.location()"
   name: "location()"
   nameWithType: "ApplicationInsightsComponent.location()"
-  summary: "Gets the location property: The geo-location where the resource lives."
+  summary: "Gets the location property: Resource location."
   modifiers:
   - "abstract"
   syntax: "public abstract String location()"
-  desc: "Gets the location property: The geo-location where the resource lives."
+  desc: "Gets the location property: Resource location."
   returns:
     description: "the location value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -250,11 +286,11 @@ methods:
   fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.name()"
   name: "name()"
   nameWithType: "ApplicationInsightsComponent.name()"
-  summary: "Gets the name property: The name of the resource."
+  summary: "Gets the name property: Azure resource name."
   modifiers:
   - "abstract"
   syntax: "public abstract String name()"
-  desc: "Gets the name property: The name of the resource."
+  desc: "Gets the name property: Azure resource name."
   returns:
     description: "the name value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -269,6 +305,42 @@ methods:
   desc: "Gets the namePropertiesName property: Application name."
   returns:
     description: "the namePropertiesName value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.otlpLogsEndpoint()"
+  fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.otlpLogsEndpoint()"
+  name: "otlpLogsEndpoint()"
+  nameWithType: "ApplicationInsightsComponent.otlpLogsEndpoint()"
+  summary: "Gets the otlp<wbr>Logs<wbr>Endpoint property: The OTLP endpoint to which Open<wbr>Telemetry logs for this component are sent."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String otlpLogsEndpoint()"
+  desc: "Gets the otlpLogsEndpoint property: The OTLP endpoint to which OpenTelemetry logs for this component are sent."
+  returns:
+    description: "the otlpLogsEndpoint value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.otlpMetricsEndpoint()"
+  fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.otlpMetricsEndpoint()"
+  name: "otlpMetricsEndpoint()"
+  nameWithType: "ApplicationInsightsComponent.otlpMetricsEndpoint()"
+  summary: "Gets the otlp<wbr>Metrics<wbr>Endpoint property: The OTLP endpoint to which Open<wbr>Telemetry metrics for this component are sent."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String otlpMetricsEndpoint()"
+  desc: "Gets the otlpMetricsEndpoint property: The OTLP endpoint to which OpenTelemetry metrics for this component are sent."
+  returns:
+    description: "the otlpMetricsEndpoint value."
+    type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
+- uid: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.otlpTracesEndpoint()"
+  fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.otlpTracesEndpoint()"
+  name: "otlpTracesEndpoint()"
+  nameWithType: "ApplicationInsightsComponent.otlpTracesEndpoint()"
+  summary: "Gets the otlp<wbr>Traces<wbr>Endpoint property: The OTLP endpoint to which Open<wbr>Telemetry traces for this component are sent."
+  modifiers:
+  - "abstract"
+  syntax: "public abstract String otlpTracesEndpoint()"
+  desc: "Gets the otlpTracesEndpoint property: The OTLP endpoint to which OpenTelemetry traces for this component are sent."
+  returns:
+    description: "the otlpTracesEndpoint value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
 - uid: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.privateLinkScopedResources()"
   fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.privateLinkScopedResources()"
@@ -481,11 +553,11 @@ methods:
   fullName: "com.azure.resourcemanager.applicationinsights.models.ApplicationInsightsComponent.type()"
   name: "type()"
   nameWithType: "ApplicationInsightsComponent.type()"
-  summary: "Gets the type property: The type of the resource."
+  summary: "Gets the type property: Azure resource type."
   modifiers:
   - "abstract"
   syntax: "public abstract String type()"
-  desc: "Gets the type property: The type of the resource."
+  desc: "Gets the type property: Azure resource type."
   returns:
     description: "the type value."
     type: "<a href=\"https://docs.oracle.com/javase/8/docs/api/java/lang/String.html\">String</a>"
@@ -517,4 +589,4 @@ type: "interface"
 desc: "An immutable client-side representation of ApplicationInsightsComponent."
 metadata: {}
 package: "com.azure.resourcemanager.applicationinsights.models"
-artifact: com.azure.resourcemanager:azure-resourcemanager-applicationinsights:1.2.0-beta.1
+artifact: com.azure.resourcemanager:azure-resourcemanager-applicationinsights:1.2.0-beta.2
